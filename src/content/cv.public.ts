@@ -13,7 +13,7 @@ export const cvPublic: CvData = {
     github: "https://github.com/alyekseyenko",
   },
   summary:
-    "Sole technology owner at a four-brand industrial group. Built the ERP data platform, CRM and automation behind HabitArmos' sales growth from €2.8M to €8.9M since 2020; now extending the same stack to EstoresRainha, the group's second company.",
+    "Sole technology owner at a four-brand industrial group. Built the ERP data platform, CRM and automation behind HabitArmos' sales growth from €2.8M to ~€8.7–8.9M since 2020; now extending the stack to EstoresRainha, the group's second company.",
   leadership: [
     "Introduced Agile/Kanban in 2020 and trained the technical team on end-to-end pipeline work.",
     "Rolled the same Kanban model out to the HabitArmos sales team (Zoho Bigin CRM pipelines) and to the design and marketing team.",

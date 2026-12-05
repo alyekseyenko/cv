@@ -11,7 +11,7 @@
     "photo": "/profile.jpeg",
     "pdf_url": "/Vadym_Alyekseyenko_CV.pdf"
   },
-  "summary": "Sole technology owner at a four-brand industrial group. Built the ERP data platform, CRM and automation behind HabitArmos' sales growth from €2.8M to €8.9M since 2020; now extending the same stack to EstoresRainha, the group's second company.",
+  "summary": "Sole technology owner at a four-brand industrial group. Built the ERP data platform, CRM and automation behind HabitArmos' sales growth from €2.8M to ~€8.7–8.9M since 2020; now extending the stack to EstoresRainha, the group's second company.",
   "highlights": [],
   "experience": [
     {
@@ -23,7 +23,7 @@
       "bullets": [
         "Production read replica of two on-prem PHC ERPs (SQL Server) into cloud PostgreSQL every 15 minutes: 5M+ rows, 46 allowlisted tables, 99.1% sync success over 7 days; dbt layer (67 models, 114 tests) and ~12k automated data-quality checks per week. Surfaced deleted source records and a 200× currency error in PHC invoicing data, and fixed both before any dashboard used them.",
         "ZohoSync for ~500 distributors (architects, builders, freelance installers).",
-        "Extending the same stack to EstoresRainha, the group's second company: digital turnaround for 15k+ customers (scheduling, catalog, service tracking, CRM) and a field-service PWA rolling out to 40 technicians, plus warehouse and sales.",
+        "Baselined EstoresRainha at ~500–600 jobs per year (June 2026) and now lead the technology and automation work to grow it.",
         "HABITAI operations layer; 80+ production workflows; 55-project Innovation Hub (~465 h/month saved)."
       ]
     },
