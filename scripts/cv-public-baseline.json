@@ -69,7 +69,7 @@
       "tech": ["Next.js", "FastAPI", "Python", "MCP", "Docling", "Qdrant"]
     },
     "blinds_field_ops_pwa": {
-      "title": "app-tecnicos · Field Operations PWA",
+      "title": "Cyber Blind · Field Operations PWA",
       "problem": "Field installation and warehouse prep ran on WhatsApp, spreadsheets, and phone calls with no live visit state when customers called.",
       "built": "Offline-first Next.js PWA with Dexie IndexedDB sync, transactional outbox, Twenty CRM GraphQL contract layer, PDF/XLSX measurements, CEO metrics, and HMAC customer rating portals.",
       "impact": [

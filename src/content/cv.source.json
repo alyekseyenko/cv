@@ -4,7 +4,7 @@
     "title": "Applied AI & Automation Engineer",
     "email": "vadymalyekseyenko@gmail.com",
     "phone": "+351910799500",
-    "location": "Portugal · EU remote · US remote (contractor)",
+    "location": "Portugal",
     "website": "https://www.linkedin.com/in/vadym-alyekseyenko-0113b11b0/",
     "github": "https://github.com/alyekseyenko"
   },
@@ -330,7 +330,7 @@
     {
       "id": "alygen_crm_b2b",
       "title": "Alygen CRM · B2B Lead Generation & Audit Ecosystem (ALYGEN)",
-      "context": "Internal sales tool for ALYGEN, the trading name of my freelance B2B services (not a separate startup): I automated my own cold-outreach bottleneck · manual SSL/PageSpeed/competitor research and PT-PT proposals that took ~2 hours per prospect. Alygen CRM crawls target domains, runs 12+ technical and compliance audits, scores leads with ML, orchestrates Researcher → Strategist → Synthesizer agents, and sends personalized outreach via Email, WhatsApp, and Telegram. Lead intake via n8n prospecting into Google Sheets, synced into the CRM. Published as open-source portfolio; local path: ALYGEN CRM (Desktop).",
+      "context": "Internal sales tool for ALYGEN, the trading name of my freelance B2B services (not a separate startup): I automated my own cold-outreach bottleneck · manual SSL/PageSpeed/competitor research and PT-PT proposals that took ~2 hours per prospect. Alygen CRM crawls target domains, runs 12+ technical and compliance audits, scores leads with ML, orchestrates Researcher → Strategist → Synthesizer agents, and sends personalized outreach via Email, WhatsApp, and Telegram. Lead intake via n8n prospecting into Google Sheets, synced into the CRM. Personal project; local path: ALYGEN CRM (Desktop).",
       "role": "Sole architect & engineer · own freelance sales tool, polyglot microservices, multi-agent copy, $0-budget build",
       "period": "Jan 2025 – Present",
       "company": "ALYGEN (freelance B2B practice)",

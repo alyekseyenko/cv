@@ -38,11 +38,11 @@ export const cvPublic: CvData = {
       company: "HABITARMOS / ESTORESRAINHA GROUP",
       location: "Portugal",
       role: "Digital Transformation Lead & AI/Automation Engineer",
-      period: "Jan 2026 – Present",
+      period: "Jun 2020 – Present",
       bullets: [
         "Own the group digital roadmap across four brands: CRM, automation, field systems, and executive visibility.",
         "Built a production read replica of two on-prem PHC ERPs (Microsoft SQL Server): a secure tunnel and incremental sync feed cloud PostgreSQL every 15 minutes (5M+ rows, 46 allowlisted tables, 99.1% sync success over 7 days), with dbt semantic marts, Metabase dashboards and read-only MCP metric tools. While building it, surfaced deleted source records and a 200× currency error in PHC invoicing data, and fixed both before any dashboard used them.",
-        "Built the HABITAI operations layer: agent tooling, inventory and logistics workflows, and KPI surfaces for owners.",
+        "Architected HABITAI, a LangGraph agent platform over the PHC ERP read replica and Zoho Bigin: rule-validation node, numeric cross-checks against tool outputs, self-healing SQL retries and a multi-provider LLM layer (Gemini/Vertex, Claude, Ollama), behind 11 operational dashboards.",
         "Scaled production automation (n8n, Zoho Flow, Make.com) and ran a 55-project Innovation Hub with about 465 hours saved per month and roughly 28-day average delivery.",
         "Introduced Agile/Kanban in 2020 and trained the technical team on end-to-end pipeline work.",
         "Rolled the same Kanban model out to the HabitArmos sales team (Zoho Bigin CRM pipelines) and to the design and marketing team.",
@@ -57,8 +57,8 @@ export const cvPublic: CvData = {
       bullets: [
         "Connected PHC ERP to Zoho Bigin for a network of ~500 distributors (architects, builders and freelance installers) whose size moves with sales targets, with accounts, contacts, and pipeline visibility for sales.",
         "Led the ESTORESRAINHA digital turnaround: scheduling, catalog, service tracking, and CRM ingestion for 15k+ customers.",
-        "Shipped the field PWA (app-tecnicos) for technicians and warehouse teams: offline-first sync, maps, and CRM integration.",
-        "Built orcamentos-ia, a multi-supplier quoting platform that turns field measurements into auditable proposals in minutes.",
+        "Shipped Cyber Blind, the field PWA for technicians and warehouse teams: offline-first sync, maps, and CRM integration.",
+        "Built a multi-supplier quoting core (FastAPI, React, Postgres/pgvector) with deterministic price-grid lookups so tool-using LLMs cannot invent prices; Docling/Celery PDF ingestion loaded 236k price cells, covered by 60 test files. (alpha)",
       ],
     },
     {
@@ -79,7 +79,7 @@ export const cvPublic: CvData = {
       period: "2021 – Present",
       bullets: [
         "Run ALYGEN: web, automation, and digital operations for SMB clients with a focus on measurable leads and revenue.",
-        "Built Alygen CRM, an open-source sales stack with automated audits, lead scoring, and multi-channel outreach.",
+        "Built Alygen CRM, a sales stack with automated audits, lead scoring, and multi-channel outreach.",
         "Long-term delivery for coaching and wellness clients: WordPress/WooCommerce properties, SEO, and event ticketing in production.",
       ],
     },
@@ -119,7 +119,7 @@ export const cvPublic: CvData = {
     },
     {
       id: "app_tecnicos",
-      title: "app-tecnicos · Field Operations PWA",
+      title: "Cyber Blind · Field Operations PWA",
       period: "2024 – Present",
       company: "ESTORESRAINHA GROUP",
       link: "https://github.com/alyekseyenko/services-blinds",
@@ -136,7 +136,7 @@ export const cvPublic: CvData = {
     },
     {
       id: "orcamentos_ia",
-      title: "orcamentos-ia · Multi-Supplier Quoting",
+      title: "orcamentos-ia · Multi-supplier quoting core (alpha)",
       period: "2024 – Present",
       company: "HABITARMOS / ESTORESRAINHA GROUP",
       problem:
@@ -159,7 +159,7 @@ export const cvPublic: CvData = {
       problem:
         "Freelance prospecting meant hours of manual site audits and slow, generic proposals per lead.",
       built:
-        "Open-source CRM with automated technical audits, ML lead scoring, agent-assisted copy, and email and messaging dispatch.",
+        "Personal-project CRM with automated technical audits, ML lead scoring, agent-assisted copy, and email and messaging dispatch.",
       impact: [
         "Scaled outreach from a handful to hundreds of qualified leads per day.",
         "Sub-minute proposals grounded in real site signals instead of templates alone.",

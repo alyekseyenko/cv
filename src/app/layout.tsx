@@ -27,6 +27,9 @@ const instrumentSerif = Instrument_Serif({
 export const metadata: Metadata = {
   title: `${cv.personal_info.name} · ${jobTitle}`,
   description: headline,
+  other: {
+    google: "notranslate",
+  },
   openGraph: {
     title: `${cv.personal_info.name} · ${jobTitle}`,
     description: headline,
@@ -52,7 +55,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" translate="no">
       <body
         className={`${geistSans.variable} ${geistMono.variable} ${instrumentSerif.variable} min-h-screen antialiased`}
         style={{ fontFamily: "var(--font-geist-sans), system-ui, sans-serif" }}

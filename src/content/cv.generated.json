@@ -18,13 +18,15 @@
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "location": "Portugal",
       "role": "Digital Transformation Lead & AI/Automation Engineer",
-      "period": "Jun 2020 · Present",
-      "progression": "Software & Automation Developer (2020–23) → Senior AI Systems Engineer (2024–25) → Digital Transformation Lead (2026–)",
+      "period": "Jun 2020 – Present",
+      "progression": "Software & Automation Developer (2020–23) → Senior AI Systems Engineer (2024–25) → Digital Transformation Lead (2026–). Since 2026, main focus: EstoresRainha.",
       "bullets": [
-        "Production read replica of two on-prem PHC ERPs (SQL Server) into cloud PostgreSQL every 15 minutes: 5M+ rows, 46 allowlisted tables, 99.1% sync success over 7 days; dbt semantic layer with 67 models, 114 tests and ~12k data-quality checks per week. Surfaced deleted source records and a 200× currency error in PHC invoicing data, and fixed both before any dashboard used them.",
-        "ZohoSync for ~500 distributors (architects, builders, freelance installers).",
-        "Baselined EstoresRainha at ~500–600 jobs per year (June 2026) and now lead the technology and automation work to grow it, including Vertex AI + Speech-to-Text on the field app for voice data entry and customer intake: 20 active users today (40 planned plus warehouse and sales), EU-region, GDPR-compliant.",
-        "HABITAI operations layer; 80+ production workflows; 55-project Innovation Hub (~465 h/month saved)."
+        "Production read replica of two on-prem PHC ERPs (SQL Server) into cloud PostgreSQL every 15 minutes: 5M+ rows, 46 allowlisted tables, 99.1% sync success over 7 days; dbt semantic layer with 67 models, 114 tests and ~12k data-quality checks per week. Surfaced deleted source records and a 200× currency error in PHC invoicing data; fixed both before any dashboard used them.",
+        "ZohoSync for the HabitArmos network of ~500 distributors (architects, builders, freelance installers).",
+        "Since 2026, main focus: EstoresRainha (~15k customers registered in PHC; 20+ distributors). Baselined at ~500–600 jobs per year (June 2026). Cyber Blind field PWA: Vertex AI + Speech-to-Text, 20 active users across office, warehouse and field (40 planned plus warehouse and sales), EU-region, GDPR-compliant.",
+        "Architected HABITAI, a LangGraph agent platform over the PHC ERP read replica and Zoho Bigin: rule-validation node, numeric cross-checks against tool outputs, self-healing SQL retries and a multi-provider LLM layer (Gemini/Vertex, Claude, Ollama), behind 11 operational dashboards. Fine-tuned a LoRA adapter on company ERP data (trained on Google Cloud) to give the PHC agent domain knowledge of the schema and business terms.",
+        "Built a multi-supplier quoting core (FastAPI, React, Postgres/pgvector) with deterministic price-grid lookups so tool-using LLMs cannot invent prices; Docling/Celery PDF ingestion loaded 236k price cells, covered by 60 test files. (alpha)",
+        "80+ production workflows; 55-project Innovation Hub (~465 h/month saved). ~12 staff use LLMs daily via API for routine work. Operate MCP agents in production to edit and automate Twenty CRM and Zoho Bigin, and to maintain 20 client WordPress sites. Fine-tuned Stable Diffusion SDXL LoRAs in ComfyUI for flooring product scenes: 8× visual output, 50+ scenes/month."
       ]
     },
     {
@@ -44,16 +46,28 @@
   "projects": [
     {
       "id": "jobfinder_scout",
-      "title": "Jobfinder Scout · Agentic job-matching platform (MIT)",
+      "title": "Jobfinder Scout · Agentic job-matching & CV tailoring (MIT)",
       "period": "",
       "company": "",
       "link": "https://github.com/alyekseyenko/linkedin-jobfinder-scout",
       "problem": "",
       "built": "Personal R&D project, not production.",
       "impact": [
-        "Multi-agent pipeline: 7-node LangGraph graph (parallel scout/forensics, reviewer loop) plus CrewAI agents, with a 3-tier cost router (heuristic, then Groq, then full swarm), a semantic cache and an LLM-judge hallucination check that blocks unsupported skill claims.",
-        "RAG on Postgres/pgvector (892 candidate-memory and 29 market vectors, local MiniLM embeddings); 8-container Docker stack with Arize Phoenix (OpenTelemetry) LLM tracing, ATS PDF export, human-in-the-loop browser auto-fill and ~100 automated tests in CI."
+        "Multi-agent market research: 7 LangGraph agents (parallel scout/forensics, spy, strategist, crafter, reviewer loop, tailor) plus a 5-agent CrewAI crew, covering 8 distinct roles in total, with a 3-tier cost router and semantic cache.",
+        "Skills-pyramid architecture (151 skills) plus RAG on pgvector (892 candidate-memory vectors) to tailor the CV to each job; LLM-judge check blocks unsupported skill claims.",
+        "8-container Docker stack with Arize Phoenix (OpenTelemetry) LLM tracing, ATS PDF export, human-in-the-loop browser automation, ~100 tests in CI."
       ],
+      "tech": []
+    },
+    {
+      "id": "praxis_alygen",
+      "title": "Praxis · Evaluation-first coding agents (alpha)",
+      "period": "",
+      "company": "",
+      "link": "https://github.com/alyekseyenko/praxis-alygen",
+      "problem": "",
+      "built": "LangGraph coding-agent harness with Docker sandboxes, pytest quality gates, human-in-the-loop approval, pgvector memory and Langfuse/OpenTelemetry tracing.",
+      "impact": [],
       "tech": []
     },
     {
@@ -80,37 +94,31 @@
     },
     {
       "id": "habitai_unified_platform",
-      "title": "HABITAI · Unified Operations Cockpit",
+      "title": "HABITAI · LangGraph agent platform",
       "period": "2023 · Present",
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
-      "problem": "Operational data lived across ERP, CRM, logistics, and spreadsheets with no shared cockpit for owners or commercial teams.",
-      "built": "Multi-brand Next.js and FastAPI cockpit over governed ERP metrics, read-only MCP Q&A, technical RAG, distribution, debt, and inventory.",
-      "impact": [
-        "Owners query live KPIs from the same marts the dashboards use",
-        "Technical product Q&A is grounded in documents, not guessed from LAN SQL",
-        "Commercial, warehouse, and finance views share one metric catalog"
-      ],
+      "problem": "",
+      "built": "Architected HABITAI, a LangGraph agent platform over the PHC ERP read replica and Zoho Bigin: rule-validation node, numeric cross-checks against tool outputs, self-healing SQL retries and a multi-provider LLM layer (Gemini/Vertex, Claude, Ollama), behind 11 operational dashboards. Fine-tuned a LoRA adapter on company ERP data (trained on Google Cloud) to give the PHC agent domain knowledge of the schema and business terms.",
+      "impact": [],
       "tech": [
-        "Next.js",
-        "FastAPI",
-        "Python",
-        "MCP",
-        "Docling",
-        "Qdrant"
+        "LangGraph",
+        "Gemini/Vertex",
+        "Claude",
+        "Ollama",
+        "Zoho Bigin"
       ]
     },
     {
       "id": "blinds_field_ops_pwa",
-      "title": "app-tecnicos · Field Operations PWA",
+      "title": "Cyber Blind · Field Operations PWA",
       "period": "2024 · Present",
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "link": "https://github.com/alyekseyenko/services-blinds",
-      "problem": "Field installation and warehouse prep ran on WhatsApp, spreadsheets, and phone calls with no live visit state when customers called.",
-      "built": "Offline-first Next.js PWA with Dexie sync, a transactional outbox, CRM GraphQL, PDF/XLSX measurements, and customer rating portals.",
+      "problem": "Paper-based operations: no shared job status; handwritten notes; customers calling to chase updates.",
+      "built": "Offline-first field PWA with Vertex AI + Speech-to-Text for voice data entry and customer intake. 20 active users across office, warehouse and field (40 planned plus warehouse and sales), EU-region, GDPR-compliant.",
       "impact": [
-        "Vertex AI + Speech-to-Text for voice data entry and customer intake, 20 active users today (40 planned plus warehouse and sales), EU-region, GDPR-compliant",
-        "Offline capture replays without duplicate writes",
-        "Office and warehouse share the same visit state"
+        "From an estimated 35–50 services/month (manual paper count, no reliable record) to 120+ services/month tracked, delivered by 8 field technicians. On-site payment; real-time job status; photo evidence on complaints; bulk scheduling and map routing; paperless measurements, all synced.",
+        "Warehouse order status; orcamentos-ia quoting link (alpha). 14–15 pipeline stages with time-in-stage; customer status messages and response-time tracking; average time per service type and technician (fastest 80%). Trained staff; iterating as new field cases land."
       ],
       "tech": [
         "Next.js",
@@ -123,27 +131,22 @@
     },
     {
       "id": "orcamentos_ia_platform",
-      "title": "orcamentos-ia · Multi-Supplier Quoting Core",
+      "title": "orcamentos-ia · Multi-supplier quoting core (alpha)",
       "period": "2024 · Present",
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
-      "problem": "Multi-brand quoting relied on manual PDF and spreadsheet lookup across 20+ suppliers. Sales and technicians waited days for auditable unit prices.",
-      "built": "Modular FastAPI and React platform with per-supplier pricing plug-ins, PDF ingestion, and deterministic width×height pricing.",
-      "impact": [
-        "Unit prices freeze at proposal time and stay auditable",
-        "20+ supplier catalogs with human review on ingested lists",
-        "Pairs with technician measurements from the field app"
-      ],
+      "problem": "",
+      "built": "Built a multi-supplier quoting core (FastAPI, React, Postgres/pgvector) with deterministic price-grid lookups so tool-using LLMs cannot invent prices; Docling/Celery PDF ingestion loaded 236k price cells, covered by 60 test files.",
+      "impact": [],
       "tech": [
         "FastAPI",
         "React",
-        "Python",
-        "PostgreSQL",
-        "Celery",
-        "Docling"
+        "Postgres/pgvector",
+        "Docling",
+        "Celery"
       ]
     }
   ],
-  "also_built": "Also built: Container Risk Radar (fleet observability with Slack and Telegram alerts) and Alygen CRM (B2B audit and outreach for my freelance practice).",
+  "also_built": "Also: Container Risk Radar (fleet observability); Alygen CRM (personal project).",
   "community": [
     {
       "id": "lfg-valorant",
@@ -153,15 +156,19 @@
     }
   ],
   "other_work": [],
-  "skill_methodology": "Spec-driven development with Grok Build: specs and AGENTS.md drive implementation, review and tests.",
+  "skill_methodology": "Spec-driven development with Grok Build: specs and AGENTS.md drive implementation, review and tests. Kanban / Agile.",
   "skill_groups": {
     "AI & Agents": [
       "Production AI agents",
       "RAG",
       "LLMs",
-      "MCP (Model Context Protocol)",
+      "LangGraph",
+      "CrewAI",
+      "MCP (production: CRM and WordPress automation)",
       "LLM observability (Arize Phoenix / OpenTelemetry)",
       "LLM-as-judge evals",
+      "LoRA fine-tuning",
+      "SDXL (LoRAs)",
       "Grok Bot (voice, MCP, routines — used and configured daily)"
     ],
     "Data": [
@@ -169,7 +176,13 @@
       "dbt",
       "Metabase",
       "PostgreSQL",
+      "pgvector",
       "SQL Server"
+    ],
+    "Languages & backend": [
+      "Python",
+      "TypeScript",
+      "FastAPI"
     ],
     "Automation & Integration": [
       "n8n automations",
@@ -223,14 +236,6 @@
       "name": "English Communication for Tech Professionals",
       "issuer": "Arizona State University",
       "issued": "2024"
-    },
-    {
-      "name": "Google Cloud Generative AI Leader"
-    },
-    {
-      "name": "Google IT Automation with Python",
-      "issuer": "Google",
-      "issued": "2026"
     }
   ]
 }

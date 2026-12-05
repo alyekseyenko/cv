@@ -63,13 +63,13 @@
 @media print {
   @page {
     size: A4;
-    margin: 12mm;
+    margin: 10mm;
   }
   html,
   body {
     background: white !important;
     color: black !important;
-    font-size: 10.5pt;
+    font-size: 9pt;
     print-color-adjust: exact;
     -webkit-print-color-adjust: exact;
   }
@@ -93,11 +93,13 @@
     width: 100% !important;
   }
   #skills .grid {
-    display: block !important;
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 8pt !important;
   }
   #skills .grid > div {
-    break-inside: avoid;
-    margin-bottom: 8pt;
+    break-inside: auto;
+    margin-bottom: 0;
   }
   #certifications ul {
     display: block !important;
@@ -105,5 +107,11 @@
   #projects .border {
     border: none !important;
     box-shadow: none !important;
+  }
+  #projects [class*="p-5"] {
+    padding: 0 !important;
+  }
+  #projects .text-section-title {
+    font-size: 8pt !important;
   }
 }

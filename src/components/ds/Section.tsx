@@ -16,10 +16,10 @@ export function Section({
   return (
     <section
       id={id}
-      className={cn("scroll-mt-24 py-8 sm:py-10 print:py-4", className)}
+      className={cn("scroll-mt-24 py-8 sm:py-10 print:py-2", className)}
       aria-labelledby={`${id}-heading`}
     >
-      <div className="mb-6">
+      <div className="mb-6 print:mb-2">
         <h2 id={`${id}-heading`} className="text-section-title">
           {title}
         </h2>

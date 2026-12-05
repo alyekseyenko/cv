@@ -8,7 +8,14 @@ export function CvPage() {
   const skillEntries = Object.entries(cv.skill_groups).filter(
     ([, skills]) => skills.length > 0,
   );
-  const selectedProjects = cv.projects.filter((project) => project.id === "jobfinder_scout");
+  const selectedProjectIds = [
+    "jobfinder_scout",
+    "blinds_field_ops_pwa",
+    "praxis_alygen",
+  ];
+  const selectedProjects = selectedProjectIds
+    .map((id) => cv.projects.find((project) => project.id === id))
+    .filter((project): project is NonNullable<typeof project> => Boolean(project));
 
   return (
     <>
@@ -43,11 +50,13 @@ export function CvPage() {
           ) : null}
 
           <Section id="skills" title="Skills">
-            <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+            <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6">
               {skillEntries.map(([name, skills]) => (
                 <div
                   key={name}
-                  className={name === "AI & Agents" ? "sm:col-span-2 xl:col-span-2" : undefined}
+                  className={
+                    name === "AI & Agents" ? "sm:col-span-2 xl:col-span-2" : undefined
+                  }
                 >
                   <SkillGroup
                     name={name}
@@ -60,12 +69,15 @@ export function CvPage() {
           </Section>
 
           {selectedProjects.length > 0 ? (
-            <Section id="projects" title="Selected system" className="print:py-3">
-              <div className="grid gap-4 md:grid-cols-1">
+            <Section id="projects" title="Selected systems" className="print:py-2">
+              <div className="grid gap-3 md:grid-cols-1 print:gap-1">
                 {selectedProjects.map((project) => (
                   <ProjectCard key={project.id} project={project} />
                 ))}
               </div>
+              {cv.also_built ? (
+                <p className="mt-3 text-sm text-muted-foreground print:mt-1">{cv.also_built}</p>
+              ) : null}
             </Section>
           ) : null}
 

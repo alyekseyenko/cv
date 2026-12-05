@@ -5,7 +5,7 @@ import { ExternalLink } from "lucide-react";
 
 export function ProjectCard({ project }: { project: Project }) {
   return (
-    <Card className="flex h-full flex-col border border-border bg-card shadow-none ring-0 print-break-inside-avoid">
+    <Card className="flex h-full flex-col border border-border bg-card shadow-none ring-0 print:text-[9.5pt]">
       <CardHeader className="space-y-2 p-5 pb-2">
         <div className="flex flex-wrap items-start justify-between gap-2">
           <CardTitle className="text-base font-medium leading-snug">
