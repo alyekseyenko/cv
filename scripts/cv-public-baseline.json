@@ -37,9 +37,9 @@
     "phc_cloud_data_platform_elt": {
       "title": "PHC ERP · Synced Cloud Replica & Semantic Layer",
       "problem": "Two companies ran on separate on-prem ERP databases and Excel—CRM, automation, and leadership had no single trusted view of revenue, debt, stock, or customers.",
-      "built": "PHC stays on the internal Microsoft SQL Server. A secure tunnel and dbt replicate it to cloud PostgreSQL with several write schemas and faster access, plus semantic marts (67 models, 114 tests), Metabase executive dashboards, and read-only MCP metric tools. Replica with sync, not a full migration. While building the replica, surfaced deleted records in the source data that would have corrupted reporting, and fixed them before any dashboard used them.",
+      "built": "Built a production read replica of two on-prem PHC ERPs (Microsoft SQL Server): a secure tunnel and incremental sync feed cloud PostgreSQL every 15 minutes (5M+ rows, 46 allowlisted tables, 99.1% sync success over 7 days), with dbt semantic marts, Metabase dashboards and read-only MCP metric tools. While building it, surfaced deleted records in the source data that would have corrupted reporting, and fixed them before any dashboard used them.",
       "impact": [
-        "5M+ rows across 46 allowlisted tables on a 15-minute incremental cadence (99.1% 7-day sync success)",
+        "5M+ rows across 46 allowlisted tables on a 15-minute incremental cadence (99.1% sync success over 7 days)",
         "Single reconciled metrics catalog with daily ERP checks and a 49-question regression suite (unaudited revenue visibility; accountant sign-off pending)",
         "Decoupled ~11.4k CRM customer migrations and executive BI from on-prem SQL Server"
       ],
