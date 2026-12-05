@@ -53,7 +53,7 @@
       "company": "",
       "link": "https://github.com/alyekseyenko/linkedin-jobfinder-scout",
       "problem": "",
-      "built": "Personal R&D project, not production.",
+      "built": "",
       "impact": [
         "Multi-agent market research: 7 LangGraph agents (parallel scout/forensics, spy, strategist, crafter, reviewer loop, tailor) plus a 5-agent CrewAI crew, covering 8 distinct roles in total, with a 3-tier cost router and semantic cache.",
         "Skills-pyramid architecture (151 skills) plus RAG on pgvector (892 candidate-memory vectors) to tailor the CV to each job; LLM-judge check blocks unsupported skill claims.",
@@ -63,12 +63,22 @@
     },
     {
       "id": "praxis_alygen",
-      "title": "Praxis – Evaluation-first coding agents (alpha)",
+      "title": "Praxis · Evaluation-first coding agents (alpha)",
       "period": "",
       "company": "",
       "link": "https://github.com/alyekseyenko/praxis-alygen",
       "problem": "",
       "built": "LangGraph coding-agent harness with Docker sandboxes, pytest quality gates, human-in-the-loop approval, pgvector memory and Langfuse/OpenTelemetry tracing.",
+      "impact": [],
+      "tech": []
+    },
+    {
+      "id": "jinai_assistant",
+      "title": "JINAI · Multi-agent business assistant",
+      "period": "",
+      "company": "",
+      "problem": "",
+      "built": "LangGraph multi-agent assistant over PHC ERP, Zoho Bigin, WordPress and ads data, with Qdrant RAG, Langfuse tracing, Telegram interface and GDPR-aware model routing.",
       "impact": [],
       "tech": []
     },
@@ -164,7 +174,7 @@
       "tech": ["React", "Node.js", "FastAPI", "PostgreSQL", "pgvector"]
     }
   ],
-  "also_built": "Also built: Container Risk Radar (fleet observability) and Alygen CRM (personal project).",
+  "also_built": "Also: Risk Radar; Alygen CRM.",
   "community": [
     {
       "id": "lfg-valorant",

@@ -43,7 +43,9 @@ export function ProjectCard({ project }: { project: Project }) {
           ) : null}
           {project.built ? (
             <div>
-              <p className="text-section-title mb-1">Built</p>
+              {project.problem || project.impact?.length ? (
+                <p className="text-section-title mb-1">Built</p>
+              ) : null}
               <p className="text-foreground/85">{project.built}</p>
             </div>
           ) : null}
@@ -64,7 +66,7 @@ export function ProjectCard({ project }: { project: Project }) {
           ) : null}
         </div>
         {project.tech?.length ? (
-          <div className="mt-auto flex flex-wrap gap-1.5 pt-2">
+          <div className="mt-auto flex flex-wrap gap-1.5 pt-2 print:hidden">
             {project.tech.map((t) => (
               <Badge
                 key={t}

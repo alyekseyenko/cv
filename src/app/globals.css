@@ -114,4 +114,10 @@
   #projects .text-section-title {
     font-size: 8pt !important;
   }
+  #projects .space-y-4 {
+    --tw-space-y-reverse: 0;
+  }
+  #community p {
+    font-size: 8pt !important;
+  }
 }
