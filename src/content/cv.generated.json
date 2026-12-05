@@ -2,7 +2,7 @@
   "personal_info": {
     "name": "Vadym Alyekseyenko",
     "title": "Applied AI & Automation Engineer",
-    "tagline": "Sole technology owner of the ERP data platform, CRM, field app and automation for a four-brand industrial group",
+    "tagline": "Sole technology owner of the ERP data platform, CRM, field app, and automation for a four-brand industrial group",
     "email": "vadymalyekseyenko@gmail.com",
     "phone": "+351910799500",
     "location": "Portugal",
@@ -11,7 +11,7 @@
     "photo": "/profile.jpeg",
     "pdf_url": "/Vadym_Alyekseyenko_CV.pdf"
   },
-  "summary": "Sole technology owner at a four-brand industrial group. Built the ERP data platform, CRM and automation behind HabitArmos' sales growth from €2.8M to ~€8.7–8.9M since 2020; now extending the stack to EstoresRainha, the group's second company.",
+  "summary": "Sole technology owner at a four-brand industrial group. Built the ERP data platform, CRM, and automation behind HabitArmos' sales growth from €2.8M to ~€8.7–8.9M since 2020; now extending the stack to EstoresRainha, the group's second company.",
   "highlights": [],
   "experience": [
     {
@@ -19,35 +19,35 @@
       "location": "Portugal",
       "role": "Digital Transformation Lead & AI/Automation Engineer",
       "period": "Jun 2020 – Present",
-      "progression": "Software & Automation Developer (2020–23) → Senior AI Systems Engineer (2024–25) → Digital Transformation Lead (2026–). Since 2026, main focus: EstoresRainha.",
+      "progression": "Software and Automation Developer (2020–23) → Senior AI Systems Engineer (2024–25) → Digital Transformation Lead (from 2026). Since 2026, the main focus is EstoresRainha.",
       "bullets": [
-        "Production read replica of two on-prem PHC ERPs (SQL Server) into cloud PostgreSQL every 15 minutes: 5M+ rows, 46 allowlisted tables, 99.1% sync success over 7 days; dbt semantic layer with 67 models, 114 tests and ~12k data-quality checks per week. Surfaced deleted source records and a 200× currency error in PHC invoicing data; fixed both before any dashboard used them.",
-        "ZohoSync for the HabitArmos network of ~500 distributors (architects, builders, freelance installers).",
-        "EstoresRainha (~15k customers registered in PHC; 20+ distributors). Baselined at ~500–600 jobs per year (June 2026). Cyber Blind field PWA: Vertex AI + Speech-to-Text; EU-region, GDPR-compliant.",
-        "Architected HABITAI, a LangGraph agent platform over the PHC ERP read replica and Zoho Bigin: rule-validation node, numeric cross-checks against tool outputs, self-healing SQL retries and a multi-provider LLM layer (Gemini/Vertex, Claude, Ollama), behind 11 operational dashboards. Fine-tuned a LoRA adapter on company ERP data (trained on Google Cloud) to give the PHC agent domain knowledge of the schema and business terms.",
-        "Built a multi-supplier quoting core (FastAPI, React, Postgres/pgvector) with deterministic price-grid lookups so tool-using LLMs cannot invent prices; Docling/Celery PDF ingestion loaded 236k price cells, covered by 60 test files. (alpha)",
-        "80+ production workflows; 55-project Innovation Hub (~465 h/month saved). ~12 staff use LLMs daily via API for routine work. Operate MCP agents in production to edit and automate Twenty CRM and Zoho Bigin, and to maintain 20 client WordPress sites. Fine-tuned Stable Diffusion SDXL LoRAs in ComfyUI for flooring product scenes: 8× visual output, 50+ scenes/month."
+        "Built a production read replica of two on-prem PHC ERPs (SQL Server) into cloud PostgreSQL every 15 minutes: 5M+ rows, 46 allowlisted tables, 99.1% sync success over 7 days; dbt semantic layer with 67 models, 114 tests and ~12k data-quality checks per week. Found deleted source records and a 200× currency error in PHC invoicing data; fixed both before any dashboard used them.",
+        "Built ZohoSync for the HabitArmos network of ~500 distributors (architects, builders, freelance installers).",
+        "EstoresRainha: ~15k customers registered in PHC; 20+ distributors. Baseline ~500–600 jobs per year (June 2026). Cyber Blind field PWA: Vertex AI + Speech-to-Text; hosted in the EU; GDPR-compliant.",
+        "Built HABITAI, a LangGraph agent platform over the PHC ERP read replica and Zoho Bigin: rule-validation node, numeric checks against tool outputs, self-healing SQL retries, and a multi-provider LLM layer (Gemini/Vertex, Claude, Ollama), behind 11 operational dashboards. Fine-tuned a LoRA adapter on company ERP data (trained on Google Cloud) so the PHC agent knows the schema and business terms.",
+        "Built a multi-supplier quoting core (FastAPI, React, Postgres/pgvector) with deterministic price-grid lookups so tool-using LLMs cannot invent prices; Docling/Celery PDF ingestion loaded 236k price cells, covered by 60 test files (alpha).",
+        "80+ production workflows; 55-project Innovation Hub (~465 hours/month saved). About 12 staff use LLMs daily via API for routine work. MCP agents in production edit and automate Twenty CRM and Zoho Bigin, and maintain 20 client WordPress sites. Fine-tuned Stable Diffusion SDXL LoRAs in ComfyUI for flooring product scenes: about 8× more visual output, 50+ scenes per month."
       ]
     },
     {
       "company": "ALYGEN (freelance B2B practice)",
       "location": "Portugal",
       "role": "Freelance consultant",
-      "period": "2021 · Present",
+      "period": "2021 – Present",
       "bullets": [
-        "€20k+ closed after auditing 6,000+ SMBs.",
+        "Closed €20k+ after auditing 6,000+ SMBs.",
         "Built Alygen CRM (personal project): sales stack with automated audits, lead scoring, and multi-channel outreach."
       ]
     }
   ],
   "leadership": [
-    "Introduced Kanban in 2020; rolled it to sales (Zoho Bigin) and to design and marketing.",
-    "Review junior developers' code. Coach ~40 operators on CRM, BI and daily tools."
+    "Introduced Kanban in 2020; rolled it out to sales (Zoho Bigin) and to design and marketing.",
+    "Review junior developers' code. Coach about 40 operators on CRM, BI, and daily tools."
   ],
   "projects": [
     {
       "id": "jobfinder_scout",
-      "title": "Jobfinder Scout · Agentic job-matching & CV tailoring (MIT)",
+      "title": "Jobfinder Scout – Agentic job-matching and CV tailoring (MIT)",
       "period": "",
       "company": "",
       "link": "https://github.com/alyekseyenko/linkedin-jobfinder-scout",
@@ -62,7 +62,7 @@
     },
     {
       "id": "praxis_alygen",
-      "title": "Praxis · Evaluation-first coding agents (alpha)",
+      "title": "Praxis – Evaluation-first coding agents (alpha)",
       "period": "",
       "company": "",
       "link": "https://github.com/alyekseyenko/praxis-alygen",
@@ -111,20 +111,20 @@
     },
     {
       "id": "blinds_field_ops_pwa",
-      "title": "Cyber Blind · Field Operations PWA",
-      "period": "2024 · Present",
+      "title": "Cyber Blind – Field Operations PWA",
+      "period": "2024 – Present",
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "link": "https://github.com/alyekseyenko/services-blinds",
       "problem": "Paper-based operations: no shared job status, handwritten technician notes, office staff unable to track quotes, complaints, scheduling, repairs, installs or measurements; customers calling to chase updates.",
-      "built": "Offline-first field PWA with Vertex AI + Speech-to-Text for voice data entry and customer intake. 20 active users across office, warehouse and field (40 planned).",
+      "built": "Offline-first field PWA with Vertex AI + Speech-to-Text for voice data entry and customer intake. 20 active users across office, warehouse, and field (40 planned).",
       "impact": [
         "From an estimated 35–50 services/month (manual paper count, no reliable record) to 120+ services/month tracked in the system, delivered by 8 field technicians.",
-        "On-site payment by technicians; real-time status per job; photo evidence on complaints.",
-        "Bulk scheduling, master-technician view, route planning on a map of busy/free technicians.",
-        "Paperless measurements in the app, all synced.",
-        "14–15 tracked pipeline stages with time-in-stage; direct status messages to customers (none before) and customer response-time tracking; average time per service type (install, repair/operation, measurement) and per technician, computed on the fastest 80% for fairness.",
-        "Connected to the warehouse for order status; link to the AI quoting app (orcamentos-ia) in alpha.",
-        "Trained staff on the system; iterating as new field cases are integrated."
+        "Technicians take payment on site; real-time status per job; photo evidence on complaints.",
+        "Bulk scheduling, lead-technician view, and map routing of busy and available technicians.",
+        "Measurements taken in the app and synced; no paper.",
+        "14–15 tracked pipeline stages with time in each stage; customers receive status messages (none previously) and response times are tracked; average time per service type (install, repair, measurement) and per technician, using the fastest 80% of jobs to limit outliers.",
+        "Connected to the warehouse for order status. Linked to the AI quoting app (orcamentos-ia; alpha).",
+        "Trained staff on the system. The app is updated as new field cases appear."
       ],
       "tech": [
         "Next.js",
@@ -163,11 +163,11 @@
       "tech": ["React", "Node.js", "FastAPI", "PostgreSQL", "pgvector"]
     }
   ],
-  "also_built": "Also: Container Risk Radar (fleet observability); Alygen CRM (personal project).",
+  "also_built": "Also built: Container Risk Radar (fleet observability) and Alygen CRM (personal project).",
   "community": [
     {
       "id": "lfg-valorant",
-      "title": "LFG Valorant · ~13k members",
+      "title": "LFG Valorant (~13k members)",
       "link": "https://github.com/alyekseyenko/lfgbot",
       "summary": "Valorant LFG community (~13k members). I own the Discord server and bot: FastAPI, PostgreSQL lobby state machine, React OAuth PWA; 380k+ LFG requests processed."
     }
@@ -186,7 +186,7 @@
       "LLM-as-judge evals",
       "LoRA fine-tuning",
       "SDXL (LoRAs)",
-      "Grok Bot (voice, MCP, routines — used and configured daily)"
+      "Grok Bot (voice, MCP, routines; used daily)"
     ],
     "Data": [
       "Data pipelines",
@@ -196,7 +196,7 @@
       "pgvector",
       "SQL Server"
     ],
-    "Languages & backend": [
+    "Languages & Backend": [
       "Python",
       "TypeScript",
       "FastAPI"

@@ -19,7 +19,7 @@ export function Timeline({ items }: { items: Experience[] }) {
               <h3 className="text-base font-medium text-foreground">{item.role}</h3>
               <p className="text-sm text-muted-foreground">
                 {item.company}
-                {item.location ? ` · ${item.location}` : ""}
+                {item.location ? `, ${item.location}` : ""}
               </p>
               {item.progression ? (
                 <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
