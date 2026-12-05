@@ -10,7 +10,7 @@
   },
   "summary": "Sole technology owner of a four-brand industrial group whose sales roughly doubled to ~€8.7M since I joined in 2020. I run the ERP replica (5M+ rows, 99.1% sync success over 7 days), CRM for ~500 distributors, a field app for 40 technicians plus warehouse and sales, and 80+ workflows.",
   "pending_confirmation": {
-    "about_reconciliation": "My reconciliation work caught a 2.5× revenue overstatement and a 200× currency bug before they reached leadership dashboards."
+    "about_currency_bug": "My reconciliation work caught a 200× currency bug before it reached leadership dashboards."
   },
   "highlights": [
     {
