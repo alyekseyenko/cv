@@ -12,7 +12,6 @@ export function CvPage() {
     "jobfinder_scout",
     "blinds_field_ops_pwa",
     "praxis_alygen",
-    "jinai_assistant",
   ];
   const selectedProjects = selectedProjectIds
     .map((id) => cv.projects.find((project) => project.id === id))

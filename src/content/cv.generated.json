@@ -73,16 +73,6 @@
       "tech": []
     },
     {
-      "id": "jinai_assistant",
-      "title": "JINAI · Multi-agent business assistant",
-      "period": "",
-      "company": "",
-      "problem": "",
-      "built": "LangGraph multi-agent assistant over PHC ERP, Zoho Bigin, WordPress and ads data, with Qdrant RAG, Langfuse tracing, Telegram interface and GDPR-aware model routing.",
-      "impact": [],
-      "tech": []
-    },
-    {
       "id": "phc_cloud_data_platform_elt",
       "title": "PHC ERP · Synced Cloud Replica & Semantic Layer",
       "period": "2025-2026",
