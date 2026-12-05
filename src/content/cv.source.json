@@ -43,7 +43,7 @@
         "Built HABITAI operations cockpit across 4 brands: MCP agent orchestration, multimodal RAG (Docling, ColPali, Qdrant), predictive inventory, Distribution 360, and executive KPI dashboards.",
         "Scaled 80+ production workflows (n8n, Zoho Flow, Make.com) to ~22.5k n8n runs/7d and ~4k Zoho Flow runs/month for ERP-CRM ingestion, alerts, and Discord observability.",
         "Ran 55-project Innovation Hub: ~465h/month saved, ~28-day average delivery, and ~2,890% modeled ROI on completed internal automation.",
-        "Coached ~40 staff and 2 junior developers while translating ERP and CRM data into KPIs for owners and a network of ~500 distributors (architects, builders and freelance installers) whose size moves with sales targets.",
+        "Coached ~40 staff and 2 junior developers while translating ERP and CRM data into KPIs for owners and the HabitArmos network of ~500 distributors (architects, builders and freelance installers) whose size moves with sales targets.",
         "Introduced Agile/Kanban in 2020 and trained the technical team on end-to-end pipeline work.",
         "Rolled the same Kanban model out to the HabitArmos sales team (Zoho Bigin CRM pipelines) and to the design and marketing team.",
         "Coordinate and support a UX/UI designer working with marketing and the CEO; track the graphic and UX/UI designers' projects in Trello, including status and time between pipeline stages."
@@ -55,8 +55,8 @@
       "role": "Senior AI Systems and Automation Engineer",
       "period": "Jan 2024 – Dec 2025",
       "bullets": [
-        "Built ZohoSync PHC SQL Server to Zoho Bigin (EU) for a network of ~500 distributors (architects, builders and freelance installers) whose size moves with sales targets: 893 accounts, 2,405 contacts, and ~2k pipeline records so reps track targets, gap-to-goal, and stalled deals.",
-        "Led ESTORESRAINHA digital turnaround for ~15k customers registered in PHC (~11.4k mapped from the cloud replica into Twenty CRM): replaced paper workflows with automated scheduling, catalog, service tracking, and agent-assisted CRM ingestion.",
+        "Built ZohoSync PHC SQL Server to Zoho Bigin (EU) for the HabitArmos network of ~500 distributors (architects, builders and freelance installers) whose size moves with sales targets: 893 accounts, 2,405 contacts, and ~2k pipeline records so reps track targets, gap-to-goal, and stalled deals.",
+        "Led ESTORESRAINHA digital turnaround for ~15k customers registered in PHC and 20+ distributors (~11.4k mapped from the cloud replica into Twenty CRM): replaced paper workflows with automated scheduling, catalog, service tracking, and agent-assisted CRM ingestion.",
         "Delivered app-tecnicos (services-blinds PWA) on Hetzner, rolling out to 40 field technicians, plus warehouse and sales teams: Next.js 16, offline-first Dexie queue, Google Maps routing, GraphQL Twenty CRM sync, transactional outbox, and GCP Speech-to-Text visit summaries.",
         "Engineered orcamentos-ia quoting platform (FastAPI + React): 124k+ deterministic pricing tiers across 20+ supplier price-list plug-ins with Docling/Celery PDF ingestion, cutting multi-brand quote generation from days to minutes.",
         "Built a production read replica of two on-prem PHC ERPs (Microsoft SQL Server): a secure tunnel and incremental sync feed cloud PostgreSQL every 15 minutes (5M+ rows, 46 allowlisted tables, 99.1% sync success over 7 days), with dbt semantic marts, Metabase dashboards and read-only MCP metric tools. While building it, surfaced deleted source records and a 200× currency error in PHC invoicing data, and fixed both before any dashboard used them."
@@ -88,7 +88,7 @@
     {
       "id": "habitai_unified_platform",
       "title": "HABITAI · Unified Operations & Intelligence Platform",
-      "context": "Unified operations cockpit for HABITARMOS GROUP · ERP, CRM, logistics, inventory AI, marketing ops, and owner KPIs. MCP agent for grounded PHC Q&A; ZohoSync for a network of ~500 distributors (architects, builders and freelance installers) whose size moves with sales targets; Twenty + n8n; app-tecnicos, orcamentos-ia, Risk Radar.",
+      "context": "Unified operations cockpit for HABITARMOS GROUP · ERP, CRM, logistics, inventory AI, marketing ops, and owner KPIs. MCP agent for grounded PHC Q&A; ZohoSync for the HabitArmos network of ~500 distributors (architects, builders and freelance installers) whose size moves with sales targets; Twenty + n8n; app-tecnicos, orcamentos-ia, Risk Radar.",
       "role": "Principal architect & builder · PHC bridges, BI modules, AI/RAG pipelines, marketing squad delivery, owner-facing KPIs",
       "period": "2023 – Present",
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
@@ -109,7 +109,7 @@
       ],
       "outcomes": [
         "Single source of truth across warehouses, distributors, finance, and field ops",
-        "ZohoSync + commercial dashboards: a network of ~500 distributors (architects, builders and freelance installers) whose size moves with sales targets, objectives vs invoicing",
+        "ZohoSync + commercial dashboards: the HabitArmos network of ~500 distributors (architects, builders and freelance installers) whose size moves with sales targets, objectives vs invoicing",
         "MCP + 80+ production workflows (~22.5k n8n runs in a recent 7-day sample)",
         "app-tecnicos rolling out to 40 field technicians, plus warehouse and sales teams; HabitArmos PHC revenue ~2x nominal since first year after join (not audited)"
       ]
@@ -117,7 +117,7 @@
     {
       "id": "zohosync_habitarmos",
       "title": "ZohoSync · PHC ERP ↔ Zoho Commercial Intelligence (HABITARMOS)",
-      "context": "PHC SQL Server ↔ Zoho Bigin bridge (Zoho EU) inside HABITARMOS/HABITAI: leadership and comerciais consult live ERP-backed KPIs online. Bigin: 893 accounts, 2,405 contacts, ~2k pipeline records (Oct 2026 API audit); a network of ~500 distributors (architects, builders and freelance installers) whose size moves with sales targets. Objectives, gap to target, stalled pipeline, problematic accounts, activity windows. FastAPI/Redis incremental sync in production at HABITARMOS.",
+      "context": "PHC SQL Server ↔ Zoho Bigin bridge (Zoho EU) inside HABITARMOS/HABITAI: leadership and comerciais consult live ERP-backed KPIs online. Bigin: 893 accounts, 2,405 contacts, ~2k pipeline records (Oct 2026 API audit); the HabitArmos network of ~500 distributors (architects, builders and freelance installers) whose size moves with sales targets. Objectives, gap to target, stalled pipeline, problematic accounts, activity windows. FastAPI/Redis incremental sync in production at HABITARMOS.",
       "role": "Architect & builder · PHC SQL integration, Zoho APIs, commercial KPIs, dashboards, sync engine",
       "period": "2023 – Present",
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
@@ -138,7 +138,7 @@
       ],
       "outcomes": [
         "Single online source for commercial KPIs synced from PHC · not disconnected spreadsheets",
-        "893 Bigin accounts / 2,405 contacts / ~2k pipeline records (Oct 2026); a network of ~500 distributors (architects, builders and freelance installers) whose size moves with sales targets, on PHC-backed objectives (gap, near-target, at-risk)",
+        "893 Bigin accounts / 2,405 contacts / ~2k pipeline records (Oct 2026); the HabitArmos network of ~500 distributors (architects, builders and freelance installers) whose size moves with sales targets, on PHC-backed objectives (gap, near-target, at-risk)",
         "Surfaces stalled pipeline time and problematic distributors for management coaching",
         "Feeds HABITAI Gestão de Comerciais / Distribution views and MCP ERP Q&A"
       ]
