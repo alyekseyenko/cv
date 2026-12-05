@@ -122,7 +122,8 @@
         "On-site payment by technicians; real-time status per job; photo evidence on complaints.",
         "Bulk scheduling, master-technician view, route planning on a map of busy/free technicians.",
         "Paperless measurements in the app, all synced.",
-        "Connected to the warehouse for order status; link to the AI quoting app (orcamentos-ia) in alpha."
+        "Connected to the warehouse for order status; link to the AI quoting app (orcamentos-ia) in alpha.",
+        "Trained staff on the system; iterating as new field cases are integrated."
       ],
       "tech": [
         "Next.js",
