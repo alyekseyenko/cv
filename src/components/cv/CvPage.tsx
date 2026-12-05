@@ -1,11 +1,4 @@
-import {
-  Container,
-  ProjectCard,
-  Section,
-  SkillGroup,
-  Timeline,
-  WorkList,
-} from "@/components/ds";
+import { Container, Section, SkillGroup, Timeline, WorkList } from "@/components/ds";
 import { HeroSection } from "@/components/cv/HeroSection";
 import { SiteNav } from "@/components/cv/SiteNav";
 import { ABOUT_PARAGRAPH } from "@/content/about-sales";
@@ -23,7 +16,7 @@ export function CvPage() {
         <Container>
           <HeroSection info={cv.personal_info} />
 
-          <Section id="about" title="About">
+          <Section id="about" title="Summary">
             <p className="max-w-3xl text-sm leading-relaxed text-foreground/90 sm:text-base">
               {ABOUT_PARAGRAPH}
             </p>
@@ -48,30 +41,7 @@ export function CvPage() {
             </Section>
           ) : null}
 
-          <Section
-            id="projects"
-            title="Selected systems"
-            subtitle="Production platforms and data pipelines I architected and operate."
-          >
-            <div className="grid grid-cols-1 gap-4 md:grid-cols-2 md:items-start">
-              {cv.projects.map((project) => (
-                <ProjectCard key={project.id} project={project} />
-              ))}
-            </div>
-            {cv.also_built ? (
-              <p className="mt-6 text-sm leading-relaxed text-muted-foreground">
-                {cv.also_built}
-              </p>
-            ) : null}
-          </Section>
-
-          {cv.community.length > 0 ? (
-            <Section id="community" title="Community projects">
-              <WorkList items={cv.community} />
-            </Section>
-          ) : null}
-
-          <Section id="skills" title="Technical stack">
+          <Section id="skills" title="Skills">
             <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
               {skillEntries.map(([name, skills]) => (
                 <div
@@ -88,58 +58,13 @@ export function CvPage() {
             </div>
           </Section>
 
-          <Section id="education" title="Education" className="pb-0">
-            <ul className="space-y-4">
-              {cv.education.map((ed) => (
-                <li key={ed.degree} className="print-break-inside-avoid">
-                  <h3 className="text-sm font-medium">{ed.degree}</h3>
-                  <p className="text-sm text-muted-foreground">
-                    {ed.institution} · {ed.details}
-                  </p>
-                  {ed.honors ? (
-                    <p className="mt-1 text-xs text-muted-foreground">{ed.honors}</p>
-                  ) : null}
-                  {ed.supplementary ? (
-                    <p className="mt-1 text-xs text-muted-foreground">
-                      {ed.supplementary}
-                    </p>
-                  ) : null}
-                </li>
-              ))}
-            </ul>
-          </Section>
-
-          <Section id="certifications" title="Certifications">
-            <ul className="space-y-2 text-sm">
-              {cv.certifications.map((cert) => (
-                <li key={cert.name} className="break-inside-avoid text-foreground/85">
-                  <span className="font-medium">{cert.name}</span>
-                  {cert.issuer ? (
-                    <span className="text-muted-foreground">
-                      {" "}
-                      · {cert.issuer}
-                      {cert.issued ? ` (${cert.issued})` : ""}
-                    </span>
-                  ) : null}
-                </li>
-              ))}
-            </ul>
-          </Section>
-
-          <Section id="languages" title="Languages" className="pb-20">
-            <ul className="flex flex-wrap gap-x-4 gap-y-1 text-sm text-foreground/85">
-              {cv.languages.map((lang) => (
-                <li key={lang}>{lang}</li>
-              ))}
-            </ul>
-          </Section>
+          {cv.community.length > 0 ? (
+            <Section id="community" title="Community projects" className="pb-20">
+              <WorkList items={cv.community} />
+            </Section>
+          ) : null}
         </Container>
       </main>
-      <footer className="border-t border-border/60 py-8 text-center text-xs text-muted-foreground">
-        <Container>
-          © {new Date().getFullYear()} {cv.personal_info.name}
-        </Container>
-      </footer>
     </>
   );
 }

@@ -8,7 +8,7 @@ export const cvPublic: CvData = {
       "Sole technology owner of the ERP data platform, CRM, field app and automation for a four-brand industrial group",
     email: "vadymalyekseyenko@gmail.com",
     phone: "+351910799500",
-    location: "Portugal · remote (EU / US)",
+    location: "Portugal",
     website: "https://www.linkedin.com/in/vadym-alyekseyenko-0113b11b0/",
     github: "https://github.com/alyekseyenko",
   },
@@ -29,12 +29,6 @@ export const cvPublic: CvData = {
       link: "https://github.com/alyekseyenko/lfgbot",
       summary:
         "Portugal's largest Valorant LFG community (~13k members). Owner and builder of the Discord server and its bot: FastAPI, PostgreSQL lobby state machine, React OAuth PWA; 380k+ LFG requests processed.",
-    },
-    {
-      id: "jobfinder-scout",
-      title: "LinkedIn Jobfinder Scout (MIT, open source)",
-      link: "https://github.com/alyekseyenko/linkedin-jobfinder-scout",
-      summary: "Agentic career matching, structured CV ingestion, and ATS PDF export.",
     },
   ],
   other_work: [],
@@ -80,7 +74,7 @@ export const cvPublic: CvData = {
     },
     {
       company: "ALYGEN (freelance B2B practice)",
-      location: "Portugal / Remote",
+      location: "Portugal",
       role: "Freelance B2B Automation & Digital Services Consultant",
       period: "2021 – Present",
       bullets: [

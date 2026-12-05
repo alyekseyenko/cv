@@ -108,7 +108,7 @@ export function HeroSection({
             className="no-print mt-2 inline-flex h-9 items-center justify-center gap-2 rounded-lg bg-foreground px-4 text-xs font-medium text-background transition-opacity hover:opacity-90"
           >
             <Download className="size-3.5" aria-hidden />
-            Download 2-Page ATS CV (PDF)
+            Download ATS CV (PDF)
           </a>
         </div>
       </div>

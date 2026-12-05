@@ -13,12 +13,11 @@ import { Download, Menu } from "lucide-react";
 import { useState } from "react";
 
 const LINKS = [
-  { href: "#about", label: "About" },
+  { href: "#about", label: "Summary" },
   { href: "#experience", label: "Experience" },
   { href: "#leadership", label: "Leadership" },
-  { href: "#projects", label: "Systems" },
+  { href: "#skills", label: "Skills" },
   { href: "#community", label: "Community" },
-  { href: "#skills", label: "Stack" },
 ];
 
 const PDF_HREF = "/Vadym_Alyekseyenko_CV.pdf";
@@ -69,7 +68,7 @@ export function SiteNav() {
             className="hidden h-8 items-center gap-1.5 rounded-md border border-border bg-background px-3 text-xs font-medium text-foreground transition-colors hover:bg-muted sm:inline-flex print:hidden"
           >
             <Download className="size-3.5 opacity-70" aria-hidden />
-            2-Page PDF
+            PDF
           </a>
           <Sheet open={open} onOpenChange={setOpen}>
             <SheetTrigger
@@ -99,7 +98,7 @@ export function SiteNav() {
                 className="mt-6 inline-flex h-9 w-full items-center justify-center gap-2 rounded-md bg-secondary px-4 text-sm font-medium text-secondary-foreground transition-colors hover:bg-secondary/80"
               >
                 <Download className="size-4 opacity-70" aria-hidden />
-                Download 2-Page PDF
+                Download PDF
               </a>
             </SheetContent>
           </Sheet>

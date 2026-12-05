@@ -118,44 +118,17 @@ def main() -> None:
     for item in cv["leadership"]:
         para(f"- {item}")
 
-    heading("Selected systems")
-    para("Production platforms and data pipelines I architected and operate.")
-    for proj in cv["projects"]:
-        ensure(36)
-        text(f"{proj['title']} ({proj['period']})", size=8.5, font="hebo", dy=11)
-        para(proj["built"])
-        para("Impact: " + "; ".join(proj["impact"]))
-        y += 2
-    if cv.get("also_built"):
-        para(cv["also_built"])
+    heading("Skills")
+    if cv.get("skill_methodology"):
+        para(cv["skill_methodology"])
+    for name, skills in cv["skill_groups"].items():
+        para(f"{name}: {', '.join(skills)}")
 
     heading("Community projects")
     for c in cv["community"]:
         text(c["title"], size=8.5, font="hebo", dy=11)
         para(c["summary"])
         y += 2
-
-    heading("Technical stack")
-    if cv.get("skill_methodology"):
-        para(cv["skill_methodology"])
-    for name, skills in cv["skill_groups"].items():
-        para(f"{name}: {', '.join(skills)}")
-
-    heading("Education")
-    for ed in cv["education"]:
-        para(f"{ed['degree']} — {ed['institution']} ({ed['details']})")
-
-    heading("Certifications")
-    for cert in cv["certifications"]:
-        extra = ""
-        if cert.get("issuer"):
-            extra = f" · {cert['issuer']}"
-            if cert.get("issued"):
-                extra += f" ({cert['issued']})"
-        para(f"{cert['name']}{extra}")
-
-    heading("Languages")
-    para(" · ".join(cv["languages"]))
 
     p.insert_text(
         (MARGIN, H - 18),

@@ -2,7 +2,7 @@
   "personal_info": {
     "title": "Applied AI & Automation Engineer",
     "tagline": "Sole technology owner of the ERP data platform, CRM, field app and automation for a four-brand industrial group",
-    "location": "Portugal · Remote (EU / US contractor)",
+    "location": "Portugal",
     "github": "https://github.com/alyekseyenko",
     "photo": "/profile.jpeg",
     "pdf_url": "/Vadym_Alyekseyenko_CV.pdf"
@@ -135,12 +135,6 @@
       "title": "LFG Valorant · ~13k members",
       "link": "https://github.com/alyekseyenko/lfgbot",
       "summary": "Portugal's largest Valorant LFG community (~13k members). Owner and builder of the Discord server and its bot: FastAPI, PostgreSQL lobby state machine, React OAuth PWA; 380k+ LFG requests processed."
-    },
-    {
-      "id": "jobfinder-scout",
-      "title": "LinkedIn Jobfinder Scout (MIT, open source)",
-      "link": "https://github.com/alyekseyenko/linkedin-jobfinder-scout",
-      "summary": "Agentic career matching, structured CV ingestion, and ATS PDF export."
     }
   ],
   "leadership": [
