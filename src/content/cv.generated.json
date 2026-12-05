@@ -37,7 +37,7 @@
       "period": "2021 – Present",
       "bullets": [
         "Closed €20k+ after auditing 6,000+ SMBs.",
-        "Built Alygen CRM (personal project): sales stack with automated audits, lead scoring, and multi-channel outreach."
+        "Built Alygen CRM, a sales stack with automated audits, lead scoring, and multi-channel outreach."
       ]
     }
   ],
@@ -186,7 +186,7 @@
       "LLM observability (Arize Phoenix / OpenTelemetry)",
       "LLM-as-judge evals",
       "LoRA fine-tuning",
-      "Stable Diffusion SDXL, LoRA, ComfyUI",
+      "SDXL (LoRAs)",
       "Grok Bot (voice, MCP, routines; used daily)"
     ],
     "Data": [

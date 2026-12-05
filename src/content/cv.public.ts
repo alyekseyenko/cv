@@ -79,7 +79,7 @@ export const cvPublic: CvData = {
       period: "2021 – Present",
       bullets: [
         "Run ALYGEN: web, automation, and digital operations for SMB clients with a focus on measurable leads and revenue.",
-        "Built Alygen CRM (personal project), a sales stack with automated audits, lead scoring, and multi-channel outreach.",
+        "Built Alygen CRM, a sales stack with automated audits, lead scoring, and multi-channel outreach.",
         "Long-term delivery for coaching and wellness clients: WordPress/WooCommerce properties, SEO, and event ticketing in production.",
       ],
     },
@@ -185,18 +185,23 @@ export const cvPublic: CvData = {
     },
   ],
   skill_methodology:
-    "Spec-driven development with AI coding agents (Grok Build): specs and AGENTS.md drive implementation, review and tests.",
+    "Spec-driven development with Grok Build: specs and AGENTS.md drive implementation, review and tests. Kanban / Agile.",
   skill_groups: {
     "AI & Agents": [
       "Production AI agents",
       "RAG",
       "LLMs",
-      "MCP (Model Context Protocol)",
+      "LangGraph",
+      "CrewAI",
+      "MCP (production: CRM and WordPress automation)",
       "LLM observability (Arize Phoenix / OpenTelemetry)",
       "LLM-as-judge evals",
-      "Grok Bot (voice & AI assistant; MCP connectors & routines — used and configured daily)",
+      "LoRA fine-tuning",
+      "SDXL (LoRAs)",
+      "Grok Bot (voice, MCP, routines; used daily)",
     ],
-    Data: ["Data pipelines", "dbt", "Metabase", "PostgreSQL", "SQL Server"],
+    Data: ["Data pipelines", "dbt", "Metabase", "PostgreSQL", "pgvector", "SQL Server"],
+    "Languages & Backend": ["Python", "TypeScript", "FastAPI"],
     "Automation & Integration": ["n8n automations", "Mattermost", "Trello"],
     "Infra & Cloud": [
       "Google Cloud (Vertex AI, Speech-to-Text, Google APIs) in production",
@@ -235,35 +240,13 @@ export const cvPublic: CvData = {
       issued: "2026",
     },
     {
-      name: "Machine Learning",
-      issuer: "DeepLearning.AI",
-      issued: "2026",
-    },
-    {
-      name: "Generative AI Leader",
-      issuer: "Google Cloud",
-    },
-    {
       name: "Professional Scrum Master I (PSM I)",
+      issuer: "Scrum.org",
     },
     {
-      name: "Google Advanced Data Analytics",
-      issuer: "Google",
-    },
-    {
-      name: "Google IT Automation with Python",
-      issuer: "Google",
-      issued: "2026",
-    },
-    {
-      name: "IBM AI Product Manager",
-      issuer: "IBM",
-      issued: "2025",
-    },
-    {
-      name: "Google UX Design",
-      issuer: "Google",
-      issued: "2025",
+      name: "English Communication for Tech Professionals",
+      issuer: "Arizona State University",
+      issued: "2024",
     },
   ],
 };
