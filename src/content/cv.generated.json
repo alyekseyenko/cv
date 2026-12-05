@@ -118,7 +118,7 @@
       "problem": "Paper-based operations: no shared job status, handwritten technician notes, office staff unable to track quotes, complaints, scheduling, repairs, installs or measurements; customers calling to chase updates.",
       "built": "Offline-first field PWA with Vertex AI + Speech-to-Text for voice data entry and customer intake. 20 active users across office, warehouse and field (40 planned plus warehouse and sales), EU-region, GDPR-compliant.",
       "impact": [
-        "120+ services/month now tracked (previously not measurable), delivered by 8 field technicians.",
+        "From an estimated 35–50 services/month (manual paper count, no reliable record) to 120+ services/month tracked in the system.",
         "On-site payment by technicians; real-time status per job; photo evidence on complaints.",
         "Bulk scheduling, master-technician view, route planning on a map of busy/free technicians.",
         "Paperless measurements in the app, all synced.",
