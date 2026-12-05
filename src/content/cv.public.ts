@@ -65,7 +65,7 @@ export const cvPublic: CvData = {
       company: "HABITARMOS / ESTORESRAINHA GROUP",
       location: "Portugal",
       role: "Software and Automation Developer",
-      period: "Jul 2020 – Dec 2023",
+      period: "Jun 2020 – Dec 2023",
       bullets: [
         "Created the group web presence across four brands on WordPress, including ARKITEK and SKUBA catalog sites with strong SEO.",
         "Introduced automation for catalog visuals and SKU matching using generative and computer-vision pipelines.",

@@ -36,7 +36,7 @@
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "location": "Portugal",
       "role": "Digital Transformation Lead & AI/Automation Engineer",
-      "period": "Jan 2026 – Present",
+      "period": "Jun 2020 – Present",
       "bullets": [
         "Contributed to owner-partner digital programs (CRM, automation, field systems) while HabitArmos PHC commercial volume grew ~2x nominal (~+60% in real terms) vs the first year after joining (internal figures; growth not profit).",
         "Built a production read replica of two on-prem PHC ERPs (Microsoft SQL Server): a secure tunnel and incremental sync feed cloud PostgreSQL every 15 minutes (5M+ rows, 46 allowlisted tables, 99.1% sync success over 7 days), with dbt semantic marts, Metabase dashboards and read-only MCP metric tools. While building it, surfaced deleted source records and a 200× currency error in PHC invoicing data, and fixed both before any dashboard used them.",
@@ -66,7 +66,7 @@
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "location": "Portugal",
       "role": "Software and Automation Developer",
-      "period": "Jul 2020 – Dec 2023",
+      "period": "Jun 2020 – Dec 2023",
       "bullets": [
         "Built the group's web footprint from zero across 4 brands: corporate sites habitarmos.com & estoresrainha.com (WordPress) and catalog properties arkitek.pt & skuba.com.pt (WordPress), scaling ARKITEK/SKUBA to 15k+ combined monthly visits through technical SEO and catalog storytelling.",
         "Automated product visual generation with custom Stable Diffusion SDXL LoRAs via ComfyUI and built multimodal computer-vision pipelines for SKU matching and catalog synchronization."
