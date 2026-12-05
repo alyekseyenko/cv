@@ -73,7 +73,7 @@ const SKILL_GROUPS = {
     "PHC ERP",
     "Process Automation",
   ],
-  Design: ["UX Design", "Figma", "SEO", "Digital Marketing", "e-Commerce", "WordPress"],
+  Design: ["UX Design", "SEO", "Digital Marketing", "e-Commerce", "WordPress"],
 };
 
 const COPY_FIXES = [

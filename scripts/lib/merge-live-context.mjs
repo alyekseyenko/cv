@@ -26,7 +26,7 @@ export function syncHighlightsFromRaw(raw, baselineHighlights) {
         value: m.production_workflows || item.value,
       };
     }
-    if (/Governed ERP read replica/i.test(item.label) && m.phc_replica_snapshot?.raw_rows_total) {
+    if (/PHC ERP synced replica|Governed ERP read replica/i.test(item.label) && m.phc_replica_snapshot?.raw_rows_total) {
       return {
         ...item,
         value: `${formatK(m.phc_replica_snapshot.raw_rows_total)} rows`,

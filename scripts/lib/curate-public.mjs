@@ -74,8 +74,14 @@ const COPY_FIXES = [
     /WordPress for corporate \(faster editorial\) and hand-built HTML for ARKITEK\/SKUBA/gi,
     "custom HTML/CSS for habitarmos.com and estoresrainha.com and WordPress catalogs on arkitek.pt and skuba.com.pt",
   ],
-  [/BA in Graphic and Multimedia Design/gi, "BA in Multimedia Design"],
-  [/\b40 daily users\b/gi, "~20 people"],
+  [
+    /\b40 daily users\b/gi,
+    "rolling out to 40 field technicians, plus warehouse and sales teams",
+  ],
+  [
+    /\b40 people use the app\b/gi,
+    "rolling out to 40 field technicians, plus warehouse and sales teams",
+  ],
 ];
 
 export function normalizeCopy(text) {
@@ -116,7 +122,7 @@ function curateExperience(experience) {
     bullets: (role.bullets ?? [])
       .map((b) => normalizeCopy(b))
       .filter((b) => b && !BULLET_BLOCK_RE.test(b))
-      .slice(0, 5),
+      .slice(0, 9),
   }));
 }
 
@@ -148,13 +154,17 @@ function buildSkillGroups(hardSkills) {
 
 function curateCertifications(certs, allowlist) {
   const allowed = new Set(allowlist);
+  const psm = "Professional Scrum Master I (PSM I)";
   return (certs ?? [])
-    .filter((c) => allowed.has(c.name) && Boolean(c.issued))
-    .map(({ name, issuer, issued }) => ({
-      name,
-      issuer,
-      issued: String(issued).slice(0, 4),
-    }));
+    .filter((c) => allowed.has(c.name) && (Boolean(c.issued) || c.name === psm))
+    .map(({ name, issuer, issued }) => {
+      if (name === psm) return { name };
+      return {
+        name,
+        issuer,
+        issued: String(issued).slice(0, 4),
+      };
+    });
 }
 
 function safePublicLink(rawProject, overlay) {

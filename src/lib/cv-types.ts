@@ -42,7 +42,7 @@ export type OtherWork = {
 
 export type Certification = {
   name: string;
-  issuer: string;
+  issuer?: string;
   issued?: string;
 };
 

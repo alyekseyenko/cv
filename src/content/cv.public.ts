@@ -3,9 +3,9 @@ import type { CvData } from "@/lib/cv-types";
 export const cvPublic: CvData = {
   personal_info: {
     name: "Vadym Alyekseyenko",
-    title: "AI & Automation Engineer · Digital Transformation Lead",
+    title: "Applied AI & Automation Engineer",
     tagline:
-      "I build and run production AI and automation systems for a four-brand group, partnering with owners on strategy and delivery.",
+      "Sole technology owner of the ERP data platform, CRM, field app and automation for a four-brand industrial group",
     email: "vadymalyekseyenko@gmail.com",
     phone: "+351910799500",
     location: "Portugal · remote (EU / US)",
@@ -13,12 +13,12 @@ export const cvPublic: CvData = {
     github: "https://github.com/alyekseyenko",
   },
   summary:
-    "I lead digital transformation and hands-on engineering for HABITARMOS / ESTORESRAINHA GROUP: ERP and CRM data platforms, field apps, quoting, observability, and agent-assisted operations. I work directly with owners, coach cross-functional teams, and ship software that stays in production. On the side I run ALYGEN, a freelance B2B practice focused on automation and web delivery for SMBs.",
+    "I own the systems I built for HABITARMOS / ESTORESRAINHA GROUP: the ERP data platform, CRM, field app, quoting, observability, and automation. I work directly with owners, coach cross-functional teams, and ship software that stays in production. On the side I run ALYGEN, a freelance B2B practice focused on automation and web delivery for SMBs.",
   highlights: [
     { label: "Production workflows", value: "80+" },
     { label: "Hours saved monthly", value: "~465h" },
-    { label: "Daily field app users", value: "40" },
-    { label: "Distributors synced", value: "500+" },
+    { label: "Rolling out, plus warehouse and sales", value: "40 field technicians" },
+    { label: "Distributors (architects, builders, installers)", value: "~500" },
     { label: "ERP rows in cloud replica", value: "5M+" },
   ],
   experience: [
@@ -29,9 +29,12 @@ export const cvPublic: CvData = {
       period: "Jan 2026 – Present",
       bullets: [
         "Own the group digital roadmap across four brands: CRM, automation, field systems, and executive visibility.",
-        "Delivered a governed PHC ERP cloud read replica with analytics marts so leadership and CRM use consistent data instead of ad-hoc SQL.",
+        "PHC stays on the internal Microsoft SQL Server. A secure tunnel and dbt replicate it to cloud PostgreSQL with several write schemas and faster access, so leadership and CRM use a synced replica rather than ad-hoc SQL. Not a full migration. While building the replica, surfaced deleted records in the source data that would have corrupted reporting, and fixed them before any dashboard used them.",
         "Built the HABITAI operations layer: agent tooling, inventory and logistics workflows, and KPI surfaces for owners.",
         "Scaled production automation (n8n, Zoho Flow, Make.com) and ran a 55-project Innovation Hub with about 465 hours saved per month and roughly 28-day average delivery.",
+        "Introduced Agile/Kanban in 2020 and trained the technical team on end-to-end pipeline work.",
+        "Rolled the same Kanban model out to the HabitArmos sales team (Zoho Bigin CRM pipelines) and to the design and marketing team.",
+        "Coordinate and support a UX/UI designer working with marketing and the CEO; track the graphic and UX/UI designers' projects in Trello, including status and time between pipeline stages.",
       ],
     },
     {
@@ -40,7 +43,7 @@ export const cvPublic: CvData = {
       role: "Senior AI Systems and Automation Engineer",
       period: "Jan 2024 – Dec 2025",
       bullets: [
-        "Connected PHC ERP to Zoho Bigin for 500+ distributors with accounts, contacts, and pipeline visibility for sales.",
+        "Connected PHC ERP to Zoho Bigin for a network of ~500 distributors (architects, builders and freelance installers) whose size moves with sales targets, with accounts, contacts, and pipeline visibility for sales.",
         "Led the ESTORESRAINHA digital turnaround: scheduling, catalog, service tracking, and CRM ingestion for 15k+ customers.",
         "Shipped the field PWA (app-tecnicos) for technicians and warehouse teams: offline-first sync, maps, and CRM integration.",
         "Built orcamentos-ia, a multi-supplier quoting platform that turns field measurements into auditable proposals in minutes.",
@@ -88,13 +91,13 @@ export const cvPublic: CvData = {
     },
     {
       id: "phc_replica",
-      title: "PHC ERP · Cloud Read Replica",
+      title: "PHC ERP · Synced Cloud Replica",
       period: "2024 – Present",
       company: "HABITARMOS / ESTORESRAINHA GROUP",
       problem:
         "CRM and automations could not safely use live ERP data without exposing on-prem SQL or copying numbers by hand.",
       built:
-        "Hybrid sync to PostgreSQL on a VPS, dbt marts, role-scoped access, and executive dashboards for two PHC tenants.",
+        "PHC stays on the internal Microsoft SQL Server. A secure tunnel and dbt replicate it to cloud PostgreSQL with several write schemas and faster access, with semantic marts and executive dashboards for two PHC tenants. Replica with sync, not a full migration. While building the replica, surfaced deleted records in the source data that would have corrupted reporting, and fixed them before any dashboard used them.",
       impact: [
         "5M+ rows available for CRM, alerts, and BI without opening ERP to the internet.",
         "Leadership dashboards on governed metrics instead of one-off exports.",
@@ -113,7 +116,7 @@ export const cvPublic: CvData = {
       built:
         "Production PWA with offline queue, maps and routing, warehouse module, and Twenty CRM sync on Hetzner.",
       impact: [
-        "40 people use the app daily across field, warehouse, dispatch, and office.",
+        "Rolling out to 40 field technicians, plus warehouse and sales teams.",
         "Measurements and visit status replay safely when connectivity returns.",
         "Single operational picture when customers ask who is scheduled and where.",
       ],
@@ -174,7 +177,7 @@ export const cvPublic: CvData = {
       id: "zohosync",
       title: "ZohoSync · PHC to Zoho Bigin",
       summary:
-        "Commercial sync for 500+ distributors: accounts, contacts, pipeline, and rep KPIs from ERP truth.",
+        "Commercial sync for a network of ~500 distributors (architects, builders and freelance installers) whose size moves with sales targets: accounts, contacts, pipeline, and rep KPIs from ERP truth.",
     },
     {
       id: "brand_sites",
@@ -297,8 +300,6 @@ export const cvPublic: CvData = {
     },
     {
       name: "Professional Scrum Master I (PSM I)",
-      issuer: "Scrum.org",
-      issued: "2026",
     },
     {
       name: "Google Advanced Data Analytics",

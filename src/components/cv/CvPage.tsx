@@ -102,11 +102,13 @@ export function CvPage() {
                       className="break-inside-avoid text-foreground/85"
                     >
                       <span className="font-medium">{cert.name}</span>
-                      <span className="text-muted-foreground">
-                        {" "}
-                        · {cert.issuer}
-                        {cert.issued ? ` (${cert.issued})` : ""}
-                      </span>
+                      {cert.issuer ? (
+                        <span className="text-muted-foreground">
+                          {" "}
+                          · {cert.issuer}
+                          {cert.issued ? ` (${cert.issued})` : ""}
+                        </span>
+                      ) : null}
                     </li>
                   ))}
                 </ul>

@@ -1,14 +1,14 @@
 {
   "personal_info": {
     "name": "Vadym Alyekseyenko",
-    "title": "Digital Transformation Lead & AI/Automation Engineer",
+    "title": "Applied AI & Automation Engineer",
     "email": "vadymalyekseyenko@gmail.com",
     "phone": "+351910799500",
     "location": "Portugal · EU remote · US remote (contractor)",
     "website": "https://www.linkedin.com/in/vadym-alyekseyenko-0113b11b0/",
     "github": "https://github.com/alyekseyenko"
   },
-  "summary": "Digital transformation and AI automation lead for HABITARMOS / ESTORESRAINHA GROUP (four brands): built HABITAI cockpit unifying ERP, CRM, logistics, inventory AI, marketing ops, and field apps. Architected PHC cloud read-replica (5M+ rows, dbt marts, Metabase BI for leadership) and 80+ production workflows (~22.5k n8n runs/7d; n8n, Zoho Flow, Make.com). Innovation Hub: 55 projects, ~465h/month saved. Partner to owners; coach ~40 staff. Freelance B2B practice (ALYGEN): €20k+ closed client work, 6,000+ automated audits.",
+  "summary": "I own the systems I built for HABITARMOS / ESTORESRAINHA GROUP (four brands): the HABITAI cockpit across ERP, CRM, logistics, inventory AI, marketing ops, and field apps, plus 80+ production workflows. PHC stays on the internal Microsoft SQL Server; a secure tunnel and dbt replicate it to cloud PostgreSQL with several write schemas and faster access (5M+ rows, dbt marts, Metabase BI for leadership). Replica with sync, not a full migration. Innovation Hub: 55 projects, ~465h/month saved. Partner to owners; coach ~40 staff. Freelance B2B practice (ALYGEN): €20k+ closed client work, 6,000+ automated audits.",
   "highlights": [
     {
       "label": "Production workflows",
@@ -39,11 +39,14 @@
       "period": "Jan 2026 – Present",
       "bullets": [
         "Contributed to owner-partner digital programs (CRM, automation, field systems) while HabitArmos PHC commercial volume grew ~2x nominal (~+60% in real terms) vs the first year after joining (internal figures; growth not profit).",
-        "Architected a production PHC ERP cloud read replica (5M+ rows, ~8.9 GB PostgreSQL, 24+22 tables, 15-min sync, 99.1% reliability) with dbt marts, Metabase executive dashboards (Docker, SSH tunnel to VPS), and MCP metric tools so leadership and CRM use governed data, not LAN SQL.",
+        "PHC stays on the internal Microsoft SQL Server. A secure tunnel and dbt replicate it to cloud PostgreSQL with several write schemas and faster access (5M+ rows, ~8.9 GB, 24+22 tables, 15-min sync, 99.1% reliability), with semantic marts, Metabase executive dashboards, and MCP metric tools. Replica with sync, not a full migration. While building the replica, surfaced deleted records in the source data that would have corrupted reporting, and fixed them before any dashboard used them.",
         "Built HABITAI operations cockpit across 4 brands: MCP agent orchestration, multimodal RAG (Docling, ColPali, Qdrant), predictive inventory, Distribution 360, and executive KPI dashboards.",
         "Scaled 80+ production workflows (n8n, Zoho Flow, Make.com) to ~22.5k n8n runs/7d and ~4k Zoho Flow runs/month for ERP-CRM ingestion, alerts, and Discord observability.",
         "Ran 55-project Innovation Hub: ~465h/month saved, ~28-day average delivery, and ~2,890% modeled ROI on completed internal automation.",
-        "Coached ~40 staff and led UX/UI, graphic design, and 2 junior developers while translating ERP and CRM data into KPIs for owners and a 500+ distributor network."
+        "Coached ~40 staff and 2 junior developers while translating ERP and CRM data into KPIs for owners and a network of ~500 distributors (architects, builders and freelance installers) whose size moves with sales targets.",
+        "Introduced Agile/Kanban in 2020 and trained the technical team on end-to-end pipeline work.",
+        "Rolled the same Kanban model out to the HabitArmos sales team (Zoho Bigin CRM pipelines) and to the design and marketing team.",
+        "Coordinate and support a UX/UI designer working with marketing and the CEO; track the graphic and UX/UI designers' projects in Trello, including status and time between pipeline stages."
       ]
     },
     {
@@ -52,11 +55,11 @@
       "role": "Senior AI Systems and Automation Engineer",
       "period": "Jan 2024 – Dec 2025",
       "bullets": [
-        "Built ZohoSync PHC SQL Server to Zoho Bigin (EU) for 500+ distributors: 893 accounts, 2,405 contacts, and ~2k pipeline records so reps track targets, gap-to-goal, and stalled deals.",
+        "Built ZohoSync PHC SQL Server to Zoho Bigin (EU) for a network of ~500 distributors (architects, builders and freelance installers) whose size moves with sales targets: 893 accounts, 2,405 contacts, and ~2k pipeline records so reps track targets, gap-to-goal, and stalled deals.",
         "Led ESTORESRAINHA digital turnaround for 15k+ customers (~11.4k mapped from the cloud replica into Twenty CRM): replaced paper workflows with automated scheduling, catalog, service tracking, and agent-assisted CRM ingestion.",
-        "Delivered app-tecnicos (services-blinds PWA) in production on Hetzner for 40 daily users across technicians, warehouse, dispatch, and office: Next.js 16, offline-first Dexie queue, Google Maps routing, GraphQL Twenty CRM sync, transactional outbox, and GCP Speech-to-Text visit summaries.",
+        "Delivered app-tecnicos (services-blinds PWA) on Hetzner, rolling out to 40 field technicians, plus warehouse and sales teams: Next.js 16, offline-first Dexie queue, Google Maps routing, GraphQL Twenty CRM sync, transactional outbox, and GCP Speech-to-Text visit summaries.",
         "Engineered orcamentos-ia quoting platform (FastAPI + React): 124k+ deterministic pricing tiers across 20+ supplier price-list plug-ins with Docling/Celery PDF ingestion, cutting multi-brand quote generation from days to minutes with zero price hallucination.",
-        "Shipped the PHC ERP cloud read replica (Oct 2026): wave-4 allowlisted PHC tables, dbt marts, and PII-scoped agent roles decoupling CRM and workflows from on-prem SQL Server."
+        "Shipped the PHC replica (Oct 2026), not a cloud migration: PHC stays on the internal Microsoft SQL Server; a secure tunnel and dbt replicate it to cloud PostgreSQL with several write schemas and faster access (wave-4 allowlisted tables, semantic marts, PII-scoped agent roles). While building the replica, surfaced deleted records in the source data that would have corrupted reporting, and fixed them before any dashboard used them."
       ]
     },
     {
@@ -85,7 +88,7 @@
     {
       "id": "habitai_unified_platform",
       "title": "HABITAI · Unified Operations & Intelligence Platform",
-      "context": "Unified operations cockpit for HABITARMOS GROUP · ERP, CRM, logistics, inventory AI, marketing ops, and owner KPIs. MCP agent for grounded PHC Q&A; ZohoSync (500+ distributors); Twenty + n8n; app-tecnicos, orcamentos-ia, Risk Radar.",
+      "context": "Unified operations cockpit for HABITARMOS GROUP · ERP, CRM, logistics, inventory AI, marketing ops, and owner KPIs. MCP agent for grounded PHC Q&A; ZohoSync for a network of ~500 distributors (architects, builders and freelance installers) whose size moves with sales targets; Twenty + n8n; app-tecnicos, orcamentos-ia, Risk Radar.",
       "role": "Principal architect & builder · PHC bridges, BI modules, AI/RAG pipelines, marketing squad delivery, owner-facing KPIs",
       "period": "2023 – Present",
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
@@ -106,15 +109,15 @@
       ],
       "outcomes": [
         "Single source of truth across warehouses, distributors, finance, and field ops",
-        "ZohoSync + commercial dashboards: 500+ distributors, objectives vs invoicing",
+        "ZohoSync + commercial dashboards: a network of ~500 distributors (architects, builders and freelance installers) whose size moves with sales targets, objectives vs invoicing",
         "MCP + 80+ production workflows (~22.5k n8n runs in a recent 7-day sample)",
-        "app-tecnicos in production (40 users); HabitArmos PHC revenue ~2x nominal since first year after join (not audited)"
+        "app-tecnicos rolling out to 40 field technicians, plus warehouse and sales teams; HabitArmos PHC revenue ~2x nominal since first year after join (not audited)"
       ]
     },
     {
       "id": "zohosync_habitarmos",
       "title": "ZohoSync · PHC ERP ↔ Zoho Commercial Intelligence (HABITARMOS)",
-      "context": "PHC SQL Server ↔ Zoho Bigin bridge (Zoho EU) inside HABITARMOS/HABITAI: leadership and comerciais consult live ERP-backed KPIs online. Bigin: 893 accounts, 2,405 contacts, ~2k pipeline records (Oct 2026 API audit); distributor network 500+. Objectives, gap to target, stalled pipeline, problematic accounts, activity windows. FastAPI/Redis incremental sync in production at HABITARMOS.",
+      "context": "PHC SQL Server ↔ Zoho Bigin bridge (Zoho EU) inside HABITARMOS/HABITAI: leadership and comerciais consult live ERP-backed KPIs online. Bigin: 893 accounts, 2,405 contacts, ~2k pipeline records (Oct 2026 API audit); a network of ~500 distributors (architects, builders and freelance installers) whose size moves with sales targets. Objectives, gap to target, stalled pipeline, problematic accounts, activity windows. FastAPI/Redis incremental sync in production at HABITARMOS.",
       "role": "Architect & builder · PHC SQL integration, Zoho APIs, commercial KPIs, dashboards, sync engine",
       "period": "2023 – Present",
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
@@ -135,15 +138,15 @@
       ],
       "outcomes": [
         "Single online source for commercial KPIs synced from PHC · not disconnected spreadsheets",
-        "893 Bigin accounts / 2,405 contacts / ~2k pipeline records (Oct 2026); 500+ distributor network on PHC-backed objectives (gap, near-target, at-risk)",
+        "893 Bigin accounts / 2,405 contacts / ~2k pipeline records (Oct 2026); a network of ~500 distributors (architects, builders and freelance installers) whose size moves with sales targets, on PHC-backed objectives (gap, near-target, at-risk)",
         "Surfaces stalled pipeline time and problematic distributors for management coaching",
         "Feeds HABITAI Gestão de Comerciais / Distribution views and MCP ERP Q&A"
       ]
     },
     {
       "id": "phc_cloud_data_platform_elt",
-      "title": "PHC ERP → Cloud Read Replica (HabitArmos + Estores Rainha)",
-      "context": "Group with two PHC Advanced databases on SQL Server (HabitArmos and Estores Rainha). Read-only cloud replica on a Hetzner VPS for CRM pipelines and alerts · without exposing ERP to the internet or wiring n8n directly to LAN SQL Server. Sync agent on the company PC + PostgreSQL (repo: habitarmos-phc-replica), live since Oct 2026. Oct 2026 snapshot (11:21): ~8.9 GB Postgres (~4.8 GB HA + ~3.8 GB ES), 5M+ raw rows (~5.4M sum of tables; HabitArmos ~3.01M / 24 tables, Estores ~2.35M / 22 tables, wave 4 on both tenants). PHC catalog ~14.9k base tables combined; replication is allowlisted (core + wave 4), not a full clone.",
+      "title": "PHC ERP → Synced Cloud Replica (HabitArmos + Estores Rainha)",
+      "context": "Group with two PHC Advanced databases on SQL Server (HabitArmos and Estores Rainha). PHC stays on the internal Microsoft SQL Server. A secure tunnel and dbt replicate it to cloud PostgreSQL with several write schemas and faster access, for CRM pipelines and alerts, without exposing ERP to the internet or wiring n8n directly to LAN SQL Server. Replica with sync, not a full migration. Sync agent on the company PC + PostgreSQL (repo: habitarmos-phc-replica), live since Oct 2026. Oct 2026 snapshot (11:21): ~8.9 GB Postgres (~4.8 GB HA + ~3.8 GB ES), 5M+ raw rows (~5.4M sum of tables; HabitArmos ~3.01M / 24 tables, Estores ~2.35M / 22 tables, wave 4 on both tenants). PHC catalog ~14.9k base tables combined; replication is allowlisted (core + wave 4), not a full clone. While building the replica, surfaced deleted records in the source data that would have corrupted reporting, and fixed them before any dashboard used them.",
       "role": "Principal data engineer & architect · hybrid sync, dbt warehouse, CRM decoupling, IaC, ADR",
       "period": "2025 – 2026",
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
@@ -173,7 +176,7 @@
       "id": "habitarmos_multibrand_websites",
       "title": "HABITARMOS GROUP · Corporate & Brand Websites",
       "context": "Early tenure: brands had little or no usable web presence. I delivered and maintain the public sites for both companies and flooring brands · WordPress across all four brand sites (corporate and ARKITEK/SKUBA catalogs). Outcome matters more than stack: discoverability, leads, and brand credibility for distributors.",
-      "role": "Builder & maintainer · UX with marketing/design squad, SEO, hosting, incremental updates",
+      "role": "Builder & maintainer · marketing squad, SEO, hosting, incremental updates",
       "period": "2020 – Present",
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "portfolio_priority": "unset",
@@ -239,7 +242,7 @@
     {
       "id": "blinds_field_ops_pwa",
       "title": "ESTORESRAINHA app-tecnicos · Field Operations PWA (ANETS)",
-      "context": "ESTORESRAINHA GROUP ran largely on paper: poor information flow, slow customer responses, complaints, technicians losing hours and fuel on inefficient routes, and clients waiting weeks for service with no single source of truth. The app-tecnicos field PWA (repo: services-blinds) is in production on Hetzner; 40 people use the app. ANETS is the modular-monolith ecosystem (Twenty CRM + this app + n8n) for scheduling, field execution, warehouse prep, and executive visibility.",
+      "context": "ESTORESRAINHA GROUP ran largely on paper: poor information flow, slow customer responses, complaints, technicians losing hours and fuel on inefficient routes, and clients waiting weeks for service with no single source of truth. The app-tecnicos field PWA (repo: services-blinds) is on Hetzner, rolling out to 40 field technicians, plus warehouse and sales teams. ANETS is the modular-monolith ecosystem (Twenty CRM + this app + n8n) for scheduling, field execution, warehouse prep, and executive visibility.",
       "role": "Lead engineer · architecture, CRM contract layer, offline sync, maps/routing, Hetzner production deploy (GitHub: services-blinds)",
       "period": "2024 – Present",
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
@@ -260,7 +263,7 @@
         "transactional outbox"
       ],
       "outcomes": [
-        "In production (not a pilot): 40 people use the app across field, warehouse, dispatch, and office",
+        "Rolling out to 40 field technicians, plus warehouse and sales teams",
         "Single operational picture: who is scheduled, where technicians are, visit status, and product/service state when customers call",
         "Offline-first PWA so field work continues without mobile signal; measurements and job data replay safely to CRM",
         "Strategic map-based scheduling and routes · less idle driving, fewer last-minute cancellations without context"
@@ -299,7 +302,7 @@
       "id": "habitarmos_innovation_hub",
       "title": "Innovation Hub · Digital Transformation Control Tower",
       "context": "Central governance layer for HABITARMOS GROUP multi-brand transformation (HABITARMOS, ESTORESRAINHA, ARKITEK, SKUBA). Complements HABITAI operational modules (e.g. marketing Kanban syncs with Trello). Owners needed a single place to prioritize tech investments by ROI, operational impact, and time-to-value · not ad-hoc requests. I own intake, scoring (hybrid v3.0), financial view for CEO, and execution tracking from backlog through production.",
-      "role": "Owner & lead · portfolio PMO, FinOps, architecture board, marketing squad (UX/UI, graphic design, 2 junior devs), and primary implementer for top-priority initiatives",
+      "role": "Owner & lead · portfolio PMO, FinOps, architecture board, marketing squad (2 junior developers), and primary implementer for top-priority initiatives",
       "period": "2024 – Present",
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "portfolio_priority": "unset",
@@ -550,7 +553,6 @@
     ],
     "Design": [
       "UX Design",
-      "Figma",
       "SEO",
       "Digital Marketing",
       "e-Commerce",
@@ -570,7 +572,6 @@
       "Project Management",
       "PromQL",
       "Scrum",
-      "Slack",
       "Telegram",
       "Trello",
       "WooCommerce",
@@ -590,7 +591,6 @@
     "Motivating and enabling cross-functional teams",
     "Marketing & product team leadership",
     "Mentoring junior developers",
-    "UX/UI and brand design coordination",
     "Digital transformation coaching",
     "Adaptive training (mixed audiences)",
     "FinOps and vendor cost governance",
@@ -636,9 +636,7 @@
       "issued": "2026-04"
     },
     {
-      "name": "Professional Scrum Master I (PSM I)",
-      "issuer": "Scrum.org",
-      "issued": "2026-03"
+      "name": "Professional Scrum Master I (PSM I)"
     },
     {
       "name": "Generative AI Leader",
