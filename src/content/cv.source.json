@@ -8,7 +8,10 @@
     "website": "https://www.linkedin.com/in/vadym-alyekseyenko-0113b11b0/",
     "github": "https://github.com/alyekseyenko"
   },
-  "summary": "Sole technology owner of a four-brand industrial group whose sales roughly doubled to ~€8.7M since I joined in 2020. I built and run its ERP data platform, CRM integration for ~500 distributors, a field-service app rolling out to 40 technicians, and 80+ automated workflows. My reconciliation work caught a 2.5× revenue overstatement and a 200× currency bug before they reached leadership dashboards.",
+  "summary": "Sole technology owner of a four-brand industrial group whose sales roughly doubled to ~€8.7M since I joined in 2020. I built and run its ERP data platform, CRM integration for ~500 distributors, a field-service app rolling out to 40 technicians, and 80+ automated workflows.",
+  "pending_confirmation": {
+    "about_reconciliation": "My reconciliation work caught a 2.5× revenue overstatement and a 200× currency bug before they reached leadership dashboards."
+  },
   "highlights": [
     {
       "label": "Production workflows",

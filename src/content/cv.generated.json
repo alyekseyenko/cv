@@ -11,7 +11,7 @@
     "photo": "/profile.jpeg",
     "pdf_url": "/Vadym_Alyekseyenko_CV.pdf"
   },
-  "summary": "Sole technology owner of a four-brand industrial group whose sales roughly doubled to ~€8.7M since I joined in 2020. I built and run its ERP data platform, CRM integration for ~500 distributors, a field-service app rolling out to 40 technicians, and 80+ automated workflows. My reconciliation work caught a 2.5× revenue overstatement and a 200× currency bug before they reached leadership dashboards.",
+  "summary": "Sole technology owner of a four-brand industrial group whose sales roughly doubled to ~€8.7M since I joined in 2020. I built and run its ERP data platform, CRM integration for ~500 distributors, a field-service app rolling out to 40 technicians, and 80+ automated workflows.",
   "highlights": [],
   "experience": [
     {
@@ -204,6 +204,11 @@
     {
       "name": "Professional Scrum Master I (PSM I)",
       "issuer": "Scrum.org"
+    },
+    {
+      "name": "English Communication for Tech Professionals",
+      "issuer": "Arizona State University",
+      "issued": "2024"
     },
     {
       "name": "Google Cloud Generative AI Leader"
