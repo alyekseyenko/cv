@@ -12,28 +12,7 @@
     "pdf_url": "/Vadym_Alyekseyenko_CV.pdf"
   },
   "summary": "Sole technology owner of a four-brand industrial group whose sales roughly doubled to ~€8.7M since I joined in 2020. I built and run its ERP data platform, CRM integration for ~500 distributors, a field-service app rolling out to 40 technicians, and 80+ automated workflows. My reconciliation work caught a 2.5× revenue overstatement and a 200× currency bug before they reached leadership dashboards.",
-  "highlights": [
-    {
-      "label": "Group sales since 2020",
-      "value": "~2× to ~€8.7M"
-    },
-    {
-      "label": "ERP replica, 99.1% sync success / 7 days",
-      "value": "5M+ rows"
-    },
-    {
-      "label": "Distributors (architects, builders, installers)",
-      "value": "~500"
-    },
-    {
-      "label": "Production workflows",
-      "value": "80+"
-    },
-    {
-      "label": "Innovation Hub time saved",
-      "value": "~465h/month"
-    }
-  ],
+  "highlights": [],
   "experience": [
     {
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
@@ -44,7 +23,7 @@
       "bullets": [
         "Built a production read replica of two on-prem PHC ERPs (Microsoft SQL Server): a secure tunnel and incremental sync feed cloud PostgreSQL every 15 minutes (5M+ rows, 46 allowlisted tables, 99.1% sync success over 7 days), with dbt semantic marts, Metabase dashboards and read-only MCP metric tools. dbt semantic layer (67 models, 114 tests) and ~12k automated data-quality checks per week.",
         "Caught deleted source records, a 2.5× revenue overstatement and a 200× currency bug before any of them reached published dashboards.",
-        "Built ZohoSync for a network of ~500 distributors (architects, builders and freelance installers) whose size moves with sales targets, and a field-service PWA rolling out to 40 field technicians, plus warehouse and sales teams, with 640+ tests.",
+        "Built ZohoSync for a network of ~500 distributors (architects, builders and freelance installers) whose size moves with sales targets, and a field-service PWA rolling out to 40 planned technicians, plus warehouse and sales teams, with 640+ tests.",
         "Built HABITAI, scaled 80+ production workflows (~22.5k n8n runs/week), and run a 55-project Innovation Hub (~465h/month saved).",
         "Built orcamentos-ia: 124k+ pricing tiers, quote cycles from days to minutes."
       ]
@@ -74,9 +53,9 @@
       "problem": "Two companies ran on separate on-prem ERP databases and Excel. CRM, automation, and leadership had no single trusted view of revenue, debt, stock, or customers.",
       "built": "Secure tunnel and incremental replica from on-prem Microsoft SQL Server into cloud PostgreSQL, with dbt marts, Metabase, and read-only MCP metric tools. Allowlisted tables only, not a full catalog clone.",
       "impact": [
-        "Leadership BI no longer depends on LAN SQL or one-off exports",
-        "Dashboards refresh from a governed catalog after data-quality gates",
-        "Integrations read the replica instead of the live ERP"
+        "5M+ rows stay in sync at 99.1% success over a 7-day window, so BI is not a LAN export",
+        "67 dbt models and 114 tests gate ~12k automated data-quality checks each week",
+        "CRM and automations read the replica, not the live ERP"
       ],
       "tech": [
         "Python",
@@ -118,9 +97,9 @@
       "problem": "Field installation and warehouse prep ran on WhatsApp, spreadsheets, and phone calls with no live visit state when customers called.",
       "built": "Offline-first Next.js PWA with Dexie sync, a transactional outbox, CRM GraphQL, PDF/XLSX measurements, and customer rating portals.",
       "impact": [
-        "Field capture survives dead zones and replays without duplicate writes",
-        "Warehouse, dispatch, and office share the same visit state",
-        "Measurements and ratings attach to the job record"
+        "Rolling out to 40 planned technicians, plus warehouse and sales",
+        "Offline capture replays without duplicate writes",
+        "Office and warehouse share the same visit state"
       ],
       "tech": [
         "Next.js",
@@ -170,55 +149,36 @@
   ],
   "other_work": [],
   "skill_groups": {
-    "AI": [
-      "LangGraph",
-      "Model Context Protocol (MCP)",
-      "Docling",
-      "Qdrant",
-      "ColPali",
-      "Generative AI",
-      "Machine Learning"
-    ],
-    "Engineering": [
-      "Python",
-      "TypeScript",
-      "FastAPI",
-      "React",
-      "Next.js",
-      "GraphQL",
-      "Celery",
-      "Vitest",
-      "Playwright"
+    "AI & Agents": [
+      "Production AI agents",
+      "RAG",
+      "LLMs",
+      "MCP (Model Context Protocol)",
+      "Grok Build (AI coding agent, used daily)",
+      "Grok Bot (voice & AI assistant; MCP connectors & routines — used and configured daily)"
     ],
     "Data": [
-      "PostgreSQL",
-      "pgvector",
+      "Data pipelines",
       "dbt",
-      "SQL Server",
-      "Redis",
       "Metabase",
-      "ELT",
-      "Data warehousing"
+      "PostgreSQL",
+      "SQL Server"
     ],
-    "Cloud & Ops": [
+    "Automation & Integration": [
+      "n8n automations",
+      "Mattermost",
+      "Trello"
+    ],
+    "Infra & Cloud": [
+      "Hetzner",
+      "S3",
       "Docker",
-      "Docker Compose",
-      "Linux",
-      "GitHub Actions",
-      "Hetzner Cloud",
-      "Prometheus",
-      "Grafana",
-      "Loki",
-      "Alertmanager"
+      "GitHub",
+      "Vercel"
     ],
-    "Automation & CRM": [
-      "n8n",
-      "Make.com",
-      "Zoho Bigin",
-      "Zoho Flow",
-      "Twenty CRM",
+    "Business systems": [
       "PHC ERP",
-      "Process Automation"
+      "SuiteCRM (evaluated/tested, not deployed)"
     ]
   },
   "languages": [

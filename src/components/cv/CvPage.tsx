@@ -1,6 +1,5 @@
 import {
   Container,
-  Metric,
   ProjectCard,
   Section,
   SkillGroup,
@@ -25,16 +24,9 @@ export function CvPage() {
           <HeroSection info={cv.personal_info} />
 
           <Section id="about" title="About">
-            <div className="grid gap-8 xl:grid-cols-2 xl:gap-12">
-              <p className="text-sm leading-relaxed text-foreground/90 sm:text-base">
-                {ABOUT_PARAGRAPH}
-              </p>
-              <div className="grid grid-cols-2 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-                {cv.highlights.map((h) => (
-                  <Metric key={h.label} label={h.label} value={h.value} />
-                ))}
-              </div>
-            </div>
+            <p className="max-w-3xl text-sm leading-relaxed text-foreground/90 sm:text-base">
+              {ABOUT_PARAGRAPH}
+            </p>
           </Section>
 
           <Section id="experience" title="Experience">

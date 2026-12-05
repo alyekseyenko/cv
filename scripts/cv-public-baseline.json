@@ -7,13 +7,21 @@
     "photo": "/profile.jpeg",
     "pdf_url": "/Vadym_Alyekseyenko_CV.pdf"
   },
-  "highlights": [
-    { "label": "Group sales since 2020", "value": "~2× to ~€8.7M" },
-    { "label": "ERP replica, 99.1% sync success / 7 days", "value": "5M+ rows" },
-    { "label": "Distributors (architects, builders, installers)", "value": "~500" },
-    { "label": "Production workflows", "value": "80+" },
-    { "label": "Innovation Hub time saved", "value": "~465h/month" }
-  ],
+  "highlights": [],
+  "skill_groups": {
+    "AI & Agents": [
+      "Production AI agents",
+      "RAG",
+      "LLMs",
+      "MCP (Model Context Protocol)",
+      "Grok Build (AI coding agent, used daily)",
+      "Grok Bot (voice & AI assistant; MCP connectors & routines — used and configured daily)"
+    ],
+    "Data": ["Data pipelines", "dbt", "Metabase", "PostgreSQL", "SQL Server"],
+    "Automation & Integration": ["n8n automations", "Mattermost", "Trello"],
+    "Infra & Cloud": ["Hetzner", "S3", "Docker", "GitHub", "Vercel"],
+    "Business systems": ["PHC ERP", "SuiteCRM (evaluated/tested, not deployed)"]
+  },
   "include_all_master_projects": false,
   "exclude_project_ids": [
     "rute_carreira_digital_platform",
@@ -34,9 +42,9 @@
       "problem": "Two companies ran on separate on-prem ERP databases and Excel—CRM, automation, and leadership had no single trusted view of revenue, debt, stock, or customers.",
       "built": "Secure tunnel and incremental replica from on-prem Microsoft SQL Server into cloud PostgreSQL, with dbt marts, Metabase, and read-only MCP metric tools. Allowlisted tables only, not a full catalog clone.",
       "impact": [
-        "Leadership BI no longer depends on LAN SQL or one-off exports",
-        "Dashboards refresh from a governed catalog after data-quality gates",
-        "Integrations read the replica instead of the live ERP"
+        "5M+ rows stay in sync at 99.1% success over a 7-day window, so BI is not a LAN export",
+        "67 dbt models and 114 tests gate ~12k automated data-quality checks each week",
+        "CRM and automations read the replica, not the live ERP"
       ],
       "tech": ["Python", "PostgreSQL", "dbt", "SQL Server", "Metabase", "MCP", "Docker"]
     },
@@ -56,9 +64,9 @@
       "problem": "Field installation and warehouse prep ran on WhatsApp, spreadsheets, and phone calls with no live visit state when customers called.",
       "built": "Offline-first Next.js PWA with Dexie IndexedDB sync, transactional outbox, Twenty CRM GraphQL contract layer, PDF/XLSX measurements, CEO metrics, and HMAC customer rating portals.",
       "impact": [
-        "Field capture survives dead zones and replays without duplicate writes",
-        "Warehouse, dispatch, and office share the same visit state",
-        "Measurements and ratings attach to the job record"
+        "Rolling out to 40 planned technicians, plus warehouse and sales",
+        "Offline capture replays without duplicate writes",
+        "Office and warehouse share the same visit state"
       ],
       "tech": ["Next.js", "TypeScript", "Dexie", "Twenty CRM", "GraphQL", "Vitest"]
     },

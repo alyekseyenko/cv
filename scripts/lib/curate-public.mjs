@@ -11,56 +11,18 @@ import { dedupeExperienceBullets } from "./dedupe-public.mjs";
 const __dirname = dirname(fileURLToPath(import.meta.url));
 
 const SKILL_GROUPS = {
-  AI: [
-    "LangGraph",
-    "Model Context Protocol (MCP)",
-    "Docling",
-    "Qdrant",
-    "ColPali",
-    "Generative AI",
-    "Machine Learning",
+  "AI & Agents": [
+    "Production AI agents",
+    "RAG",
+    "LLMs",
+    "MCP (Model Context Protocol)",
+    "Grok Build (AI coding agent, used daily)",
+    "Grok Bot (voice & AI assistant; MCP connectors & routines — used and configured daily)",
   ],
-  Engineering: [
-    "Python",
-    "TypeScript",
-    "FastAPI",
-    "React",
-    "Next.js",
-    "GraphQL",
-    "Celery",
-    "Vitest",
-    "Playwright",
-  ],
-  Data: [
-    "PostgreSQL",
-    "pgvector",
-    "dbt",
-    "SQL Server",
-    "Redis",
-    "Metabase",
-    "ELT",
-    "Data warehousing",
-  ],
-  "Cloud & Ops": [
-    "Docker",
-    "Docker Compose",
-    "Linux",
-    "GitHub Actions",
-    "Hetzner Cloud",
-    "Prometheus",
-    "Grafana",
-    "Loki",
-    "Alertmanager",
-  ],
-  "Automation & CRM": [
-    "n8n",
-    "Make.com",
-    "Zoho Bigin",
-    "Zoho Flow",
-    "Twenty CRM",
-    "PHC ERP",
-    "Process Automation",
-  ],
+  Data: ["Data pipelines", "dbt", "Metabase", "PostgreSQL", "SQL Server"],
+  "Automation & Integration": ["n8n automations", "Mattermost", "Trello"],
+  "Infra & Cloud": ["Hetzner", "S3", "Docker", "GitHub", "Vercel"],
+  "Business systems": ["PHC ERP", "SuiteCRM (evaluated/tested, not deployed)"],
 };
 
 const BULLET_BLOCK_RE =
@@ -133,7 +95,10 @@ function applyExperienceOverlays(experience, overlays) {
   });
 }
 
-function buildSkillGroups(hardSkills) {
+function buildSkillGroups(hardSkills, overlayGroups) {
+  if (overlayGroups && Object.keys(overlayGroups).length) {
+    return overlayGroups;
+  }
   const hardSet = new Set(hardSkills ?? []);
   const groups = Object.fromEntries(
     Object.entries(SKILL_GROUPS).map(([name, skills]) => [
@@ -271,7 +236,7 @@ export function buildPublicCv(raw, baselinePath) {
     also_built: baseline.also_built,
     community: baseline.community ?? [],
     other_work: baseline.other_work ?? [],
-    skill_groups: buildSkillGroups(raw.hard_skills),
+    skill_groups: buildSkillGroups(raw.hard_skills, baseline.skill_groups),
     languages: raw.languages ?? [],
     education: (raw.education ?? []).map((ed) => ({
       degree: normalizeCopy(ed.degree),

@@ -1,4 +1,7 @@
-/** First About sentence. May later become: "…whose sales grew from €2.8M to €8.9M since I joined in 2020." */
+/**
+ * Revenue line — variant B (do not switch without Óscar's confirmation).
+ * Alternative, pending confirmation: "…whose sales grew from €2.8M to €8.9M (group) since I joined in 2020."
+ */
 export const ABOUT_SALES_GROWTH =
   "Sole technology owner of a four-brand industrial group whose sales roughly doubled to ~€8.7M since I joined in 2020.";
 

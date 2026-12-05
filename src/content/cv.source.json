@@ -498,7 +498,9 @@
       "CrewAI",
       "Docling",
       "ColPali",
-      "Qdrant"
+      "Qdrant",
+      "Grok Build",
+      "Grok Bot"
     ],
     "Backend": [
       "Python",
@@ -563,7 +565,8 @@
       "Alertmanager",
       "Antigravity",
       "Cloud Code",
-      "Cursor Pro",
+      "Grok Build",
+      "Grok Bot",
       "Grafana Alloy",
       "HTML/CSS",
       "LogQL",
