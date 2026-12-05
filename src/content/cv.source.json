@@ -8,7 +8,7 @@
     "website": "https://www.linkedin.com/in/vadym-alyekseyenko-0113b11b0/",
     "github": "https://github.com/alyekseyenko"
   },
-  "summary": "Sole technology owner of a four-brand industrial group whose sales roughly doubled to ~€8.7M since I joined in 2020. I run the ERP replica (5M+ rows, 99.1% sync success over 7 days), CRM for ~500 distributors, a field app for 40 technicians plus warehouse and sales, and 80+ workflows.",
+  "summary": "Sole technology owner at a four-brand industrial group. Built the ERP data platform, CRM and automation behind HabitArmos' sales growth from €2.8M to €8.9M since 2020; now extending the same stack to EstoresRainha, the group's second company.",
   "pending_confirmation": {
     "about_currency_bug": "My reconciliation work caught a 200× currency bug before it reached leadership dashboards."
   },
