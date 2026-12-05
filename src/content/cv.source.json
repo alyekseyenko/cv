@@ -57,7 +57,7 @@
       "bullets": [
         "Built ZohoSync PHC SQL Server to Zoho Bigin (EU) for the HabitArmos network of ~500 distributors (architects, builders and freelance installers) whose size moves with sales targets: 893 accounts, 2,405 contacts, and ~2k pipeline records so reps track targets, gap-to-goal, and stalled deals.",
         "Led ESTORESRAINHA digital turnaround for ~15k customers registered in PHC and 20+ distributors (~11.4k mapped from the cloud replica into Twenty CRM): replaced paper workflows with automated scheduling, catalog, service tracking, and agent-assisted CRM ingestion.",
-        "Delivered app-tecnicos (services-blinds PWA) on Hetzner, rolling out to 40 field technicians, plus warehouse and sales teams: Next.js 16, offline-first Dexie queue, Google Maps routing, GraphQL Twenty CRM sync, transactional outbox, and GCP Speech-to-Text visit summaries.",
+        "Delivered app-tecnicos (services-blinds PWA) on Hetzner, rolling out to 40 people across office, warehouse and field: Next.js 16, offline-first Dexie queue, Google Maps routing, GraphQL Twenty CRM sync, transactional outbox, and GCP Speech-to-Text visit summaries.",
         "Engineered orcamentos-ia quoting platform (FastAPI + React): 124k+ deterministic pricing tiers across 20+ supplier price-list plug-ins with Docling/Celery PDF ingestion, cutting multi-brand quote generation from days to minutes.",
         "Built a production read replica of two on-prem PHC ERPs (Microsoft SQL Server): a secure tunnel and incremental sync feed cloud PostgreSQL every 15 minutes (5M+ rows, 46 allowlisted tables, 99.1% sync success over 7 days), with dbt semantic marts, Metabase dashboards and read-only MCP metric tools. While building it, surfaced deleted source records and a 200× currency error in PHC invoicing data, and fixed both before any dashboard used them."
       ]
@@ -111,7 +111,7 @@
         "Single source of truth across warehouses, distributors, finance, and field ops",
         "ZohoSync + commercial dashboards: the HabitArmos network of ~500 distributors (architects, builders and freelance installers) whose size moves with sales targets, objectives vs invoicing",
         "MCP + 80+ production workflows (~22.5k n8n runs in a recent 7-day sample)",
-        "app-tecnicos rolling out to 40 field technicians, plus warehouse and sales teams; HabitArmos PHC revenue ~2x nominal since first year after join (not audited)"
+        "app-tecnicos rolling out to 40 people across office, warehouse and field; HabitArmos PHC revenue ~2x nominal since first year after join (not audited)"
       ]
     },
     {
@@ -242,7 +242,7 @@
     {
       "id": "blinds_field_ops_pwa",
       "title": "ESTORESRAINHA app-tecnicos · Field Operations PWA (ANETS)",
-      "context": "ESTORESRAINHA GROUP ran largely on paper: poor information flow, slow customer responses, complaints, technicians losing hours and fuel on inefficient routes, and clients waiting weeks for service with no single source of truth. The app-tecnicos field PWA (repo: services-blinds) is on Hetzner, rolling out to 40 field technicians, plus warehouse and sales teams. ANETS is the modular-monolith ecosystem (Twenty CRM + this app + n8n) for scheduling, field execution, warehouse prep, and executive visibility.",
+      "context": "ESTORESRAINHA GROUP ran largely on paper: poor information flow, slow customer responses, complaints, technicians losing hours and fuel on inefficient routes, and clients waiting weeks for service with no single source of truth. The app-tecnicos field PWA (repo: services-blinds) is on Hetzner, rolling out to 40 people across office, warehouse and field. ANETS is the modular-monolith ecosystem (Twenty CRM + this app + n8n) for scheduling, field execution, warehouse prep, and executive visibility.",
       "role": "Lead engineer · architecture, CRM contract layer, offline sync, maps/routing, Hetzner production deploy (GitHub: services-blinds)",
       "period": "2024 – Present",
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
@@ -263,7 +263,7 @@
         "transactional outbox"
       ],
       "outcomes": [
-        "Rolling out to 40 field technicians, plus warehouse and sales teams",
+        "Rolling out to 40 people across office, warehouse and field",
         "Single operational picture: who is scheduled, where technicians are, visit status, and product/service state when customers call",
         "Offline-first PWA so field work continues without mobile signal; measurements and job data replay safely to CRM",
         "Strategic map-based scheduling and routes · less idle driving, fewer last-minute cancellations without context"

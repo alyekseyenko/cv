@@ -129,7 +129,7 @@ export const cvPublic: CvData = {
       built:
         "Production PWA with offline queue, maps and routing, warehouse module, and Twenty CRM sync on Hetzner.",
       impact: [
-        "Rolling out to 40 field technicians, plus warehouse and sales teams.",
+        "Rolling out to 40 people across office, warehouse and field.",
         "Measurements and visit status replay safely when connectivity returns.",
         "Single operational picture when customers ask who is scheduled and where.",
       ],
