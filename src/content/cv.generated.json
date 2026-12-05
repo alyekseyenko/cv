@@ -54,7 +54,7 @@
       "problem": "",
       "built": "Personal R&D project, not production.",
       "impact": [
-        "Multi-agent market research: 7 LangGraph agents (parallel scout/forensics, spy, strategist, crafter, reviewer loop, tailor) plus CrewAI agents, with a 3-tier cost router and semantic cache.",
+        "Multi-agent market research: 7 LangGraph agents (parallel scout/forensics, spy, strategist, crafter, reviewer loop, tailor) plus a 5-agent CrewAI crew, covering 8 distinct roles in total, with a 3-tier cost router and semantic cache.",
         "Skills-pyramid architecture (151 skills) plus RAG on pgvector (892 candidate-memory vectors) to tailor the CV to each job; LLM-judge check blocks unsupported skill claims.",
         "8-container Docker stack with Arize Phoenix (OpenTelemetry) LLM tracing, ATS PDF export, human-in-the-loop browser automation, ~100 tests in CI."
       ],
