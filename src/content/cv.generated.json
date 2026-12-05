@@ -122,6 +122,7 @@
         "On-site payment by technicians; real-time status per job; photo evidence on complaints.",
         "Bulk scheduling, master-technician view, route planning on a map of busy/free technicians.",
         "Paperless measurements in the app, all synced.",
+        "14–15 tracked pipeline stages with time-in-stage; direct status messages to customers (none before) and customer response-time tracking; average time per service type (install, repair/operation, measurement) and per technician, computed on the fastest 80% for fairness.",
         "Connected to the warehouse for order status; link to the AI quoting app (orcamentos-ia) in alpha.",
         "Trained staff on the system; iterating as new field cases are integrated."
       ],
