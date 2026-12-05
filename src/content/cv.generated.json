@@ -23,7 +23,7 @@
       "bullets": [
         "Production read replica of two on-prem PHC ERPs (SQL Server) into cloud PostgreSQL every 15 minutes: 5M+ rows, 46 allowlisted tables, 99.1% sync success over 7 days; dbt semantic layer with 67 models, 114 tests and ~12k data-quality checks per week. Surfaced deleted source records and a 200× currency error in PHC invoicing data; fixed both before any dashboard used them.",
         "ZohoSync for the HabitArmos network of ~500 distributors (architects, builders, freelance installers).",
-        "Since 2026, main focus: EstoresRainha (~15k customers registered in PHC; 20+ distributors). Baselined at ~500–600 jobs per year (June 2026). Cyber Blind field PWA: Vertex AI + Speech-to-Text, 20 active users across office, warehouse and field (40 planned plus warehouse and sales), EU-region, GDPR-compliant.",
+        "EstoresRainha (~15k customers registered in PHC; 20+ distributors). Baselined at ~500–600 jobs per year (June 2026). Cyber Blind field PWA: Vertex AI + Speech-to-Text; EU-region, GDPR-compliant.",
         "Architected HABITAI, a LangGraph agent platform over the PHC ERP read replica and Zoho Bigin: rule-validation node, numeric cross-checks against tool outputs, self-healing SQL retries and a multi-provider LLM layer (Gemini/Vertex, Claude, Ollama), behind 11 operational dashboards. Fine-tuned a LoRA adapter on company ERP data (trained on Google Cloud) to give the PHC agent domain knowledge of the schema and business terms.",
         "Built a multi-supplier quoting core (FastAPI, React, Postgres/pgvector) with deterministic price-grid lookups so tool-using LLMs cannot invent prices; Docling/Celery PDF ingestion loaded 236k price cells, covered by 60 test files. (alpha)",
         "80+ production workflows; 55-project Innovation Hub (~465 h/month saved). ~12 staff use LLMs daily via API for routine work. Operate MCP agents in production to edit and automate Twenty CRM and Zoho Bigin, and to maintain 20 client WordPress sites. Fine-tuned Stable Diffusion SDXL LoRAs in ComfyUI for flooring product scenes: 8× visual output, 50+ scenes/month."
@@ -116,7 +116,7 @@
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "link": "https://github.com/alyekseyenko/services-blinds",
       "problem": "Paper-based operations: no shared job status, handwritten technician notes, office staff unable to track quotes, complaints, scheduling, repairs, installs or measurements; customers calling to chase updates.",
-      "built": "Offline-first field PWA with Vertex AI + Speech-to-Text for voice data entry and customer intake. 20 active users across office, warehouse and field (40 planned plus warehouse and sales), EU-region, GDPR-compliant.",
+      "built": "Offline-first field PWA with Vertex AI + Speech-to-Text for voice data entry and customer intake. 20 active users across office, warehouse and field (40 planned).",
       "impact": [
         "From an estimated 35–50 services/month (manual paper count, no reliable record) to 120+ services/month tracked in the system, delivered by 8 field technicians.",
         "On-site payment by technicians; real-time status per job; photo evidence on complaints.",
