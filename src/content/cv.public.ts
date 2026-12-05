@@ -40,6 +40,7 @@ export const cvPublic: CvData = {
       role: "Digital Transformation Lead & AI/Automation Engineer",
       period: "Jun 2020 – Present",
       bullets: [
+        "Reports directly to the CEO.",
         "Own the group digital roadmap across four brands: CRM, automation, field systems, and executive visibility.",
         "Built a production read replica of two on-prem PHC ERPs (Microsoft SQL Server): a secure tunnel and incremental sync feed cloud PostgreSQL every 15 minutes (5M+ rows, 46 allowlisted tables, 99.1% sync success over 7 days), with dbt semantic marts, Metabase dashboards and read-only MCP metric tools. While building it, surfaced deleted source records and a 200× currency error in PHC invoicing data, and fixed both before any dashboard used them.",
         "Architected HABITAI, a LangGraph agent platform over the PHC ERP read replica and Zoho Bigin: rule-validation node, numeric cross-checks against tool outputs, self-healing SQL retries and a multi-provider LLM layer (Gemini/Vertex, Claude, Ollama), behind 11 operational dashboards.",

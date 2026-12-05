@@ -21,6 +21,7 @@
       "period": "Jun 2020 – Present",
       "progression": "Software and Automation Developer (2020–23) → Senior AI Systems Engineer (2024–25) → Digital Transformation Lead (from 2026). Since 2026, the main focus is EstoresRainha.",
       "bullets": [
+        "Reports directly to the CEO.",
         "Built a production read replica of two on-prem PHC ERPs (SQL Server) into cloud PostgreSQL every 15 minutes: 5M+ rows, 46 allowlisted tables, 99.1% sync success over 7 days; dbt semantic layer with 67 models, 114 tests and ~12k data-quality checks per week. Found deleted source records and a 200× currency error in PHC invoicing data; fixed both before any dashboard used them.",
         "Built ZohoSync for the HabitArmos network of ~500 distributors (architects, builders, freelance installers).",
         "EstoresRainha: ~15k customers registered in PHC; 20+ distributors. Baseline ~500–600 jobs per year (June 2026). Cyber Blind field PWA: Vertex AI + Speech-to-Text; hosted in the EU; GDPR-compliant.",
