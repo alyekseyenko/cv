@@ -16,6 +16,8 @@ const SKILL_GROUPS = {
     "RAG",
     "LLMs",
     "MCP (Model Context Protocol)",
+    "LLM observability (Arize Phoenix / OpenTelemetry)",
+    "LLM-as-judge evals",
     "Grok Bot (voice & AI assistant; MCP connectors & routines — used and configured daily)",
   ],
   Data: ["Data pipelines", "dbt", "Metabase", "PostgreSQL", "SQL Server"],

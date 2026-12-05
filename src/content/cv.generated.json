@@ -44,15 +44,15 @@
   "projects": [
     {
       "id": "jobfinder_scout",
-      "title": "Jobfinder Scout · Agentic RAG over vector stores",
+      "title": "Jobfinder Scout · Agentic job-matching platform (MIT)",
       "period": "",
       "company": "",
       "link": "https://github.com/alyekseyenko/linkedin-jobfinder-scout",
       "problem": "",
-      "built": "Agentic career-intelligence system that matches a candidate's memory (CV, skills) against market jobs.",
+      "built": "Personal R&D project, not production.",
       "impact": [
-        "6-agent LangGraph/CrewAI pipeline; RAG over pgvector + Qdrant matching candidate memory to live job postings.",
-        "Docker stack in daily use: ATS-ready PDF generation and human-in-the-loop browser automation (Playwright)."
+        "Multi-agent pipeline: 7-node LangGraph graph (parallel scout/forensics, reviewer loop) plus CrewAI agents, with a 3-tier cost router (heuristic, then Groq, then full swarm), a semantic cache and an LLM-judge hallucination check that blocks unsupported skill claims.",
+        "RAG on Postgres/pgvector (892 candidate-memory and 29 market vectors, local MiniLM embeddings); 8-container Docker stack with Arize Phoenix (OpenTelemetry) LLM tracing, ATS PDF export, human-in-the-loop browser auto-fill and ~100 automated tests in CI."
       ],
       "tech": []
     },
@@ -160,6 +160,8 @@
       "RAG",
       "LLMs",
       "MCP (Model Context Protocol)",
+      "LLM observability (Arize Phoenix / OpenTelemetry)",
+      "LLM-as-judge evals",
       "Grok Bot (voice, MCP, routines — used and configured daily)"
     ],
     "Data": [
