@@ -115,7 +115,7 @@
     "alygen_crm_b2b": {
       "title": "Alygen CRM · B2B Audit & Outreach Engine",
       "problem": "Manual B2B prospecting took ~2 hours per company for technical site checks, competitor research, and tailored Portuguese proposals.",
-      "built": "Open-source polyglot CRM (React, Node.js Express, Python FastAPI, PostgreSQL/pgvector, SQLite WAL failover) with 12+ Chromium audits, RandomForest scoring, and multi-channel dispatch.",
+      "built": "Personal-project polyglot CRM (React, Node.js Express, Python FastAPI, PostgreSQL/pgvector, SQLite WAL failover) with 12+ Chromium audits, RandomForest scoring, and multi-channel dispatch.",
       "impact": [
         "Closed €20k+ in freelance B2B work after prospecting and auditing 6,000+ SMBs",
         "Scaled outreach from ~4 to ~200 leads/day with localized proposals generated in under 3 minutes",
@@ -137,7 +137,7 @@
   },
   "experience_overlays": {},
   "other_work": [],
-  "also_built": "Also built: Container Risk Radar (fleet observability with Slack and Telegram alerts) and Alygen CRM (B2B audit and outreach for my freelance practice).",
+  "also_built": "Also built: Container Risk Radar (fleet observability with Slack and Telegram alerts) and Alygen CRM (personal project).",
   "community": [
     {
       "id": "lfg-valorant",

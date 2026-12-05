@@ -35,7 +35,8 @@
       "role": "Freelance consultant",
       "period": "2021 · Present",
       "bullets": [
-        "€20k+ closed after auditing 6,000+ SMBs."
+        "€20k+ closed after auditing 6,000+ SMBs.",
+        "Built Alygen CRM (personal project): sales stack with automated audits, lead scoring, and multi-channel outreach."
       ]
     }
   ],
@@ -144,6 +145,17 @@
         "Docling",
         "Celery"
       ]
+    },
+    {
+      "id": "alygen_crm",
+      "title": "Alygen CRM · B2B Outreach Stack",
+      "period": "2025 – Present",
+      "company": "ALYGEN",
+      "link": "https://github.com/alyekseyenko/alygen",
+      "problem": "",
+      "built": "Personal project: sales stack with automated technical audits, ML lead scoring, and multi-channel outreach.",
+      "impact": [],
+      "tech": ["React", "Node.js", "FastAPI", "PostgreSQL", "pgvector"]
     }
   ],
   "also_built": "Also: Container Risk Radar (fleet observability); Alygen CRM (personal project).",

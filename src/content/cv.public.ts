@@ -21,7 +21,7 @@ export const cvPublic: CvData = {
     "Review junior developers' code and coach ~40 operators on CRM, BI and daily tools.",
   ],
   also_built:
-    "Also built: Container Risk Radar (fleet observability with Slack and Telegram alerts) and Alygen CRM (B2B audit and outreach for my freelance practice).",
+    "Also built: Container Risk Radar (fleet observability with Slack and Telegram alerts) and Alygen CRM (personal project).",
   community: [
     {
       id: "lfg-valorant",
@@ -79,7 +79,7 @@ export const cvPublic: CvData = {
       period: "2021 – Present",
       bullets: [
         "Run ALYGEN: web, automation, and digital operations for SMB clients with a focus on measurable leads and revenue.",
-        "Built Alygen CRM, a sales stack with automated audits, lead scoring, and multi-channel outreach.",
+        "Built Alygen CRM (personal project), a sales stack with automated audits, lead scoring, and multi-channel outreach.",
         "Long-term delivery for coaching and wellness clients: WordPress/WooCommerce properties, SEO, and event ticketing in production.",
       ],
     },
