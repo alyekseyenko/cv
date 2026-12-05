@@ -9,9 +9,6 @@
     "github": "https://github.com/alyekseyenko"
   },
   "summary": "Sole technology owner at a four-brand industrial group. Built the ERP data platform, CRM and automation behind HabitArmos' sales growth from €2.8M to €8.9M since 2020; now extending the same stack to EstoresRainha, the group's second company.",
-  "pending_confirmation": {
-    "about_currency_bug": "My reconciliation work caught a 200× currency bug before it reached leadership dashboards."
-  },
   "highlights": [
     {
       "label": "Production workflows",
@@ -42,7 +39,7 @@
       "period": "Jan 2026 – Present",
       "bullets": [
         "Contributed to owner-partner digital programs (CRM, automation, field systems) while HabitArmos PHC commercial volume grew ~2x nominal (~+60% in real terms) vs the first year after joining (internal figures; growth not profit).",
-        "Built a production read replica of two on-prem PHC ERPs (Microsoft SQL Server): a secure tunnel and incremental sync feed cloud PostgreSQL every 15 minutes (5M+ rows, 46 allowlisted tables, 99.1% sync success over 7 days), with dbt semantic marts, Metabase dashboards and read-only MCP metric tools. While building it, surfaced deleted records in the source data that would have corrupted reporting, and fixed them before any dashboard used them.",
+        "Built a production read replica of two on-prem PHC ERPs (Microsoft SQL Server): a secure tunnel and incremental sync feed cloud PostgreSQL every 15 minutes (5M+ rows, 46 allowlisted tables, 99.1% sync success over 7 days), with dbt semantic marts, Metabase dashboards and read-only MCP metric tools. While building it, surfaced deleted source records and a 200× currency error in PHC invoicing data, and fixed both before any dashboard used them.",
         "Built HABITAI operations cockpit across 4 brands: MCP agent orchestration, multimodal RAG (Docling, ColPali, Qdrant), predictive inventory, Distribution 360, and executive KPI dashboards.",
         "Scaled 80+ production workflows (n8n, Zoho Flow, Make.com) to ~22.5k n8n runs/7d and ~4k Zoho Flow runs/month for ERP-CRM ingestion, alerts, and Discord observability.",
         "Ran 55-project Innovation Hub: ~465h/month saved, ~28-day average delivery, and ~2,890% modeled ROI on completed internal automation.",
@@ -62,7 +59,7 @@
         "Led ESTORESRAINHA digital turnaround for 15k+ customers (~11.4k mapped from the cloud replica into Twenty CRM): replaced paper workflows with automated scheduling, catalog, service tracking, and agent-assisted CRM ingestion.",
         "Delivered app-tecnicos (services-blinds PWA) on Hetzner, rolling out to 40 field technicians, plus warehouse and sales teams: Next.js 16, offline-first Dexie queue, Google Maps routing, GraphQL Twenty CRM sync, transactional outbox, and GCP Speech-to-Text visit summaries.",
         "Engineered orcamentos-ia quoting platform (FastAPI + React): 124k+ deterministic pricing tiers across 20+ supplier price-list plug-ins with Docling/Celery PDF ingestion, cutting multi-brand quote generation from days to minutes.",
-        "Built a production read replica of two on-prem PHC ERPs (Microsoft SQL Server): a secure tunnel and incremental sync feed cloud PostgreSQL every 15 minutes (5M+ rows, 46 allowlisted tables, 99.1% sync success over 7 days), with dbt semantic marts, Metabase dashboards and read-only MCP metric tools. While building it, surfaced deleted records in the source data that would have corrupted reporting, and fixed them before any dashboard used them."
+        "Built a production read replica of two on-prem PHC ERPs (Microsoft SQL Server): a secure tunnel and incremental sync feed cloud PostgreSQL every 15 minutes (5M+ rows, 46 allowlisted tables, 99.1% sync success over 7 days), with dbt semantic marts, Metabase dashboards and read-only MCP metric tools. While building it, surfaced deleted source records and a 200× currency error in PHC invoicing data, and fixed both before any dashboard used them."
       ]
     },
     {
@@ -149,7 +146,7 @@
     {
       "id": "phc_cloud_data_platform_elt",
       "title": "PHC ERP → Synced Cloud Replica (HabitArmos + Estores Rainha)",
-      "context": "Built a production read replica of two on-prem PHC ERPs (Microsoft SQL Server): a secure tunnel and incremental sync feed cloud PostgreSQL every 15 minutes (5M+ rows, 46 allowlisted tables, 99.1% sync success over 7 days), with dbt semantic marts, Metabase dashboards and read-only MCP metric tools. While building it, surfaced deleted records in the source data that would have corrupted reporting, and fixed them before any dashboard used them. Sync agent on the company PC + PostgreSQL (repo: habitarmos-phc-replica), live since Oct 2026. Oct 2026 snapshot (11:21): ~8.9 GB Postgres (~4.8 GB HA + ~3.8 GB ES), 5M+ raw rows (~5.4M sum of tables; HabitArmos ~3.01M / 24 tables, Estores ~2.35M / 22 tables, wave 4 on both tenants). PHC catalog ~14.9k base tables combined; replication is allowlisted (core + wave 4), not a full clone.",
+      "context": "Built a production read replica of two on-prem PHC ERPs (Microsoft SQL Server): a secure tunnel and incremental sync feed cloud PostgreSQL every 15 minutes (5M+ rows, 46 allowlisted tables, 99.1% sync success over 7 days), with dbt semantic marts, Metabase dashboards and read-only MCP metric tools. While building it, surfaced deleted source records and a 200× currency error in PHC invoicing data, and fixed both before any dashboard used them. Sync agent on the company PC + PostgreSQL (repo: habitarmos-phc-replica), live since Oct 2026. Oct 2026 snapshot (11:21): ~8.9 GB Postgres (~4.8 GB HA + ~3.8 GB ES), 5M+ raw rows (~5.4M sum of tables; HabitArmos ~3.01M / 24 tables, Estores ~2.35M / 22 tables, wave 4 on both tenants). PHC catalog ~14.9k base tables combined; replication is allowlisted (core + wave 4), not a full clone.",
       "role": "Principal data engineer & architect · hybrid sync, dbt warehouse, CRM decoupling, IaC, ADR",
       "period": "2025 – 2026",
       "company": "HABITARMOS / ESTORESRAINHA GROUP",

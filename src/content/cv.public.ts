@@ -41,7 +41,7 @@ export const cvPublic: CvData = {
       period: "Jan 2026 – Present",
       bullets: [
         "Own the group digital roadmap across four brands: CRM, automation, field systems, and executive visibility.",
-        "Built a production read replica of two on-prem PHC ERPs (Microsoft SQL Server): a secure tunnel and incremental sync feed cloud PostgreSQL every 15 minutes (5M+ rows, 46 allowlisted tables, 99.1% sync success over 7 days), with dbt semantic marts, Metabase dashboards and read-only MCP metric tools. While building it, surfaced deleted records in the source data that would have corrupted reporting, and fixed them before any dashboard used them.",
+        "Built a production read replica of two on-prem PHC ERPs (Microsoft SQL Server): a secure tunnel and incremental sync feed cloud PostgreSQL every 15 minutes (5M+ rows, 46 allowlisted tables, 99.1% sync success over 7 days), with dbt semantic marts, Metabase dashboards and read-only MCP metric tools. While building it, surfaced deleted source records and a 200× currency error in PHC invoicing data, and fixed both before any dashboard used them.",
         "Built the HABITAI operations layer: agent tooling, inventory and logistics workflows, and KPI surfaces for owners.",
         "Scaled production automation (n8n, Zoho Flow, Make.com) and ran a 55-project Innovation Hub with about 465 hours saved per month and roughly 28-day average delivery.",
         "Introduced Agile/Kanban in 2020 and trained the technical team on end-to-end pipeline work.",
@@ -109,7 +109,7 @@ export const cvPublic: CvData = {
       problem:
         "CRM and automations could not safely use live ERP data without exposing on-prem SQL or copying numbers by hand.",
       built:
-        "Built a production read replica of two on-prem PHC ERPs (Microsoft SQL Server): a secure tunnel and incremental sync feed cloud PostgreSQL every 15 minutes (5M+ rows, 46 allowlisted tables, 99.1% sync success over 7 days), with dbt semantic marts, Metabase dashboards and read-only MCP metric tools. While building it, surfaced deleted records in the source data that would have corrupted reporting, and fixed them before any dashboard used them.",
+        "Built a production read replica of two on-prem PHC ERPs (Microsoft SQL Server): a secure tunnel and incremental sync feed cloud PostgreSQL every 15 minutes (5M+ rows, 46 allowlisted tables, 99.1% sync success over 7 days), with dbt semantic marts, Metabase dashboards and read-only MCP metric tools. While building it, surfaced deleted source records and a 200× currency error in PHC invoicing data, and fixed both before any dashboard used them.",
       impact: [
         "5M+ rows available for CRM, alerts, and BI without opening ERP to the internet.",
         "Leadership dashboards on governed metrics instead of one-off exports.",
