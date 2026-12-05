@@ -56,7 +56,7 @@ export const cvPublic: CvData = {
       period: "Jan 2024 – Dec 2025",
       bullets: [
         "Connected PHC ERP to Zoho Bigin for a network of ~500 distributors (architects, builders and freelance installers) whose size moves with sales targets, with accounts, contacts, and pipeline visibility for sales.",
-        "Led the ESTORESRAINHA digital turnaround: scheduling, catalog, service tracking, and CRM ingestion for 15k+ customers.",
+        "Led the ESTORESRAINHA digital turnaround: scheduling, catalog, service tracking, and CRM ingestion for ~15k customers registered in PHC.",
         "Shipped Cyber Blind, the field PWA for technicians and warehouse teams: offline-first sync, maps, and CRM integration.",
         "Built a multi-supplier quoting core (FastAPI, React, Postgres/pgvector) with deterministic price-grid lookups so tool-using LLMs cannot invent prices; Docling/Celery PDF ingestion loaded 236k price cells, covered by 60 test files. (alpha)",
       ],
