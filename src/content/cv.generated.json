@@ -43,6 +43,20 @@
   ],
   "projects": [
     {
+      "id": "jobfinder_scout",
+      "title": "Jobfinder Scout · Agentic RAG over vector stores",
+      "period": "",
+      "company": "",
+      "link": "https://github.com/alyekseyenko/linkedin-jobfinder-scout",
+      "problem": "",
+      "built": "Agentic career-intelligence system that matches a candidate's memory (CV, skills) against market jobs.",
+      "impact": [
+        "6-agent LangGraph/CrewAI pipeline; RAG over pgvector + Qdrant matching candidate memory to live job postings.",
+        "Docker stack in daily use: ATS-ready PDF generation and human-in-the-loop browser automation (Playwright)."
+      ],
+      "tech": []
+    },
+    {
       "id": "phc_cloud_data_platform_elt",
       "title": "PHC ERP · Synced Cloud Replica & Semantic Layer",
       "period": "2025-2026",

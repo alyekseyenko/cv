@@ -102,4 +102,8 @@
   #certifications ul {
     display: block !important;
   }
+  #projects .border {
+    border: none !important;
+    box-shadow: none !important;
+  }
 }

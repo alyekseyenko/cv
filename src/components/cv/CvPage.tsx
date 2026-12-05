@@ -1,4 +1,4 @@
-import { Container, Section, SkillGroup, Timeline, WorkList } from "@/components/ds";
+import { Container, ProjectCard, Section, SkillGroup, Timeline, WorkList } from "@/components/ds";
 import { HeroSection } from "@/components/cv/HeroSection";
 import { SiteNav } from "@/components/cv/SiteNav";
 import { ABOUT_PARAGRAPH } from "@/content/about-sales";
@@ -8,6 +8,7 @@ export function CvPage() {
   const skillEntries = Object.entries(cv.skill_groups).filter(
     ([, skills]) => skills.length > 0,
   );
+  const selectedProjects = cv.projects.filter((project) => project.id === "jobfinder_scout");
 
   return (
     <>
@@ -57,6 +58,16 @@ export function CvPage() {
               ))}
             </div>
           </Section>
+
+          {selectedProjects.length > 0 ? (
+            <Section id="projects" title="Selected system" className="print:py-3">
+              <div className="grid gap-4 md:grid-cols-1">
+                {selectedProjects.map((project) => (
+                  <ProjectCard key={project.id} project={project} />
+                ))}
+              </div>
+            </Section>
+          ) : null}
 
           {cv.community.length > 0 ? (
             <Section id="community" title="Community projects">
