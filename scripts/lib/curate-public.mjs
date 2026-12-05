@@ -11,59 +11,26 @@ import { dedupeExperienceBullets } from "./dedupe-public.mjs";
 const __dirname = dirname(fileURLToPath(import.meta.url));
 
 const SKILL_GROUPS = {
-  AI: [
-    "LangGraph",
-    "Model Context Protocol (MCP)",
-    "Docling",
-    "Qdrant",
-    "ColPali",
-    "Generative AI",
-    "Machine Learning",
-    "Vertex AI",
+  "AI & Agents": [
+    "Production AI agents",
+    "RAG",
+    "LLMs",
+    "MCP (Model Context Protocol)",
+    "LLM observability (Arize Phoenix / OpenTelemetry)",
+    "LLM-as-judge evals",
+    "Grok Bot (voice & AI assistant; MCP connectors & routines — used and configured daily)",
   ],
-  Engineering: [
-    "Python",
-    "TypeScript",
-    "FastAPI",
-    "React",
-    "Next.js",
-    "GraphQL",
-    "Celery",
-    "Vitest",
-    "Playwright",
-  ],
-  Data: [
-    "PostgreSQL",
-    "pgvector",
-    "dbt",
-    "SQL Server",
-    "Redis",
-    "Metabase",
-    "ELT",
-    "Data warehousing",
-  ],
-  "Cloud & Ops": [
+  Data: ["Data pipelines", "dbt", "Metabase", "PostgreSQL", "SQL Server"],
+  "Automation & Integration": ["n8n automations", "Mattermost", "Trello"],
+  "Infra & Cloud": [
+    "Google Cloud (Vertex AI, Speech-to-Text, Google APIs) in production",
+    "Hetzner",
+    "S3",
     "Docker",
-    "Docker Compose",
-    "Linux",
-    "GitHub Actions",
-    "Hetzner Cloud",
-    "Google Cloud Platform (GCP)",
-    "Google Cloud Platform",
-    "Prometheus",
-    "Grafana",
-    "Loki",
-    "Alertmanager",
+    "GitHub",
+    "Vercel",
   ],
-  "Automation & CRM": [
-    "n8n",
-    "Make.com",
-    "Zoho Bigin",
-    "Zoho Flow",
-    "Twenty CRM",
-    "PHC ERP",
-    "Process Automation",
-  ],
+  "Business systems": ["PHC ERP", "SuiteCRM (evaluated/tested, not deployed)"],
 };
 
 const BULLET_BLOCK_RE =
@@ -74,8 +41,14 @@ const COPY_FIXES = [
     /WordPress for corporate \(faster editorial\) and hand-built HTML for ARKITEK\/SKUBA/gi,
     "custom HTML/CSS for habitarmos.com and estoresrainha.com and WordPress catalogs on arkitek.pt and skuba.com.pt",
   ],
-  [/BA in Graphic and Multimedia Design/gi, "BA in Multimedia Design"],
-  [/\b40 daily users\b/gi, "~20 people"],
+  [
+    /\b40 daily users\b/gi,
+    "rolling out to 40 field technicians, plus warehouse and sales teams",
+  ],
+  [
+    /\b40 people use the app\b/gi,
+    "rolling out to 40 field technicians, plus warehouse and sales teams",
+  ],
 ];
 
 export function normalizeCopy(text) {
@@ -116,7 +89,7 @@ function curateExperience(experience) {
     bullets: (role.bullets ?? [])
       .map((b) => normalizeCopy(b))
       .filter((b) => b && !BULLET_BLOCK_RE.test(b))
-      .slice(0, 5),
+      .slice(0, 9),
   }));
 }
 
@@ -130,7 +103,10 @@ function applyExperienceOverlays(experience, overlays) {
   });
 }
 
-function buildSkillGroups(hardSkills) {
+function buildSkillGroups(hardSkills, overlayGroups) {
+  if (overlayGroups && Object.keys(overlayGroups).length) {
+    return overlayGroups;
+  }
   const hardSet = new Set(hardSkills ?? []);
   const groups = Object.fromEntries(
     Object.entries(SKILL_GROUPS).map(([name, skills]) => [
@@ -148,13 +124,17 @@ function buildSkillGroups(hardSkills) {
 
 function curateCertifications(certs, allowlist) {
   const allowed = new Set(allowlist);
+  const psm = "Professional Scrum Master I (PSM I)";
   return (certs ?? [])
-    .filter((c) => allowed.has(c.name) && Boolean(c.issued))
-    .map(({ name, issuer, issued }) => ({
-      name,
-      issuer,
-      issued: String(issued).slice(0, 4),
-    }));
+    .filter((c) => allowed.has(c.name) && (Boolean(c.issued) || c.name === psm))
+    .map(({ name, issuer, issued }) => {
+      if (name === psm) return { name, issuer: "Scrum.org" };
+      return {
+        name,
+        issuer,
+        issued: String(issued).slice(0, 4),
+      };
+    });
 }
 
 function safePublicLink(rawProject, overlay) {
@@ -259,9 +239,13 @@ export function buildPublicCv(raw, baselinePath) {
     summary,
     highlights,
     experience,
+    leadership: baseline.leadership ?? [],
     projects: featured,
+    also_built: baseline.also_built,
+    community: baseline.community ?? [],
     other_work: baseline.other_work ?? [],
-    skill_groups: buildSkillGroups(raw.hard_skills),
+    skill_methodology: baseline.skill_methodology,
+    skill_groups: buildSkillGroups(raw.hard_skills, baseline.skill_groups),
     languages: raw.languages ?? [],
     education: (raw.education ?? []).map((ed) => ({
       degree: normalizeCopy(ed.degree),

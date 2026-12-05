@@ -5,7 +5,7 @@ import { ExternalLink } from "lucide-react";
 
 export function ProjectCard({ project }: { project: Project }) {
   return (
-    <Card className="flex h-full flex-col border border-border bg-card shadow-none ring-0 print-break-inside-avoid">
+    <Card className="flex h-full flex-col border border-border bg-card shadow-none ring-0 print:text-[9.5pt]">
       <CardHeader className="space-y-2 p-5 pb-2">
         <div className="flex flex-wrap items-start justify-between gap-2">
           <CardTitle className="text-base font-medium leading-snug">
@@ -43,7 +43,9 @@ export function ProjectCard({ project }: { project: Project }) {
           ) : null}
           {project.built ? (
             <div>
-              <p className="text-section-title mb-1">Built</p>
+              {project.problem || project.impact?.length ? (
+                <p className="text-section-title mb-1">Built</p>
+              ) : null}
               <p className="text-foreground/85">{project.built}</p>
             </div>
           ) : null}
@@ -64,7 +66,7 @@ export function ProjectCard({ project }: { project: Project }) {
           ) : null}
         </div>
         {project.tech?.length ? (
-          <div className="mt-auto flex flex-wrap gap-1.5 pt-2">
+          <div className="mt-auto flex flex-wrap gap-1.5 pt-2 print:hidden">
             {project.tech.map((t) => (
               <Badge
                 key={t}

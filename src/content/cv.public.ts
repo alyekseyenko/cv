@@ -3,35 +3,51 @@ import type { CvData } from "@/lib/cv-types";
 export const cvPublic: CvData = {
   personal_info: {
     name: "Vadym Alyekseyenko",
-    title: "AI & Automation Engineer · Digital Transformation Lead",
+    title: "Applied AI & Automation Engineer",
     tagline:
-      "I build and run production AI and automation systems for a four-brand group, partnering with owners on strategy and delivery.",
+      "Sole technology owner of the ERP data platform, CRM, field app and automation for a four-brand industrial group",
     email: "vadymalyekseyenko@gmail.com",
     phone: "+351910799500",
-    location: "Portugal · remote (EU / US)",
+    location: "Portugal",
     website: "https://www.linkedin.com/in/vadym-alyekseyenko-0113b11b0/",
     github: "https://github.com/alyekseyenko",
   },
   summary:
-    "I lead digital transformation and hands-on engineering for HABITARMOS / ESTORESRAINHA GROUP: ERP and CRM data platforms, field apps, quoting, observability, and agent-assisted operations. I work directly with owners, coach cross-functional teams, and ship software that stays in production. On the side I run ALYGEN, a freelance B2B practice focused on automation and web delivery for SMBs.",
-  highlights: [
-    { label: "Production workflows", value: "80+" },
-    { label: "Hours saved monthly", value: "~465h" },
-    { label: "Daily field app users", value: "40" },
-    { label: "Distributors synced", value: "500+" },
-    { label: "ERP rows in cloud replica", value: "5M+" },
+    "Sole technology owner at a four-brand industrial group. Built the ERP data platform, CRM and automation behind HabitArmos' sales growth from €2.8M to ~€8.7–8.9M since 2020; now extending the stack to EstoresRainha, the group's second company.",
+  leadership: [
+    "Introduced Agile/Kanban in 2020 and trained the technical team on end-to-end pipeline work.",
+    "Rolled the same Kanban model out to the HabitArmos sales team (Zoho Bigin CRM pipelines) and to the design and marketing team.",
+    "Coordinate and support a UX/UI designer working with marketing and the CEO; track the graphic and UX/UI designers' projects in Trello, including status and time between pipeline stages.",
+    "Review junior developers' code and coach ~40 operators on CRM, BI and daily tools.",
   ],
+  also_built:
+    "Also built: Container Risk Radar (fleet observability with Slack and Telegram alerts) and Alygen CRM (personal project).",
+  community: [
+    {
+      id: "lfg-valorant",
+      title: "LFG Valorant · ~13k members",
+      link: "https://github.com/alyekseyenko/lfgbot",
+      summary:
+        "Portugal's largest Valorant LFG community (~13k members). Owner and builder of the Discord server and its bot: FastAPI, PostgreSQL lobby state machine, React OAuth PWA; 380k+ LFG requests processed.",
+    },
+  ],
+  other_work: [],
+  highlights: [],
   experience: [
     {
       company: "HABITARMOS / ESTORESRAINHA GROUP",
       location: "Portugal",
       role: "Digital Transformation Lead & AI/Automation Engineer",
-      period: "Jan 2026 – Present",
+      period: "Jun 2020 – Present",
       bullets: [
+        "Reports directly to the CEO.",
         "Own the group digital roadmap across four brands: CRM, automation, field systems, and executive visibility.",
-        "Delivered a governed PHC ERP cloud read replica with analytics marts so leadership and CRM use consistent data instead of ad-hoc SQL.",
-        "Built the HABITAI operations layer: agent tooling, inventory and logistics workflows, and KPI surfaces for owners.",
+        "Built a production read replica of two on-prem PHC ERPs (Microsoft SQL Server): a secure tunnel and incremental sync feed cloud PostgreSQL every 15 minutes (5M+ rows, 46 allowlisted tables, 99.1% sync success over 7 days), with dbt semantic marts, Metabase dashboards and read-only MCP metric tools. While building it, surfaced deleted source records and a 200× currency error in PHC invoicing data, and fixed both before any dashboard used them.",
+        "Architected HABITAI, a LangGraph agent platform over the PHC ERP read replica and Zoho Bigin: rule-validation node, numeric cross-checks against tool outputs, self-healing SQL retries and a multi-provider LLM layer (Gemini/Vertex, Claude, Ollama), behind 11 operational dashboards.",
         "Scaled production automation (n8n, Zoho Flow, Make.com) and ran a 55-project Innovation Hub with about 465 hours saved per month and roughly 28-day average delivery.",
+        "Introduced Agile/Kanban in 2020 and trained the technical team on end-to-end pipeline work.",
+        "Rolled the same Kanban model out to the HabitArmos sales team (Zoho Bigin CRM pipelines) and to the design and marketing team.",
+        "Coordinate and support a UX/UI designer working with marketing and the CEO; track the graphic and UX/UI designers' projects in Trello, including status and time between pipeline stages.",
       ],
     },
     {
@@ -40,17 +56,17 @@ export const cvPublic: CvData = {
       role: "Senior AI Systems and Automation Engineer",
       period: "Jan 2024 – Dec 2025",
       bullets: [
-        "Connected PHC ERP to Zoho Bigin for 500+ distributors with accounts, contacts, and pipeline visibility for sales.",
-        "Led the ESTORESRAINHA digital turnaround: scheduling, catalog, service tracking, and CRM ingestion for 15k+ customers.",
-        "Shipped the field PWA (app-tecnicos) for technicians and warehouse teams: offline-first sync, maps, and CRM integration.",
-        "Built orcamentos-ia, a multi-supplier quoting platform that turns field measurements into auditable proposals in minutes.",
+        "Connected PHC ERP to Zoho Bigin for the HabitArmos network of ~500 distributors (architects, builders and freelance installers) whose size moves with sales targets, with accounts, contacts, and pipeline visibility for sales.",
+        "Led the ESTORESRAINHA digital turnaround: scheduling, catalog, service tracking, and CRM ingestion for ~15k customers registered in PHC; 20+ distributors.",
+        "Shipped Cyber Blind, the field PWA for technicians and warehouse teams: offline-first sync, maps, and CRM integration.",
+        "Built a multi-supplier quoting core (FastAPI, React, Postgres/pgvector) with deterministic price-grid lookups so tool-using LLMs cannot invent prices; Docling/Celery PDF ingestion loaded 236k price cells, covered by 60 test files. (alpha)",
       ],
     },
     {
       company: "HABITARMOS / ESTORESRAINHA GROUP",
       location: "Portugal",
       role: "Software and Automation Developer",
-      period: "Jul 2020 – Dec 2023",
+      period: "Jun 2020 – Dec 2023",
       bullets: [
         "Created the group web presence across four brands on WordPress, including ARKITEK and SKUBA catalog sites with strong SEO.",
         "Introduced automation for catalog visuals and SKU matching using generative and computer-vision pipelines.",
@@ -59,12 +75,12 @@ export const cvPublic: CvData = {
     },
     {
       company: "ALYGEN (freelance B2B practice)",
-      location: "Portugal / Remote",
+      location: "Portugal",
       role: "Freelance B2B Automation & Digital Services Consultant",
       period: "2021 – Present",
       bullets: [
         "Run ALYGEN: web, automation, and digital operations for SMB clients with a focus on measurable leads and revenue.",
-        "Built Alygen CRM, an open-source sales stack with automated audits, lead scoring, and multi-channel outreach.",
+        "Built Alygen CRM, a sales stack with automated audits, lead scoring, and multi-channel outreach.",
         "Long-term delivery for coaching and wellness clients: WordPress/WooCommerce properties, SEO, and event ticketing in production.",
       ],
     },
@@ -88,13 +104,13 @@ export const cvPublic: CvData = {
     },
     {
       id: "phc_replica",
-      title: "PHC ERP · Cloud Read Replica",
+      title: "PHC ERP · Synced Cloud Replica",
       period: "2024 – Present",
       company: "HABITARMOS / ESTORESRAINHA GROUP",
       problem:
         "CRM and automations could not safely use live ERP data without exposing on-prem SQL or copying numbers by hand.",
       built:
-        "Hybrid sync to PostgreSQL on a VPS, dbt marts, role-scoped access, and executive dashboards for two PHC tenants.",
+        "Built a production read replica of two on-prem PHC ERPs (Microsoft SQL Server): a secure tunnel and incremental sync feed cloud PostgreSQL every 15 minutes (5M+ rows, 46 allowlisted tables, 99.1% sync success over 7 days), with dbt semantic marts, Metabase dashboards and read-only MCP metric tools. While building it, surfaced deleted source records and a 200× currency error in PHC invoicing data, and fixed both before any dashboard used them.",
       impact: [
         "5M+ rows available for CRM, alerts, and BI without opening ERP to the internet.",
         "Leadership dashboards on governed metrics instead of one-off exports.",
@@ -104,7 +120,7 @@ export const cvPublic: CvData = {
     },
     {
       id: "app_tecnicos",
-      title: "app-tecnicos · Field Operations PWA",
+      title: "Cyber Blind · Field Operations PWA",
       period: "2024 – Present",
       company: "ESTORESRAINHA GROUP",
       link: "https://github.com/alyekseyenko/services-blinds",
@@ -113,7 +129,7 @@ export const cvPublic: CvData = {
       built:
         "Production PWA with offline queue, maps and routing, warehouse module, and Twenty CRM sync on Hetzner.",
       impact: [
-        "40 people use the app daily across field, warehouse, dispatch, and office.",
+        "Rolling out to 40 people across office, warehouse and field.",
         "Measurements and visit status replay safely when connectivity returns.",
         "Single operational picture when customers ask who is scheduled and where.",
       ],
@@ -121,7 +137,7 @@ export const cvPublic: CvData = {
     },
     {
       id: "orcamentos_ia",
-      title: "orcamentos-ia · Multi-Supplier Quoting",
+      title: "orcamentos-ia · Multi-supplier quoting core (alpha)",
       period: "2024 – Present",
       company: "HABITARMOS / ESTORESRAINHA GROUP",
       problem:
@@ -144,7 +160,7 @@ export const cvPublic: CvData = {
       problem:
         "Freelance prospecting meant hours of manual site audits and slow, generic proposals per lead.",
       built:
-        "Open-source CRM with automated technical audits, ML lead scoring, agent-assisted copy, and email and messaging dispatch.",
+        "Personal-project CRM with automated technical audits, ML lead scoring, agent-assisted copy, and email and messaging dispatch.",
       impact: [
         "Scaled outreach from a handful to hundreds of qualified leads per day.",
         "Sub-minute proposals grounded in real site signals instead of templates alone.",
@@ -169,96 +185,34 @@ export const cvPublic: CvData = {
       tech: ["Prometheus", "Grafana", "Loki", "Next.js", "Python", "Docker Compose"],
     },
   ],
-  other_work: [
-    {
-      id: "zohosync",
-      title: "ZohoSync · PHC to Zoho Bigin",
-      summary:
-        "Commercial sync for 500+ distributors: accounts, contacts, pipeline, and rep KPIs from ERP truth.",
-    },
-    {
-      id: "brand_sites",
-      title: "Group brand websites",
-      summary:
-        "WordPress across four public brands including habitarmos.com, estoresrainha.com, arkitek.pt, and skuba.com.pt.",
-    },
-    {
-      id: "rute_carreira",
-      title: "Rute Carreira · coaching & wellness",
-      summary:
-        "End-to-end WordPress and WooCommerce stack, SEO, and ticketing sites that support daily leads and product sales.",
-    },
-    {
-      id: "jobfinder",
-      title: "LinkedIn Jobfinder Scout",
-      summary:
-        "Portfolio agent system for job matching, ATS PDF export, and structured CV ingestion (not affiliated with LinkedIn).",
-    },
-    {
-      id: "praxis",
-      title: "Praxis · agent coding harness",
-      summary:
-        "R&D sandbox with Docker evaluation gates, human approval UI, and vector memory for safer coding agents.",
-      link: "https://github.com/alyekseyenko/praxis-alygen",
-    },
-    {
-      id: "lfgbot",
-      title: "LFG Valorant · Discord community",
-      summary:
-        "Discord bot and web app for matchmaking, moderation, and guild analytics for a gaming community.",
-    },
-  ],
+  skill_methodology:
+    "Spec-driven development with Grok Build: specs and AGENTS.md drive implementation, review and tests. Kanban / Agile.",
   skill_groups: {
-    AI: [
-      "LangGraph",
-      "Model Context Protocol (MCP)",
-      "Generative AI",
-      "Machine Learning",
-      "Docling",
+    "AI & Agents": [
+      "Production AI agents",
       "RAG",
-      "Vertex AI",
+      "LLMs",
+      "LangGraph",
       "CrewAI",
+      "MCP (production: CRM and WordPress automation)",
+      "LLM observability (Arize Phoenix / OpenTelemetry)",
+      "LLM-as-judge evals",
+      "LoRA fine-tuning",
+      "SDXL (LoRAs)",
+      "Grok Bot (voice, MCP, routines; used daily)",
     ],
-    Engineering: [
-      "Python",
-      "TypeScript",
-      "FastAPI",
-      "React",
-      "Next.js",
-      "GraphQL",
-      "Playwright",
-      "Celery",
-    ],
-    Data: [
-      "PostgreSQL",
-      "pgvector",
-      "dbt",
-      "SQL Server",
-      "Redis",
-      "Metabase",
-      "ELT",
-      "Data warehousing",
-    ],
-    "Cloud & Ops": [
+    Data: ["Data pipelines", "dbt", "Metabase", "PostgreSQL", "pgvector", "SQL Server"],
+    "Languages & Backend": ["Python", "TypeScript", "FastAPI"],
+    "Automation & Integration": ["n8n automations", "Mattermost", "Trello"],
+    "Infra & Cloud": [
+      "Google Cloud (Vertex AI, Speech-to-Text, Google APIs) in production",
+      "Hetzner",
+      "S3",
       "Docker",
-      "Docker Compose",
-      "Google Cloud Platform",
-      "Hetzner Cloud",
-      "Prometheus",
-      "Grafana",
-      "GitHub Actions",
-      "Observability",
+      "GitHub",
+      "Vercel",
     ],
-    "Automation & CRM": [
-      "n8n",
-      "Zoho Bigin",
-      "Zoho Flow",
-      "Make.com",
-      "Twenty CRM",
-      "PHC ERP",
-      "Process Automation",
-      "WordPress",
-    ],
+    "Business systems": ["PHC ERP", "SuiteCRM (evaluated/tested, not deployed)"],
   },
   languages: [
     "Portuguese (native)",
@@ -287,37 +241,13 @@ export const cvPublic: CvData = {
       issued: "2026",
     },
     {
-      name: "Machine Learning",
-      issuer: "DeepLearning.AI",
-      issued: "2026",
-    },
-    {
-      name: "Generative AI Leader",
-      issuer: "Google Cloud",
-    },
-    {
       name: "Professional Scrum Master I (PSM I)",
       issuer: "Scrum.org",
-      issued: "2026",
     },
     {
-      name: "Google Advanced Data Analytics",
-      issuer: "Google",
-    },
-    {
-      name: "Google IT Automation with Python",
-      issuer: "Google",
-      issued: "2026",
-    },
-    {
-      name: "IBM AI Product Manager",
-      issuer: "IBM",
-      issued: "2025",
-    },
-    {
-      name: "Google UX Design",
-      issuer: "Google",
-      issued: "2025",
+      name: "English Communication for Tech Professionals",
+      issuer: "Arizona State University",
+      issued: "2024",
     },
   ],
 };

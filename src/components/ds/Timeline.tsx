@@ -2,11 +2,11 @@ import type { Experience } from "@/lib/cv-types";
 
 export function Timeline({ items }: { items: Experience[] }) {
   return (
-    <ol className="relative space-y-10 border-l border-border/80 pl-6 sm:pl-8">
+    <ol className="relative space-y-10 border-l border-border/80 pl-6 sm:pl-8 print:space-y-4">
       {items.map((item, idx) => (
         <li
           key={`${item.company}-${item.period}`}
-          className="relative print-break-inside-avoid"
+          className="relative"
         >
           <span
             aria-hidden
@@ -19,8 +19,13 @@ export function Timeline({ items }: { items: Experience[] }) {
               <h3 className="text-base font-medium text-foreground">{item.role}</h3>
               <p className="text-sm text-muted-foreground">
                 {item.company}
-                {item.location ? ` · ${item.location}` : ""}
+                {item.location ? `, ${item.location}` : ""}
               </p>
+              {item.progression ? (
+                <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
+                  {item.progression}
+                </p>
+              ) : null}
             </div>
             <time
               className="font-mono-data shrink-0 text-xs text-muted-foreground sm:text-right"

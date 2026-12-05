@@ -15,10 +15,10 @@ export function HeroSection({
   const pdfHref = info.pdf_url ?? "/Vadym_Alyekseyenko_CV.pdf";
 
   return (
-    <header id="top" className="pt-14 pb-8 sm:pt-20 sm:pb-10">
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,280px)_1fr] xl:grid-cols-[minmax(0,320px)_1fr_minmax(0,280px)] xl:items-start xl:gap-12">
+    <header id="top" className="pt-14 pb-8 sm:pt-20 sm:pb-10 print:pt-0 print:pb-3">
+      <div className="grid gap-8 lg:grid-cols-[minmax(0,280px)_1fr] xl:grid-cols-[minmax(0,320px)_1fr_minmax(0,280px)] xl:items-start xl:gap-12 print:block print:gap-2">
         {photoSrc ? (
-          <div className="mx-auto w-full max-w-[280px] lg:mx-0 lg:max-w-none">
+          <div className="mx-auto w-full max-w-[280px] lg:mx-0 lg:max-w-none print:hidden">
             <div className="overflow-hidden rounded-3xl border border-border bg-muted/40">
               <Image
                 src={photoSrc}
@@ -108,11 +108,11 @@ export function HeroSection({
             className="no-print mt-2 inline-flex h-9 items-center justify-center gap-2 rounded-lg bg-foreground px-4 text-xs font-medium text-background transition-opacity hover:opacity-90"
           >
             <Download className="size-3.5" aria-hidden />
-            Download 2-Page ATS CV (PDF)
+            Download ATS CV (PDF)
           </a>
         </div>
       </div>
-      <Separator className="my-8 bg-border/70" />
+      <Separator className="my-8 bg-border/70 print:my-3" />
     </header>
   );
 }
