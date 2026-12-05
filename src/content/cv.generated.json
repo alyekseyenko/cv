@@ -21,7 +21,7 @@
       "period": "Jun 2020 · Present",
       "progression": "Software & Automation Developer (2020–23) → Senior AI Systems Engineer (2024–25) → Digital Transformation Lead (2026–)",
       "bullets": [
-        "Production read replica of two on-prem PHC ERPs (SQL Server) into cloud PostgreSQL every 15 minutes: 5M+ rows, 46 allowlisted tables, 99.1% sync success over 7 days; dbt layer (67 models, 114 tests) and ~12k automated data-quality checks per week. Surfaced deleted source records and a 200× currency error in PHC invoicing data, and fixed both before any dashboard used them.",
+        "Production read replica of two on-prem PHC ERPs (SQL Server) into cloud PostgreSQL every 15 minutes: 5M+ rows, 46 allowlisted tables, 99.1% sync success over 7 days; dbt semantic layer with 67 models, 114 tests and ~12k data-quality checks per week. Surfaced deleted source records and a 200× currency error in PHC invoicing data, and fixed both before any dashboard used them.",
         "ZohoSync for ~500 distributors (architects, builders, freelance installers).",
         "Baselined EstoresRainha at ~500–600 jobs per year (June 2026) and now lead the technology and automation work to grow it.",
         "HABITAI operations layer; 80+ production workflows; 55-project Innovation Hub (~465 h/month saved)."
