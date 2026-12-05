@@ -499,7 +499,6 @@
       "Docling",
       "ColPali",
       "Qdrant",
-      "Grok Build",
       "Grok Bot"
     ],
     "Backend": [
@@ -565,7 +564,6 @@
       "Alertmanager",
       "Antigravity",
       "Cloud Code",
-      "Grok Build",
       "Grok Bot",
       "Grafana Alloy",
       "HTML/CSS",

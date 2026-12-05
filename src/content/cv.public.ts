@@ -190,13 +190,14 @@ export const cvPublic: CvData = {
       tech: ["Prometheus", "Grafana", "Loki", "Next.js", "Python", "Docker Compose"],
     },
   ],
+  skill_methodology:
+    "Spec-driven development with AI coding agents (Grok Build): specs and AGENTS.md drive implementation, review and tests.",
   skill_groups: {
     "AI & Agents": [
       "Production AI agents",
       "RAG",
       "LLMs",
       "MCP (Model Context Protocol)",
-      "Grok Build (AI coding agent, used daily)",
       "Grok Bot (voice & AI assistant; MCP connectors & routines — used and configured daily)",
     ],
     Data: ["Data pipelines", "dbt", "Metabase", "PostgreSQL", "SQL Server"],

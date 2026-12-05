@@ -74,7 +74,16 @@ export function CvPage() {
           <Section id="skills" title="Technical stack">
             <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
               {skillEntries.map(([name, skills]) => (
-                <SkillGroup key={name} name={name} skills={skills} />
+                <div
+                  key={name}
+                  className={name === "AI & Agents" ? "sm:col-span-2 xl:col-span-2" : undefined}
+                >
+                  <SkillGroup
+                    name={name}
+                    skills={skills}
+                    note={name === "AI & Agents" ? cv.skill_methodology : undefined}
+                  />
+                </div>
               ))}
             </div>
           </Section>

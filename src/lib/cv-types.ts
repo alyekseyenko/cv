@@ -65,6 +65,7 @@ export type CvData = {
   also_built?: string;
   community: OtherWork[];
   other_work: OtherWork[];
+  skill_methodology?: string;
   skill_groups: Record<string, string[]>;
   languages: string[];
   education: Education[];

@@ -16,7 +16,6 @@ const SKILL_GROUPS = {
     "RAG",
     "LLMs",
     "MCP (Model Context Protocol)",
-    "Grok Build (AI coding agent, used daily)",
     "Grok Bot (voice & AI assistant; MCP connectors & routines — used and configured daily)",
   ],
   Data: ["Data pipelines", "dbt", "Metabase", "PostgreSQL", "SQL Server"],
@@ -236,6 +235,7 @@ export function buildPublicCv(raw, baselinePath) {
     also_built: baseline.also_built,
     community: baseline.community ?? [],
     other_work: baseline.other_work ?? [],
+    skill_methodology: baseline.skill_methodology,
     skill_groups: buildSkillGroups(raw.hard_skills, baseline.skill_groups),
     languages: raw.languages ?? [],
     education: (raw.education ?? []).map((ed) => ({

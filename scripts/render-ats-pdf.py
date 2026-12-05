@@ -136,6 +136,8 @@ def main() -> None:
         y += 2
 
     heading("Technical stack")
+    if cv.get("skill_methodology"):
+        para(cv["skill_methodology"])
     for name, skills in cv["skill_groups"].items():
         para(f"{name}: {', '.join(skills)}")
 

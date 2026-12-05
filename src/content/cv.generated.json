@@ -148,13 +148,13 @@
     }
   ],
   "other_work": [],
+  "skill_methodology": "Spec-driven development with AI coding agents (Grok Build): specs and AGENTS.md drive implementation, review and tests.",
   "skill_groups": {
     "AI & Agents": [
       "Production AI agents",
       "RAG",
       "LLMs",
       "MCP (Model Context Protocol)",
-      "Grok Build (AI coding agent, used daily)",
       "Grok Bot (voice & AI assistant; MCP connectors & routines — used and configured daily)"
     ],
     "Data": [
