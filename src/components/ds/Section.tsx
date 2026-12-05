@@ -16,7 +16,7 @@ export function Section({
   return (
     <section
       id={id}
-      className={cn("scroll-mt-24 py-10 sm:py-12 print-break-inside-avoid", className)}
+      className={cn("scroll-mt-24 py-8 sm:py-10 print:py-4", className)}
       aria-labelledby={`${id}-heading`}
     >
       <div className="mb-6">

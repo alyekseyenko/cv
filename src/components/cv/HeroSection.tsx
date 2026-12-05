@@ -15,10 +15,10 @@ export function HeroSection({
   const pdfHref = info.pdf_url ?? "/Vadym_Alyekseyenko_CV.pdf";
 
   return (
-    <header id="top" className="pt-14 pb-8 sm:pt-20 sm:pb-10">
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,280px)_1fr] xl:grid-cols-[minmax(0,320px)_1fr_minmax(0,280px)] xl:items-start xl:gap-12">
+    <header id="top" className="pt-14 pb-8 sm:pt-20 sm:pb-10 print:pt-0 print:pb-3">
+      <div className="grid gap-8 lg:grid-cols-[minmax(0,280px)_1fr] xl:grid-cols-[minmax(0,320px)_1fr_minmax(0,280px)] xl:items-start xl:gap-12 print:block print:gap-2">
         {photoSrc ? (
-          <div className="mx-auto w-full max-w-[280px] lg:mx-0 lg:max-w-none">
+          <div className="mx-auto w-full max-w-[280px] lg:mx-0 lg:max-w-none print:hidden">
             <div className="overflow-hidden rounded-3xl border border-border bg-muted/40">
               <Image
                 src={photoSrc}
@@ -112,7 +112,7 @@ export function HeroSection({
           </a>
         </div>
       </div>
-      <Separator className="my-8 bg-border/70" />
+      <Separator className="my-8 bg-border/70 print:my-3" />
     </header>
   );
 }

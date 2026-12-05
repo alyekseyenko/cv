@@ -3,9 +3,9 @@ import { ExternalLink } from "lucide-react";
 
 export function WorkList({ items }: { items: OtherWork[] }) {
   return (
-    <ul className="divide-y divide-border/70 rounded-xl border border-border bg-card">
+    <ul className="divide-y divide-border/70 rounded-xl border border-border bg-card print:divide-none print:rounded-none print:border-0 print:bg-transparent">
       {items.map((item) => (
-        <li key={item.id} className="px-5 py-4">
+        <li key={item.id} className="px-5 py-4 print:px-0 print:py-1 print-break-inside-avoid">
           <div className="flex flex-wrap items-baseline justify-between gap-2">
             {item.link ? (
               <a

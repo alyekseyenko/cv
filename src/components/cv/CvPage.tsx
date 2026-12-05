@@ -64,7 +64,7 @@ export function CvPage() {
             </Section>
           ) : null}
 
-          <Section id="certifications" title="Certifications" className="pb-20">
+          <Section id="certifications" title="Certifications" className="pb-16 print:pb-0">
             <ul className="grid gap-3 sm:grid-cols-2">
               {cv.certifications.map((cert) => (
                 <li key={cert.name} className="text-sm text-foreground/85">

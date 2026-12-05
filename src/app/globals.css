@@ -62,16 +62,44 @@
 
 @media print {
   @page {
-    margin: 1.2cm;
+    size: A4;
+    margin: 12mm;
   }
+  html,
   body {
     background: white !important;
+    color: black !important;
+    font-size: 10.5pt;
     print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
   }
-  .no-print {
+  .no-print,
+  nav,
+  [data-slot="sheet"] {
     display: none !important;
+  }
+  .text-display {
+    font-size: 18pt !important;
+    line-height: 1.15 !important;
   }
   .print-break-inside-avoid {
     break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  main,
+  section,
+  header {
+    display: block !important;
+    width: 100% !important;
+  }
+  #skills .grid {
+    display: block !important;
+  }
+  #skills .grid > div {
+    break-inside: avoid;
+    margin-bottom: 8pt;
+  }
+  #certifications ul {
+    display: block !important;
   }
 }

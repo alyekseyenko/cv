@@ -6,7 +6,7 @@ export const ABOUT_SALES_GROWTH =
   "Sole technology owner of a four-brand industrial group whose sales roughly doubled to ~€8.7M since I joined in 2020.";
 
 export const ABOUT_SYSTEMS_BUILT =
-  "I built and run its ERP data platform, CRM integration for ~500 distributors, a field-service app rolling out to 40 technicians, and 80+ automated workflows.";
+  "I run the ERP replica (5M+ rows, 99.1% sync success over 7 days), CRM for ~500 distributors, a field app for 40 technicians plus warehouse and sales, and 80+ workflows.";
 
 // pending confirmation — do not publish until Óscar confirms:
 // export const ABOUT_RECONCILIATION =
