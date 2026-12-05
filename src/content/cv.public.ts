@@ -196,7 +196,14 @@ export const cvPublic: CvData = {
     ],
     Data: ["Data pipelines", "dbt", "Metabase", "PostgreSQL", "SQL Server"],
     "Automation & Integration": ["n8n automations", "Mattermost", "Trello"],
-    "Infra & Cloud": ["Hetzner", "S3", "Docker", "GitHub", "Vercel"],
+    "Infra & Cloud": [
+      "Google Cloud (Vertex AI, Speech-to-Text, Google APIs) in production",
+      "Hetzner",
+      "S3",
+      "Docker",
+      "GitHub",
+      "Vercel",
+    ],
     "Business systems": ["PHC ERP", "SuiteCRM (evaluated/tested, not deployed)"],
   },
   languages: [

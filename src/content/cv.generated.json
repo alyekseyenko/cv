@@ -23,7 +23,7 @@
       "bullets": [
         "Production read replica of two on-prem PHC ERPs (SQL Server) into cloud PostgreSQL every 15 minutes: 5M+ rows, 46 allowlisted tables, 99.1% sync success over 7 days; dbt semantic layer with 67 models, 114 tests and ~12k data-quality checks per week. Surfaced deleted source records and a 200× currency error in PHC invoicing data, and fixed both before any dashboard used them.",
         "ZohoSync for ~500 distributors (architects, builders, freelance installers).",
-        "Baselined EstoresRainha at ~500–600 jobs per year (June 2026) and now lead the technology and automation work to grow it.",
+        "Baselined EstoresRainha at ~500–600 jobs per year (June 2026) and now lead the technology and automation work to grow it, including Vertex AI + Speech-to-Text on the field app for voice data entry and customer intake: 20 active users today (40 planned plus warehouse and sales), EU-region, GDPR-compliant.",
         "HABITAI operations layer; 80+ production workflows; 55-project Innovation Hub (~465 h/month saved)."
       ]
     },
@@ -108,7 +108,7 @@
       "problem": "Field installation and warehouse prep ran on WhatsApp, spreadsheets, and phone calls with no live visit state when customers called.",
       "built": "Offline-first Next.js PWA with Dexie sync, a transactional outbox, CRM GraphQL, PDF/XLSX measurements, and customer rating portals.",
       "impact": [
-        "Rolling out to 40 planned technicians, plus warehouse and sales",
+        "Vertex AI + Speech-to-Text for voice data entry and customer intake, 20 active users today (40 planned plus warehouse and sales), EU-region, GDPR-compliant",
         "Offline capture replays without duplicate writes",
         "Office and warehouse share the same visit state"
       ],
@@ -175,6 +175,7 @@
       "Trello"
     ],
     "Infra & Cloud": [
+      "Google Cloud (Vertex AI, Speech-to-Text, Google APIs) in production",
       "Hetzner",
       "S3",
       "Docker",
