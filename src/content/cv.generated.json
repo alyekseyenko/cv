@@ -26,7 +26,8 @@
         "EstoresRainha: ~15k customers registered in PHC; 20+ distributors. Baseline ~500–600 jobs per year (June 2026). Cyber Blind field PWA: Vertex AI + Speech-to-Text; hosted in the EU; GDPR-compliant.",
         "Built HABITAI, a LangGraph agent platform over the PHC ERP read replica and Zoho Bigin: rule-validation node, numeric checks against tool outputs, self-healing SQL retries, and a multi-provider LLM layer (Gemini/Vertex, Claude, Ollama), behind 11 operational dashboards. Fine-tuned a LoRA adapter on company ERP data (trained on Google Cloud) so the PHC agent knows the schema and business terms.",
         "Built a multi-supplier quoting core (FastAPI, React, Postgres/pgvector) with deterministic price-grid lookups so tool-using LLMs cannot invent prices; Docling/Celery PDF ingestion loaded 236k price cells, covered by 60 test files (alpha).",
-        "80+ production workflows; 55-project Innovation Hub (~465 hours/month saved). About 12 staff use LLMs daily via API for routine work. Operate MCP (Model Context Protocol) agents in production to edit and automate Twenty CRM and Zoho Bigin, and to maintain 20 client WordPress sites. Fine-tuned Stable Diffusion SDXL LoRAs in ComfyUI for flooring product scenes: about 8× more visual output, 50+ scenes per month."
+        "80+ production workflows; 55-project Innovation Hub (~465 hours/month saved). About 12 staff use LLMs daily via API for routine work. Operate MCP (Model Context Protocol) agents in production to edit and automate Twenty CRM and Zoho Bigin, and to maintain 20 client WordPress sites.",
+        "Fine-tuned Stable Diffusion SDXL LoRAs in ComfyUI to generate flooring product scenes: 8× visual output, 50+ scenes/month."
       ]
     },
     {
@@ -184,8 +185,7 @@
       "MCP (production: CRM and WordPress automation)",
       "LLM observability (Arize Phoenix / OpenTelemetry)",
       "LLM-as-judge evals",
-      "LoRA fine-tuning",
-      "SDXL (LoRAs)",
+      "Stable Diffusion SDXL, LoRA, ComfyUI",
       "Grok Bot (voice, MCP, routines; used daily)"
     ],
     "Data": [
