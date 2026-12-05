@@ -72,7 +72,11 @@ export function CvPage() {
             <Section id="projects" title="Selected systems" className="print:py-2">
               <div className="grid gap-3 md:grid-cols-1 print:gap-1">
                 {selectedProjects.map((project) => (
-                  <ProjectCard key={project.id} project={project} />
+                  <ProjectCard
+                    key={project.id}
+                    project={project}
+                    featured={project.id === "jobfinder_scout"}
+                  />
                 ))}
               </div>
               {cv.also_built ? (

@@ -3,9 +3,21 @@ import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { ExternalLink } from "lucide-react";
 
-export function ProjectCard({ project }: { project: Project }) {
+export function ProjectCard({
+  project,
+  featured = false,
+}: {
+  project: Project;
+  featured?: boolean;
+}) {
   return (
-    <Card className="flex h-full flex-col border border-border bg-card shadow-none ring-0 print:text-[9.5pt]">
+    <Card
+      className={
+        featured
+          ? "flex h-full flex-col border border-border border-l-4 border-l-foreground bg-card shadow-none ring-1 ring-foreground/10 print:text-[9.5pt] print:ring-0"
+          : "flex h-full flex-col border border-border bg-card shadow-none ring-0 print:text-[9.5pt]"
+      }
+    >
       <CardHeader className="space-y-2 p-5 pb-2">
         <div className="flex flex-wrap items-start justify-between gap-2">
           <CardTitle className="text-base font-medium leading-snug">
