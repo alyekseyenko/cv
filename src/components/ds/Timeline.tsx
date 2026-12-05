@@ -21,6 +21,11 @@ export function Timeline({ items }: { items: Experience[] }) {
                 {item.company}
                 {item.location ? ` · ${item.location}` : ""}
               </p>
+              {item.progression ? (
+                <p className="mt-1 text-xs leading-relaxed text-muted-foreground">
+                  {item.progression}
+                </p>
+              ) : null}
             </div>
             <time
               className="font-mono-data shrink-0 text-xs text-muted-foreground sm:text-right"

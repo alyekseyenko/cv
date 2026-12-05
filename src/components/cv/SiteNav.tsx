@@ -15,10 +15,10 @@ import { useState } from "react";
 const LINKS = [
   { href: "#about", label: "About" },
   { href: "#experience", label: "Experience" },
-  { href: "#projects", label: "Projects" },
-  { href: "#labs", label: "Labs" },
-  { href: "#skills", label: "Skills" },
-  { href: "#education", label: "Credentials" },
+  { href: "#leadership", label: "Leadership" },
+  { href: "#projects", label: "Systems" },
+  { href: "#community", label: "Community" },
+  { href: "#skills", label: "Stack" },
 ];
 
 const PDF_HREF = "/Vadym_Alyekseyenko_CV.pdf";

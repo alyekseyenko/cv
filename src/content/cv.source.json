@@ -8,7 +8,7 @@
     "website": "https://www.linkedin.com/in/vadym-alyekseyenko-0113b11b0/",
     "github": "https://github.com/alyekseyenko"
   },
-  "summary": "I own the systems I built for HABITARMOS / ESTORESRAINHA GROUP (four brands): the HABITAI cockpit across ERP, CRM, logistics, inventory AI, marketing ops, and field apps, plus 80+ production workflows. PHC stays on the internal Microsoft SQL Server; a secure tunnel and dbt replicate it to cloud PostgreSQL with several write schemas and faster access (5M+ rows, dbt marts, Metabase BI for leadership). Replica with sync, not a full migration. Innovation Hub: 55 projects, ~465h/month saved. Partner to owners; coach ~40 staff. Freelance B2B practice (ALYGEN): €20k+ closed client work, 6,000+ automated audits.",
+  "summary": "Sole technology owner of a four-brand industrial group whose sales roughly doubled to ~€8.7M since I joined in 2020. I built and run its ERP data platform, CRM integration for ~500 distributors, a field-service app rolling out to 40 technicians, and 80+ automated workflows. My reconciliation work caught a 2.5× revenue overstatement and a 200× currency bug before they reached leadership dashboards.",
   "highlights": [
     {
       "label": "Production workflows",
@@ -58,7 +58,7 @@
         "Built ZohoSync PHC SQL Server to Zoho Bigin (EU) for a network of ~500 distributors (architects, builders and freelance installers) whose size moves with sales targets: 893 accounts, 2,405 contacts, and ~2k pipeline records so reps track targets, gap-to-goal, and stalled deals.",
         "Led ESTORESRAINHA digital turnaround for 15k+ customers (~11.4k mapped from the cloud replica into Twenty CRM): replaced paper workflows with automated scheduling, catalog, service tracking, and agent-assisted CRM ingestion.",
         "Delivered app-tecnicos (services-blinds PWA) on Hetzner, rolling out to 40 field technicians, plus warehouse and sales teams: Next.js 16, offline-first Dexie queue, Google Maps routing, GraphQL Twenty CRM sync, transactional outbox, and GCP Speech-to-Text visit summaries.",
-        "Engineered orcamentos-ia quoting platform (FastAPI + React): 124k+ deterministic pricing tiers across 20+ supplier price-list plug-ins with Docling/Celery PDF ingestion, cutting multi-brand quote generation from days to minutes with zero price hallucination.",
+        "Engineered orcamentos-ia quoting platform (FastAPI + React): 124k+ deterministic pricing tiers across 20+ supplier price-list plug-ins with Docling/Celery PDF ingestion, cutting multi-brand quote generation from days to minutes.",
         "Built a production read replica of two on-prem PHC ERPs (Microsoft SQL Server): a secure tunnel and incremental sync feed cloud PostgreSQL every 15 minutes (5M+ rows, 46 allowlisted tables, 99.1% sync success over 7 days), with dbt semantic marts, Metabase dashboards and read-only MCP metric tools. While building it, surfaced deleted records in the source data that would have corrupted reporting, and fixed them before any dashboard used them."
       ]
     },
@@ -498,7 +498,6 @@
       "CrewAI",
       "Docling",
       "ColPali",
-      "Vertex AI",
       "Qdrant"
     ],
     "Backend": [

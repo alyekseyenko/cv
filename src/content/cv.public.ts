@@ -13,7 +13,31 @@ export const cvPublic: CvData = {
     github: "https://github.com/alyekseyenko",
   },
   summary:
-    "I own the systems I built for HABITARMOS / ESTORESRAINHA GROUP: the ERP data platform, CRM, field app, quoting, observability, and automation. I work directly with owners, coach cross-functional teams, and ship software that stays in production. On the side I run ALYGEN, a freelance B2B practice focused on automation and web delivery for SMBs.",
+    "Sole technology owner of a four-brand industrial group whose sales roughly doubled to ~€8.7M since I joined in 2020. I built and run its ERP data platform, CRM integration for ~500 distributors, a field-service app rolling out to 40 technicians, and 80+ automated workflows. My reconciliation work caught a 2.5× revenue overstatement and a 200× currency bug before they reached leadership dashboards.",
+  leadership: [
+    "Introduced Agile/Kanban in 2020 and trained the technical team on end-to-end pipeline work.",
+    "Rolled the same Kanban model out to the HabitArmos sales team (Zoho Bigin CRM pipelines) and to the design and marketing team.",
+    "Coordinate and support a UX/UI designer working with marketing and the CEO; track the graphic and UX/UI designers' projects in Trello, including status and time between pipeline stages.",
+    "Review junior developers' code and coach ~40 operators on CRM, BI and daily tools.",
+  ],
+  also_built:
+    "Also built: Container Risk Radar (fleet observability with Slack and Telegram alerts) and Alygen CRM (B2B audit and outreach for my freelance practice).",
+  community: [
+    {
+      id: "lfg-valorant",
+      title: "LFG Valorant · ~13k members",
+      link: "https://github.com/alyekseyenko/lfgbot",
+      summary:
+        "Portugal's largest Valorant LFG community (~13k members). Owner and builder of the Discord server and its bot: FastAPI, PostgreSQL lobby state machine, React OAuth PWA; 380k+ LFG requests processed.",
+    },
+    {
+      id: "jobfinder-scout",
+      title: "LinkedIn Jobfinder Scout (MIT, open source)",
+      link: "https://github.com/alyekseyenko/linkedin-jobfinder-scout",
+      summary: "Agentic career matching, structured CV ingestion, and ATS PDF export.",
+    },
+  ],
+  other_work: [],
   highlights: [
     { label: "Production workflows", value: "80+" },
     { label: "Hours saved monthly", value: "~465h" },
@@ -172,45 +196,6 @@ export const cvPublic: CvData = {
       tech: ["Prometheus", "Grafana", "Loki", "Next.js", "Python", "Docker Compose"],
     },
   ],
-  other_work: [
-    {
-      id: "zohosync",
-      title: "ZohoSync · PHC to Zoho Bigin",
-      summary:
-        "Commercial sync for a network of ~500 distributors (architects, builders and freelance installers) whose size moves with sales targets: accounts, contacts, pipeline, and rep KPIs from ERP truth.",
-    },
-    {
-      id: "brand_sites",
-      title: "Group brand websites",
-      summary:
-        "WordPress across four public brands including habitarmos.com, estoresrainha.com, arkitek.pt, and skuba.com.pt.",
-    },
-    {
-      id: "rute_carreira",
-      title: "Rute Carreira · coaching & wellness",
-      summary:
-        "End-to-end WordPress and WooCommerce stack, SEO, and ticketing sites that support daily leads and product sales.",
-    },
-    {
-      id: "jobfinder",
-      title: "LinkedIn Jobfinder Scout",
-      summary:
-        "Portfolio agent system for job matching, ATS PDF export, and structured CV ingestion (not affiliated with LinkedIn).",
-    },
-    {
-      id: "praxis",
-      title: "Praxis · agent coding harness",
-      summary:
-        "R&D sandbox with Docker evaluation gates, human approval UI, and vector memory for safer coding agents.",
-      link: "https://github.com/alyekseyenko/praxis-alygen",
-    },
-    {
-      id: "lfgbot",
-      title: "LFG Valorant · Discord community",
-      summary:
-        "Discord bot and web app for matchmaking, moderation, and guild analytics for a gaming community.",
-    },
-  ],
   skill_groups: {
     AI: [
       "LangGraph",
@@ -219,7 +204,6 @@ export const cvPublic: CvData = {
       "Machine Learning",
       "Docling",
       "RAG",
-      "Vertex AI",
       "CrewAI",
     ],
     Engineering: [
@@ -245,7 +229,6 @@ export const cvPublic: CvData = {
     "Cloud & Ops": [
       "Docker",
       "Docker Compose",
-      "Google Cloud Platform",
       "Hetzner Cloud",
       "Prometheus",
       "Grafana",

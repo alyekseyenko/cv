@@ -19,7 +19,6 @@ const SKILL_GROUPS = {
     "CrewAI",
     "Docling",
     "ColPali",
-    "Vertex AI",
     "Qdrant",
   ],
   Backend: [

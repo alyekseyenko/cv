@@ -18,6 +18,7 @@ export type Experience = {
   location: string;
   role: string;
   period: string;
+  progression?: string;
   bullets: string[];
 };
 
@@ -59,7 +60,10 @@ export type CvData = {
   summary: string;
   highlights: Highlight[];
   experience: Experience[];
+  leadership: string[];
   projects: Project[];
+  also_built?: string;
+  community: OtherWork[];
   other_work: OtherWork[];
   skill_groups: Record<string, string[]>;
   languages: string[];
