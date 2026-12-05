@@ -119,7 +119,7 @@ function curateCertifications(certs, allowlist) {
   return (certs ?? [])
     .filter((c) => allowed.has(c.name) && (Boolean(c.issued) || c.name === psm))
     .map(({ name, issuer, issued }) => {
-      if (name === psm) return { name };
+      if (name === psm) return { name, issuer: "Scrum.org" };
       return {
         name,
         issuer,

@@ -59,10 +59,27 @@ export function CvPage() {
           </Section>
 
           {cv.community.length > 0 ? (
-            <Section id="community" title="Community projects" className="pb-20">
+            <Section id="community" title="Community projects">
               <WorkList items={cv.community} />
             </Section>
           ) : null}
+
+          <Section id="certifications" title="Certifications" className="pb-20">
+            <ul className="grid gap-3 sm:grid-cols-2">
+              {cv.certifications.map((cert) => (
+                <li key={cert.name} className="text-sm text-foreground/85">
+                  <span className="font-medium">{cert.name}</span>
+                  {cert.issuer ? (
+                    <span className="text-muted-foreground">
+                      {" "}
+                      — {cert.issuer}
+                      {cert.issued ? ` (${cert.issued})` : ""}
+                    </span>
+                  ) : null}
+                </li>
+              ))}
+            </ul>
+          </Section>
         </Container>
       </main>
     </>

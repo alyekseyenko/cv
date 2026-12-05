@@ -130,6 +130,15 @@ def main() -> None:
         para(c["summary"])
         y += 2
 
+    heading("Certifications")
+    for cert in cv["certifications"]:
+        extra = ""
+        if cert.get("issuer"):
+            extra = f" — {cert['issuer']}"
+            if cert.get("issued"):
+                extra += f" ({cert['issued']})"
+        para(f"{cert['name']}{extra}")
+
     p.insert_text(
         (MARGIN, H - 18),
         f"{info['name']} | Page {p.number + 1} of 2",

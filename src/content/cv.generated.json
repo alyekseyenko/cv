@@ -197,12 +197,13 @@
   ],
   "certifications": [
     {
-      "name": "Professional Scrum Master I (PSM I)"
-    },
-    {
       "name": "Microsoft Generative AI Engineering",
       "issuer": "Microsoft",
       "issued": "2026"
+    },
+    {
+      "name": "Professional Scrum Master I (PSM I)",
+      "issuer": "Scrum.org"
     },
     {
       "name": "Google Cloud Generative AI Leader"

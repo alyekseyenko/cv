@@ -18,6 +18,7 @@ const LINKS = [
   { href: "#leadership", label: "Leadership" },
   { href: "#skills", label: "Skills" },
   { href: "#community", label: "Community" },
+  { href: "#certifications", label: "Certifications" },
 ];
 
 const PDF_HREF = "/Vadym_Alyekseyenko_CV.pdf";
