@@ -21,7 +21,7 @@ const instrumentSerif = Instrument_Serif({
 export const metadata: Metadata = {
   title: "Vadym Alyekseyenko · Applied AI & Automation Engineer",
   description:
-    "Applied AI & Automation Engineer. Governed ERP read replicas, dbt semantic layers, read-only MCP tools, n8n workflows, and production web apps. Remote EU / US.",
+    "Applied AI & Automation Engineer. Governed ERP read replicas, dbt semantic layers, read-only MCP tools, n8n workflows, and production web apps. Based in Portugal.",
   openGraph: {
     title: "Vadym Alyekseyenko · Applied AI & Automation Engineer",
     description:

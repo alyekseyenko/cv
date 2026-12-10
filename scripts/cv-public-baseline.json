@@ -1,8 +1,8 @@
 {
   "personal_info": {
     "title": "Applied AI & Automation Engineer",
-    "tagline": "I design, build, and operate production ERP data platforms, AI workflows, CRM systems, and field apps for a four-brand industrial group—working directly with leadership from business question to production. Remote EU / US.",
-    "location": "Portugal · Remote (EU / US contractor)",
+    "tagline": "I design, build, and operate production ERP data platforms, AI workflows, CRM systems, and field apps for a four-brand industrial group—working directly with leadership from business question to production.",
+    "location": "Portugal · Remote",
     "github": "https://github.com/alyekseyenko",
     "photo": "/profile.jpeg",
     "pdf_url": "/Vadym_Alyekseyenko_CV.pdf"
@@ -13,7 +13,7 @@
     { "label": "Saved across 55 Innovation Hub builds", "value": "~465h/mo" },
     { "label": "Deterministic quoting tiers (20+ suppliers)", "value": "124k+" },
     { "label": "Field & ops PWA in daily production", "value": "~20 people" },
-    { "label": "Freelance B2B closed (6,000+ audits)", "value": "€20k+" }
+    { "label": "Metric regression suite before MCP changes", "value": "49/49" }
   ],
   "include_all_master_projects": false,
   "exclude_project_ids": [
@@ -125,11 +125,6 @@
   },
   "experience_overlays": {},
   "other_work": [
-    {
-      "id": "innovation-hub",
-      "title": "Innovation Hub · Internal Automation Portfolio",
-      "summary": "55 internal initiatives prioritized directly with leadership by ROI and payback (~465h/month saved, ~28-day average delivery) across commercial, warehouse, accounting, and marketing (carrier alerts, marketing Kanban sync, order-to-CRM intake)."
-    },
     {
       "id": "praxis",
       "title": "Praxis · Evaluation-First Coding Harness (Alpha)",

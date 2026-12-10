@@ -2,16 +2,16 @@
   "personal_info": {
     "name": "Vadym Alyekseyenko",
     "title": "Applied AI & Automation Engineer",
-    "tagline": "I design, build, and operate production ERP data platforms, AI workflows, CRM systems, and field apps for a four-brand industrial group—working directly with leadership from business question to production. Remote EU / US.",
+    "tagline": "I design, build, and operate production ERP data platforms, AI workflows, CRM systems, and field apps for a four-brand industrial group—working directly with leadership from business question to production.",
     "email": "vadymalyekseyenko@gmail.com",
     "phone": "+351910799500",
-    "location": "Portugal · Remote (EU / US contractor)",
+    "location": "Portugal · Remote",
     "website": "https://www.linkedin.com/in/vadym-alyekseyenko-0113b11b0/",
     "github": "https://github.com/alyekseyenko",
     "photo": "/profile.jpeg",
     "pdf_url": "/Vadym_Alyekseyenko_CV.pdf"
   },
-  "summary": "Applied AI and automation engineer. For six years I have designed, built, and operated the production systems of a four-brand industrial group (HABITARMOS / ESTORESRAINHA): ERP data, CRM, field app, quoting, and 80+ workflows. I ship the code myself, review junior and design work before release, and coach ~40 operators on the tools. Freelance practice ALYGEN: €20k+ closed after automated audits of 6,000+ companies. I partner directly with leadership to turn business questions into governed numbers—visibility on revenue, debt, stock, customers, and feedback—on a lean self-hosted stack.",
+  "summary": "Applied AI and automation engineer. For six years I have designed, built, and operated the production systems of a four-brand industrial group (HABITARMOS / ESTORESRAINHA): ERP data, CRM, field app, quoting, and 80+ workflows. I ship the code myself, review junior and design work before release, and coach ~40 operators on the new workflows. Freelance practice ALYGEN: €20k+ closed after automated audits of 6,000+ companies. I partner directly with leadership to turn business questions into governed numbers—visibility on revenue, debt, stock, customers, and feedback—on a lean self-hosted stack.",
   "highlights": [
     {
       "label": "Governed ERP read replica (15-min sync)",
@@ -34,8 +34,8 @@
       "value": "~20 people"
     },
     {
-      "label": "Freelance B2B closed (6,000+ audits)",
-      "value": "€20k+"
+      "label": "Metric regression suite before MCP changes",
+      "value": "49/49"
     }
   ],
   "experience": [
@@ -45,11 +45,11 @@
       "role": "Digital Transformation Lead & AI/Automation Engineer",
       "period": "Jan 2026 · Present",
       "bullets": [
-        "Architected a production PHC ERP cloud read replica (5M+ rows across 46 allowlisted tables in two company schemas, 15-min incremental sync, 99.1% uptime) with dbt semantic marts, Metabase executive dashboards, and read-only MCP metric tools so leadership and CRM run on governed data instead of on-prem SQL.",
-        "Built the HABITAI operations cockpit across four brands: read-only MCP agent orchestration, multimodal RAG (Docling, ColPali, Qdrant), predictive inventory, Distribution 360, and executive KPI dashboards.",
+        "Architected a production PHC ERP cloud read replica (5M+ rows across 46 allowlisted tables in two company schemas, 15-min incremental sync, 99.1% 7-day sync success) with dbt semantic marts, Metabase executive dashboards, and read-only MCP metric tools so leadership and CRM run on governed data instead of on-prem SQL.",
+        "Built the HABITAI operations cockpit across four brands: read-only MCP agent orchestration, multimodal RAG (Docling, ColPali, Qdrant), predictive inventory, Distribution 360, and executive KPI dashboards; Ollama Qwen runs on the company server, with open-weight models fine-tuned for more accurate PHC SQL.",
         "Scaled 80+ production workflows (n8n, Zoho Flow, Make.com) to ~22.5k n8n runs per week and ~4k Zoho Flow runs per month for ERP-CRM sync, operational alerts, and automated failure monitoring.",
-        "Founded and run the 55-project Innovation Hub (~465h/month saved, ~28-day average delivery), prioritizing and shipping internal automations across commercial, warehouse, accounting, and marketing (including carrier alerts, marketing Kanban sync, and order-to-CRM intake).",
-        "I design and ship the production systems myself. I review junior developer and design work before release, and I coach ~40 people in sales, warehouse, and operations on CRM, BI, and the daily tools."
+        "Founded and run the 55-project Innovation Hub (~465h/month saved, ~28-day average delivery), prioritizing and shipping internal automations across commercial, warehouse, accounting, and marketing (including carrier alerts, marketing Kanban sync, and order-to-CRM intake). I propose the tech spend across ESTORESRAINHA and HABITARMOS, cheaper or open-source first; the owners hold the budget and normally approve.",
+        "I design and ship the production systems myself. I review junior developer and design work before release, and I coach ~40 people in sales, warehouse, and operations on the new workflows, measured by time saved rather than tool logins."
       ]
     },
     {
@@ -261,11 +261,6 @@
   ],
   "other_work": [
     {
-      "id": "innovation-hub",
-      "title": "Innovation Hub · Internal Automation Portfolio",
-      "summary": "55 internal initiatives prioritized directly with leadership by ROI and payback (~465h/month saved, ~28-day average delivery) across commercial, warehouse, accounting, and marketing (carrier alerts, marketing Kanban sync, order-to-CRM intake)."
-    },
-    {
       "id": "praxis",
       "title": "Praxis · Evaluation-First Coding Harness (Alpha)",
       "link": "https://github.com/alyekseyenko/praxis-alygen",
@@ -290,8 +285,9 @@
       "Docling",
       "Qdrant",
       "ColPali",
-      "Generative AI",
-      "Machine Learning",
+      "Ollama",
+      "Langfuse",
+      "Claude",
       "Vertex AI"
     ],
     "Engineering": [

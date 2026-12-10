@@ -17,8 +17,9 @@ const SKILL_GROUPS = {
     "Docling",
     "Qdrant",
     "ColPali",
-    "Generative AI",
-    "Machine Learning",
+    "Ollama",
+    "Langfuse",
+    "Claude",
     "Vertex AI",
   ],
   Engineering: [
