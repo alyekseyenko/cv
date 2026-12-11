@@ -62,7 +62,7 @@
       "bullets": [
         "Built ZohoSync (PHC SQL Server to Zoho Bigin EU) for 500+ distributors: synced 893 accounts, 2,405 contacts, and ~2k pipeline records so reps track targets, gap-to-goal, and stalled deals live.",
         "Led ESTORESRAINHA digital turnaround for 15k+ customers (~11.4k migrated into Twenty CRM with NIF deduplication): replaced paper workflows with automated scheduling, catalog sync, service tracking, and agent-assisted CRM ingestion.",
-        "Built app-tecnicos, the field-service system ESTORESRAINHA runs on: automatic routes by zone and priority, technician scheduling, intervention tracking, fuel and km per technician, success rates, voice notes instead of typing, photo evidence against complaints, and AI repair recommendations from each customer's history. Offline-first, 640+ tests.",
+        "Built app-tecnicos, the field-service system ESTORESRAINHA runs on; service and follow-up jobs handled rose from ~40-50 to ~120 a month after rollout. Automatic routes by zone and priority, fuel and km per technician, voice notes on the road, photo evidence against complaints, and AI repair recommendations from each customer's history.",
         "Engineered the orcamentos-ia quoting platform (FastAPI, React): 124k+ deterministic pricing tiers across 20+ supplier price lists, cutting multi-brand quote turnaround from days to minutes; the LLM only calls tools, so no quote carries an invented price."
       ]
     },
@@ -227,6 +227,7 @@
       "built": "The field-service system technicians and office run the day on: routes, scheduling, interventions, measurements, payments, and customer history, synced to Twenty CRM.",
       "decision": "Offline-first with a transactional outbox because technicians work in dead zones; voice notes instead of typing because they log visits between drives.",
       "impact": [
+        "Service and follow-up jobs handled rose from ~40-50 to ~120 a month after rollout",
         "Automatic routes by zone and priority, with fuel, km and success rate per technician for the CEO",
         "AI repair recommendations from a summary of every customer note; photos at each visit to settle complaints",
         "Technicians open clients and services by voice on the road; stalled services surface for follow-up"
