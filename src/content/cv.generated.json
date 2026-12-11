@@ -174,6 +174,9 @@
     },
     {
       "id": "zohosync_habitarmos",
+      "title": "ZohoSync · ERP-to-CRM Commercial Intelligence",
+      "period": "2023 · Present",
+      "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "image": "/projects/zohosync.jpg",
       "images": [
         "/projects/zohosync.jpg",
@@ -183,9 +186,6 @@
         "/projects/zohosync-login.jpg"
       ],
       "image_alt": "ZohoSync dashboard: Python backend and React frontend for ERP-to-CRM commercial intelligence",
-      "title": "ZohoSync · ERP-to-CRM Commercial Intelligence",
-      "period": "2023 · Present",
-      "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "problem": "Commercial leadership tracked a 500+ distributor network on disconnected spreadsheets instead of live ERP-backed objectives and stalled-deal signals.",
       "built": "FastAPI and Redis incremental bridge syncing PHC SQL Server into Zoho Bigin EU with live rep KPIs, gap-to-target tracking, and geospatial distributor analytics.",
       "impact": [
@@ -225,6 +225,10 @@
     },
     {
       "id": "alygen_crm_b2b",
+      "title": "Alygen CRM · B2B Audit & Outreach Engine",
+      "period": "Jan 2025 · Present",
+      "company": "ALYGEN (freelance B2B practice)",
+      "link": "https://github.com/alyekseyenko/alygen",
       "image": "/projects/alygen-crm.png",
       "images": [
         "/projects/alygen-crm.png",
@@ -234,10 +238,6 @@
         "/projects/alygen-automations.png"
       ],
       "image_alt": "Alygen CRM Leads Suite: scored companies, audits and pipeline value",
-      "title": "Alygen CRM · B2B Audit & Outreach Engine",
-      "period": "Jan 2025 · Present",
-      "company": "ALYGEN (freelance B2B practice)",
-      "link": "https://github.com/alyekseyenko/alygen",
       "problem": "Manual B2B prospecting took ~2 hours per company for technical site checks, competitor research, and tailored Portuguese proposals.",
       "built": "Open-source polyglot CRM (React, Node.js Express, Python FastAPI, PostgreSQL/pgvector, SQLite WAL failover) with 12+ Chromium audits, RandomForest scoring, and multi-channel dispatch.",
       "impact": [
@@ -280,8 +280,8 @@
   "other_work": [
     {
       "id": "praxis",
-      "image": "/projects/praxis-mission-control.png",
       "title": "Praxis · Evaluation-First Coding Harness (Alpha)",
+      "image": "/projects/praxis-mission-control.png",
       "link": "https://github.com/alyekseyenko/praxis-alygen",
       "summary": "R&D harness running coding agents inside disposable Docker sandboxes with deterministic pytest/compiler gates, human git-diff approval in Mission Control (React 19), Langfuse/OpenTelemetry traces, and pgvector instinct memory. Transparent alpha lab."
     },
@@ -312,7 +312,10 @@
       "description": "Service and blinds brand site for ESTORESRAINHA. Same era as habitarmos.com: I designed and shipped the public web footprint before the AI/data stack.",
       "link": "https://estoresrainha.com",
       "image": "/archive/estoresrainha.jpg",
-      "images": ["/archive/estoresrainha.jpg", "/archive/estoresrainha-2.webp"]
+      "images": [
+        "/archive/estoresrainha.jpg",
+        "/archive/estoresrainha-2.webp"
+      ]
     },
     {
       "id": "arkitek",
@@ -321,7 +324,10 @@
       "description": "High-traffic catalog store for vinyl and wood. WordPress, product storytelling, technical SEO. Together with skuba.com.pt this pair reached 15k+ combined monthly visits.",
       "link": "https://arkitek.pt",
       "image": "/archive/arkitek.jpg",
-      "images": ["/archive/arkitek.jpg", "/archive/arkitek-catalog.jpg"]
+      "images": [
+        "/archive/arkitek.jpg",
+        "/archive/arkitek-catalog.jpg"
+      ]
     },
     {
       "id": "skuba",
@@ -395,7 +401,10 @@
       "note": "Interactive generative · Processing Community Day",
       "description": "Interactive generative piece for Processing Community Day Porto 2025. Code + installation, not a marketing site.",
       "image": "/archive/facilita.png",
-      "images": ["/archive/facilita.png", "/archive/facilita-2.png"]
+      "images": [
+        "/archive/facilita.png",
+        "/archive/facilita-2.png"
+      ]
     },
     {
       "id": "humanity",
@@ -410,7 +419,10 @@
       "note": "p5.js · exhibition modes",
       "description": "p5.js piece for PCD Coimbra: generative connections, exhibition poster modes, optional webcam input.",
       "image": "/archive/echoes.webp",
-      "images": ["/archive/echoes.webp", "/archive/echoes-poster.jpg"]
+      "images": [
+        "/archive/echoes.webp",
+        "/archive/echoes-poster.jpg"
+      ]
     },
     {
       "id": "phantom",
@@ -538,13 +550,13 @@
       "issued": "2026"
     },
     {
-      "name": "Machine Learning",
-      "issuer": "DeepLearning.AI",
+      "name": "Google IT Automation with Python",
+      "issuer": "Google",
       "issued": "2026"
     },
     {
-      "name": "Google IT Automation with Python",
-      "issuer": "Google",
+      "name": "Machine Learning",
+      "issuer": "DeepLearning.AI",
       "issued": "2026"
     },
     {
