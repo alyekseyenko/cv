@@ -15,7 +15,7 @@ export function ArchiveCard({ item }: { item: ArchiveItem }) {
             src={cover}
             sources={gallery}
             alt={item.title}
-            imgClassName="size-full object-contain object-center"
+            imgClassName="size-full object-cover object-center"
           />
         </div>
       ) : null}
