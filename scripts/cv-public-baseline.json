@@ -7,7 +7,7 @@
     "photo": "/profile.jpeg",
     "pdf_url": "/Vadym_Alyekseyenko_CV.pdf"
   },
-  "summary": "I build AI and automation that runs a real business, not demos. For six years I have been the engineer behind the production systems of HABITARMOS / ESTORESRAINHA, a four-brand industrial group in Portugal. That includes a 5M+ row ERP replica synced every 15 minutes, 80+ workflows running ~22.5k times a week, a quoting engine with 124k+ price tiers across 20+ suppliers, and a field app ~20 people use every day. Through the Innovation Hub I have shipped 55 internal projects that save ~465 hours a month.\n\nI work directly with the owners, from the business question to the system in production, and I coach the ~40 people who use what I build. My freelance practice, ALYGEN, has closed €20k+ after automated audits of 6,000+ companies.\n\nWhat I bring: one person who can sit with the business, write the code, run it in production and get it adopted, on a lean, mostly open-source stack.",
+  "summary": "I build AI and automation that runs a real business, not demos. For six years I have been the engineer behind the production systems of HABITARMOS / ESTORESRAINHA, a four-brand industrial group in Portugal. That includes a 5M+ row ERP replica synced every 15 minutes, 80+ workflows running ~22.5k times a week, a quoting engine with 124k+ price tiers across 20+ suppliers, and a field app and quoting tool, each used by ~40 people every day. Through the Innovation Hub I have shipped 55 internal projects that save ~465 hours a month.\n\nI work directly with the owners, from the business question to the system in production, and I coach the ~40 people who use what I build. My freelance practice, ALYGEN, has closed €20k+ after automated audits of 6,000+ companies.\n\nWhat I bring: one person who can sit with the business, write the code, run it in production and get it adopted, on a lean, mostly open-source stack.",
   "highlights": [
     {
       "label": "Hours saved by 55 internal automations",
@@ -26,8 +26,8 @@
       "value": "124k+"
     },
     {
-      "label": "Use the field app daily",
-      "value": "~20 people"
+      "label": "Use the field app daily, and ~40 the quoting tool",
+      "value": "~40 people"
     },
     {
       "label": "Freelance revenue from automated B2B audits",
@@ -58,7 +58,7 @@
       "built": "Outbound-only Python incremental sync into PostgreSQL, dbt semantic marts (67 models, 114 tests), Metabase executive dashboards, and read-only MCP metric tools.",
       "impact": [
         "5M+ rows across 46 allowlisted tables on a 15-minute incremental cadence (99.1% 7-day sync success)",
-        "Single reconciled metrics catalog with daily ERP checks and a 49-question regression suite (unaudited revenue visibility; accountant sign-off pending)",
+        "Single reconciled metrics catalog with daily ERP checks and a 49-question regression suite (validation in progress)",
         "Decoupled ~11.4k CRM customer migrations and executive BI from on-prem SQL Server"
       ],
       "tech": [
@@ -94,7 +94,7 @@
       "problem": "Field installation and warehouse prep ran on WhatsApp, spreadsheets, and phone calls with no live visit state when customers called.",
       "built": "Offline-first Next.js PWA with Dexie IndexedDB sync, transactional outbox, Twenty CRM GraphQL contract layer, PDF/XLSX measurements, CEO metrics, and HMAC customer rating portals.",
       "impact": [
-        "In daily production for ~20 people across field, warehouse, dispatch, and management",
+        "In daily use by ~40 people across field, warehouse, dispatch, and management",
         "640+ automated tests and a cap of 600 lines per file, so the app stays reviewable",
         "Offline capture survives dead zones and reconciles cleanly to Twenty CRM without duplicate writes"
       ],
@@ -113,6 +113,7 @@
       "built": "Modular FastAPI and React platform with per-supplier pricing plug-ins, Docling/Celery PDF ingestion, deterministic width×height pricing, and tool-only LLM line-item assistance.",
       "impact": [
         "124k+ deterministic pricing tiers across 20+ supplier catalogs with zero price hallucination",
+        "Used daily by ~40 people in sales and field teams",
         "Collapsed quote turnaround from days to minutes with frozen, auditable unit prices per proposal",
         "Writes proposals directly into Twenty CRM alongside measurements from the field PWA"
       ],
@@ -628,12 +629,10 @@
     {
       "id": "casa-home-os",
       "title": "Casa · Self-Hosted Home OS (Personal Lab)",
-      "summary": "Single 24/7 Linux server (Docker Compose, LAN-only—separate from employer infrastructure): Home Assistant control plane, dual-channel panel metering for previously unmetered PV, surplus→DHW loop with tank probe and hysteresis (bill savings pending invoice validation), and household-adopted apps (Mealie, Paperless-ngx, Immich, Jellyfin, AdGuard)."
+      "summary": "Single 24/7 Linux server (Docker Compose, LAN-only—separate from employer infrastructure): Home Assistant control plane, dual-channel panel metering for previously unmetered PV, surplus→DHW loop with tank probe and hysteresis, and household-adopted apps (Mealie, Paperless-ngx, Immich, Jellyfin, AdGuard)."
     }
   ],
-  "certification_images": {
-    "Professional Scrum Master I (PSM I)": "/projects/psm-i.webp"
-  },
+  "certification_images": {},
   "certification_allowlist": [
     "Professional Scrum Master I (PSM I)",
     "Microsoft Generative AI Engineering",

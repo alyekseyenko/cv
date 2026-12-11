@@ -176,8 +176,15 @@ function credentialUrl(cert) {
 
 function curateCertifications(certs, allowlist, images = {}) {
   const allowed = new Set(allowlist);
+  const seen = new Set();
   return (certs ?? [])
     .filter((c) => allowed.has(c.name))
+    .filter((c) => {
+      const key = String(c.name || "").trim().toLowerCase();
+      if (!key || seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    })
     .map((c) => ({
       name: c.name,
       issuer: c.issuer,
