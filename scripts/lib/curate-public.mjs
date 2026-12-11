@@ -117,7 +117,7 @@ function curateExperience(experience) {
     bullets: (role.bullets ?? [])
       .map((b) => normalizeCopy(b))
       .filter((b) => b && !BULLET_BLOCK_RE.test(b))
-      .slice(0, 6),
+      .slice(0, 7),
   }));
 }
 

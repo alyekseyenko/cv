@@ -161,6 +161,7 @@
       "impact": [
         "Computes an explainable per-container risk score (0.0–1.0) across containers, hosts, and n8n workflows",
         "Routes live degradation and sync-failure alerts directly to Slack and Telegram",
+        "Covers live brand catalog sites (arkitek.pt, skuba.com.pt) together with CRM, ERP sync, and workflow containers",
         "Replaced manual multi-tool checks with one operational view for early failure detection"
       ],
       "tech": [
@@ -296,8 +297,8 @@
     {
       "id": "skuba",
       "title": "skuba.com.pt",
-      "note": "2024 · vinyl catalog · WordPress",
-      "description": "Catalog of hundreds of SKUBA floors, with a material calculator and quote forms sent to Zoho Bigin.",
+      "note": "Present · group catalog · WordPress",
+      "description": "Live SKUBA vinyl catalog (hundreds of SKUs): daily visits, material calculator, quote forms into Zoho Bigin; maintained with MCP-connected agents and monitored in Container Risk Radar.",
       "link": "https://skuba.com.pt",
       "image": "/archive/ohio/digital-catalog-crm-automation-0.jpg",
       "images": [
@@ -333,8 +334,8 @@
     {
       "id": "arkitek",
       "title": "arkitek.pt",
-      "note": "2024 · flooring catalog · WordPress",
-      "description": "Flooring catalog with a square-meter calculator, 3ds Max room renders and AI product images. With SKUBA, 15k+ combined monthly visits.",
+      "note": "Present · group catalog · WordPress",
+      "description": "Live ARKITEK flooring catalog: m² calculator, 3ds Max and AI product imagery, leads from forms into Zoho Bigin. With SKUBA, 15k+ combined monthly visits; MCP-assisted ops and Risk Radar monitoring.",
       "link": "https://arkitek.pt",
       "image": "/archive/ohio/arkitek-modern-floor-store-0.jpg",
       "images": [

@@ -50,6 +50,7 @@
         "Scaled 80+ production workflows (n8n, Zoho Flow, Make.com) to ~22.5k n8n runs per week and ~4k Zoho Flow runs per month for ERP-CRM sync, operational alerts, and automated failure monitoring.",
         "Founded and run the 55-project Innovation Hub: ~465h/month saved, ~28-day average delivery.",
         "Propose the group's tech spend, open-source on Hetzner first (~€40k/year in SaaS licences avoided vs Salesforce-class CRM and workflow tools at public list; estimate Dec 2026); owners approve.",
+        "Still operate ARKITEK and SKUBA WordPress/WooCommerce catalogs (15k+ combined monthly visits): daily traffic, quote forms into Zoho Bigin, catalog changes via MCP-connected agents, and public-site uptime in Container Risk Radar with the rest of the fleet.",
         "I design and ship the production systems myself. I review junior developer and design work before release, and I coach ~40 people in sales, warehouse, and operations on the new workflows, measured by time saved rather than tool logins."
       ]
     },
@@ -98,6 +99,7 @@
       "impact": [
         "Computes an explainable per-container risk score (0.0-1.0) across containers, hosts, and n8n workflows",
         "Routes live degradation and sync-failure alerts directly to Slack and Telegram",
+        "Covers live brand catalog sites (arkitek.pt, skuba.com.pt) together with CRM, ERP sync, and workflow containers",
         "Replaced manual multi-tool checks with one operational view for early failure detection"
       ],
       "tech": [
@@ -356,8 +358,8 @@
     {
       "id": "skuba",
       "title": "skuba.com.pt",
-      "note": "2024 · vinyl catalog · WordPress",
-      "description": "Catalog of hundreds of SKUBA floors, with a material calculator and quote forms sent to Zoho Bigin.",
+      "note": "Present · group catalog · WordPress",
+      "description": "Live SKUBA vinyl catalog (hundreds of SKUs): daily visits, material calculator, quote forms into Zoho Bigin; maintained with MCP-connected agents and monitored in Container Risk Radar.",
       "link": "https://skuba.com.pt",
       "image": "/archive/ohio/digital-catalog-crm-automation-0.jpg",
       "images": [
@@ -393,8 +395,8 @@
     {
       "id": "arkitek",
       "title": "arkitek.pt",
-      "note": "2024 · flooring catalog · WordPress",
-      "description": "Flooring catalog with a square-meter calculator, 3ds Max room renders and AI product images. With SKUBA, 15k+ combined monthly visits.",
+      "note": "Present · group catalog · WordPress",
+      "description": "Live ARKITEK flooring catalog: m² calculator, 3ds Max and AI product imagery, leads from forms into Zoho Bigin. With SKUBA, 15k+ combined monthly visits; MCP-assisted ops and Risk Radar monitoring.",
       "link": "https://arkitek.pt",
       "image": "/archive/ohio/arkitek-modern-floor-store-0.jpg",
       "images": [
