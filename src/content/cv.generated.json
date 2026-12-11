@@ -248,8 +248,8 @@
       "period": "2024 – Present",
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "problem": "Multi-brand quoting relied on manual PDF and spreadsheet lookup across 20+ suppliers—sales and technicians waited days while unit prices had to stay auditable.",
-      "built": "FastAPI and React with per-supplier pricing plug-ins, Docling/Celery PDF ingestion, and tool-only LLM assistance.",
-      "decision": "Prices come only from deterministic supplier tables; the LLM suggests line items through tools, so no quote can carry an invented price.",
+      "built": "Modular monolith with a microkernel: one pricing engine in the core, supplier rules as thin plug-ins, Docling/Celery PDF ingestion, and tool-only LLM assistance.",
+      "decision": "Microkernel inside one deploy instead of a service per supplier: a new supplier that fits an existing pricing method is catalog data, not new code (ADR-001).",
       "impact": [
         "Collapsed quote turnaround from days to minutes with frozen, auditable unit prices per proposal",
         "Writes proposals directly into Twenty CRM alongside measurements from the field PWA"
