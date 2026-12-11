@@ -2,7 +2,7 @@
   "personal_info": {
     "name": "Vadym Alyekseyenko",
     "title": "Applied AI & Automation Engineer",
-    "tagline": "I design, build, and operate production ERP data platforms, AI workflows, CRM systems, and field apps for a four-brand industrial group—working directly with leadership from business question to production.",
+    "tagline": "I turn a company's ERP data into trusted numbers, AI tools and automations that people actually use. I build, ship and run them in production for a four-brand industrial group.",
     "email": "vadymalyekseyenko@gmail.com",
     "phone": "+351910799500",
     "location": "Portugal · Remote",
@@ -11,31 +11,31 @@
     "photo": "/profile.jpeg",
     "pdf_url": "/Vadym_Alyekseyenko_CV.pdf"
   },
-  "summary": "Applied AI and automation engineer. For six years I have designed, built, and operated the production systems of a four-brand industrial group (HABITARMOS / ESTORESRAINHA): ERP data, CRM, field app, quoting, and 80+ workflows. I ship the code myself, review junior and design work before release, and coach ~40 operators on the new workflows. Freelance practice ALYGEN: €20k+ closed after automated audits of 6,000+ companies. I partner directly with leadership to turn business questions into governed numbers—visibility on revenue, debt, stock, customers, and feedback—on a lean self-hosted stack.",
+  "summary": "I build AI and automation that runs a real business, not demos. For six years I have been the engineer behind the production systems of HABITARMOS / ESTORESRAINHA, a four-brand industrial group in Portugal. That includes a 5M+ row ERP replica synced every 15 minutes, 80+ workflows running ~22.5k times a week, a quoting engine with 124k+ price tiers across 20+ suppliers, and a field app ~20 people use every day. Through the Innovation Hub I have shipped 55 internal projects that save ~465 hours a month.\n\nI work directly with the owners, from the business question to the system in production, and I coach the ~40 people who use what I build. My freelance practice, ALYGEN, has closed €20k+ after automated audits of 6,000+ companies.\n\nWhat I bring: one person who can sit with the business, write the code, run it in production and get it adopted, on a lean, mostly open-source stack.",
   "highlights": [
     {
-      "label": "Governed ERP read replica (15-min sync)",
-      "value": "5M+ rows"
-    },
-    {
-      "label": "Production workflows (~22.5k n8n/week)",
-      "value": "80+"
-    },
-    {
-      "label": "Saved across 55 Innovation Hub builds",
+      "label": "Hours saved by 55 internal automations",
       "value": "~465h/mo"
     },
     {
-      "label": "Deterministic quoting tiers (20+ suppliers)",
+      "label": "Production workflows (~22.5k runs/week)",
+      "value": "80+"
+    },
+    {
+      "label": "ERP data synced every 15 min for dashboards and AI",
+      "value": "5M+ rows"
+    },
+    {
+      "label": "Price tiers automated across 20+ suppliers",
       "value": "124k+"
     },
     {
-      "label": "Field & ops PWA in daily production",
+      "label": "Use the field app daily",
       "value": "~20 people"
     },
     {
-      "label": "Metric regression suite before MCP changes",
-      "value": "49/49"
+      "label": "Freelance revenue from automated B2B audits",
+      "value": "€20k+"
     }
   ],
   "experience": [

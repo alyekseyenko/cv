@@ -54,9 +54,16 @@ export function CvPage() {
 
           <Section id="about" title="About">
             <div className="grid gap-8 xl:grid-cols-2 xl:gap-12">
-              <p className="text-sm leading-relaxed text-foreground/90 sm:text-base">
-                {cv.summary}
-              </p>
+              <div className="space-y-4">
+                {cv.summary.split(/\n\n+/).map((paragraph) => (
+                  <p
+                    key={paragraph.slice(0, 48)}
+                    className="text-sm leading-relaxed text-foreground/90 sm:text-base"
+                  >
+                    {paragraph}
+                  </p>
+                ))}
+              </div>
               <div className="grid grid-cols-2 gap-3 sm:grid-cols-2 lg:grid-cols-3">
                 {cv.highlights.map((h) => (
                   <Metric key={h.label} label={h.label} value={h.value} />

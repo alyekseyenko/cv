@@ -1,36 +1,37 @@
 {
   "personal_info": {
     "title": "Applied AI & Automation Engineer",
-    "tagline": "I design, build, and operate production ERP data platforms, AI workflows, CRM systems, and field apps for a four-brand industrial group—working directly with leadership from business question to production.",
+    "tagline": "I turn a company's ERP data into trusted numbers, AI tools and automations that people actually use. I build, ship and run them in production for a four-brand industrial group.",
     "location": "Portugal · Remote",
     "github": "https://github.com/alyekseyenko",
     "photo": "/profile.jpeg",
     "pdf_url": "/Vadym_Alyekseyenko_CV.pdf"
   },
+  "summary": "I build AI and automation that runs a real business, not demos. For six years I have been the engineer behind the production systems of HABITARMOS / ESTORESRAINHA, a four-brand industrial group in Portugal. That includes a 5M+ row ERP replica synced every 15 minutes, 80+ workflows running ~22.5k times a week, a quoting engine with 124k+ price tiers across 20+ suppliers, and a field app ~20 people use every day. Through the Innovation Hub I have shipped 55 internal projects that save ~465 hours a month.\n\nI work directly with the owners, from the business question to the system in production, and I coach the ~40 people who use what I build. My freelance practice, ALYGEN, has closed €20k+ after automated audits of 6,000+ companies.\n\nWhat I bring: one person who can sit with the business, write the code, run it in production and get it adopted, on a lean, mostly open-source stack.",
   "highlights": [
     {
-      "label": "Governed ERP read replica (15-min sync)",
-      "value": "5M+ rows"
+      "label": "Hours saved by 55 internal automations",
+      "value": "~465h/mo"
     },
     {
-      "label": "Production workflows (~22.5k n8n/week)",
+      "label": "Production workflows (~22.5k runs/week)",
       "value": "80+"
     },
     {
-      "label": "Hours saved each month, counted on finished automations",
-      "value": "~465h"
+      "label": "ERP data synced every 15 min for dashboards and AI",
+      "value": "5M+ rows"
     },
     {
-      "label": "Deterministic quoting tiers (20+ suppliers)",
+      "label": "Price tiers automated across 20+ suppliers",
       "value": "124k+"
     },
     {
-      "label": "Field & ops PWA in daily production",
+      "label": "Use the field app daily",
       "value": "~20 people"
     },
     {
-      "label": "ERP metric checks, all passing before a number is published",
-      "value": "49/49"
+      "label": "Freelance revenue from automated B2B audits",
+      "value": "€20k+"
     }
   ],
   "include_all_master_projects": false,

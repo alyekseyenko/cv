@@ -270,7 +270,10 @@ export function buildPublicCv(raw, baselinePath) {
   const projectsById = Object.fromEntries((raw.projects ?? []).map((p) => [p.id, p]));
   const featured = buildPublicProjectList(raw, baseline, projectsById);
 
-  const summary = buildRecruiterSummary(raw, highlights);
+  const summary =
+    typeof baseline.summary === "string" && baseline.summary.trim()
+      ? baseline.summary.trim()
+      : buildRecruiterSummary(raw, highlights);
 
   const experience = applyExperienceOverlays(
     dedupeExperienceBullets(curateExperience(raw.experience)),
