@@ -24,9 +24,9 @@ export default function ArchivePage() {
               Web & catalog engineering
             </h1>
             <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
-              Extra page on purpose. The main CV is production AI, data, and field systems.
-              This is the public web trail: group brands, freelance shops, WordPress catalogs,
-              and the SDXL product-scene pipeline behind ARKITEK / SKUBA.
+              Newest first. The main CV stays on production AI, data, and field systems.
+              This page is the web trail: shops, catalogs, client sites, and the catalog
+              image pipeline, taken from the WordPress portfolio backup.
             </p>
           </header>
 

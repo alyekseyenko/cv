@@ -218,18 +218,116 @@
   },
   "archive_sites": [
     {
-      "id": "habitarmos",
-      "title": "habitarmos.com",
-      "note": "Group corporate · HTML/CSS from zero",
-      "description": "Corporate site for HABITARMOS flooring, built from nothing in 2020–2023 alongside the Estores Rainha site. Custom HTML/CSS, not a page builder.",
-      "link": "https://habitarmos.com",
-      "image": "/archive/habitarmos.jpg"
+      "id": "asuaessencia",
+      "title": "asuaessencia.com",
+      "note": "2025 · WooCommerce · Stripe + Moloni",
+      "description": "Production shop: search, filters, cart, checkout (MB WAY, Multibanco, card), product pages. Still the live store.",
+      "link": "https://asuaessencia.com",
+      "image": "/archive/asuaessencia-filters.webp",
+      "images": [
+        "/archive/asuaessencia-filters.webp",
+        "/archive/asuaessencia-product-desktop.webp",
+        "/archive/asuaessencia-checkout.webp",
+        "/archive/asuaessencia.webp",
+        "/archive/asuaessencia-cart.webp"
+      ]
+    },
+    {
+      "id": "gift-manager",
+      "title": "WooCommerce Gift Manager",
+      "note": "2025 · plugin · gift rules on checkout",
+      "description": "WooCommerce plugin for gift rules and checkout automation on the shop stack. Admin and storefront screens from the 2025 case.",
+      "image": "/archive/gift-manager-1.webp",
+      "images": [
+        "/archive/gift-manager-1.webp",
+        "/archive/gift-manager-2.webp",
+        "/archive/gift-manager-3.webp"
+      ]
+    },
+    {
+      "id": "revigomes-pt",
+      "title": "revigomes.pt",
+      "note": "2025 · construction company · WordPress",
+      "description": "Portuguese construction site: vinyl and floating floors, plasterboard, aluminium. WordPress, shipped and live.",
+      "link": "https://revigomes.pt",
+      "image": "/archive/revigomes.jpg"
+    },
+    {
+      "id": "verite",
+      "title": "Verité · Italian restaurant",
+      "note": "2024 · restaurant site · WordPress",
+      "description": "Full restaurant site: hero, tasting menu, gallery, about, reservations. Built in WordPress in late 2024.",
+      "image": "/archive/verite.jpg",
+      "images": [
+        "/archive/verite.jpg",
+        "/archive/verite-gallery.jpg",
+        "/archive/verite-about.jpg"
+      ]
+    },
+    {
+      "id": "skuba",
+      "title": "skuba.com.pt",
+      "note": "2024 · vinyl catalog · WordPress",
+      "description": "Sister catalog to ARKITEK. Filterable product grid (colour, width, wear layer) and the same visual pipeline, including SDXL product scenes.",
+      "link": "https://skuba.com.pt",
+      "image": "/archive/skuba-catalog.jpg",
+      "images": [
+        "/archive/skuba-catalog.jpg",
+        "/archive/skuba.jpg"
+      ]
+    },
+    {
+      "id": "comfyui-sdxl",
+      "title": "Catalog product pipeline · SDXL",
+      "note": "2024 · ComfyUI · SKU scenes for ARKITEK / SKUBA",
+      "description": "Custom SDXL LoRAs in ComfyUI for product scenes, plus computer-vision matching so visuals stay tied to catalog SKUs.",
+      "image": "/archive/arkitek-catalog.jpg"
+    },
+    {
+      "id": "categoryweek",
+      "title": "categoryweek.com",
+      "note": "2024 · prefab / architecture · WordPress",
+      "description": "Client site for prefabricated housing and architecture. Visual-first WordPress layout for architects and buyers.",
+      "link": "https://categoryweek.com",
+      "image": "/archive/categoryweek.png"
+    },
+    {
+      "id": "arkitek",
+      "title": "arkitek.pt",
+      "note": "2024 · flooring catalog · WordPress",
+      "description": "Catalog store for vinyl and wood: homepage, mega menu, filters, product lightbox. With skuba.com.pt this pair reached 15k+ combined monthly visits.",
+      "link": "https://arkitek.pt",
+      "image": "/archive/arkitek-home.jpg",
+      "images": [
+        "/archive/arkitek-home.jpg",
+        "/archive/arkitek.jpg",
+        "/archive/arkitek-catalog.jpg"
+      ]
+    },
+    {
+      "id": "oseuplanob",
+      "title": "oseuplanob.com",
+      "note": "2023 · lead engine · WordPress",
+      "description": "Program and lead site for the same client as the shop. Inbound went from about 2 leads a week to about 5–10 a day after the IA and SEO work.",
+      "link": "https://oseuplanob.com",
+      "image": "/archive/oseuplanob.png"
+    },
+    {
+      "id": "rhp",
+      "title": "RHP · artist portfolio",
+      "note": "2023 · portfolio site",
+      "description": "Portfolio site for an artist studio: project grid, filters (painting, drawing, sculpture), publications and contacts.",
+      "image": "/archive/rhp.jpg",
+      "images": [
+        "/archive/rhp.jpg",
+        "/archive/rhp-2.jpg"
+      ]
     },
     {
       "id": "estoresrainha",
       "title": "estoresrainha.com",
-      "note": "Group corporate · HTML/CSS from zero",
-      "description": "Service and blinds brand site for ESTORESRAINHA. Same era as habitarmos.com: I designed and shipped the public web footprint before the AI/data stack.",
+      "note": "2022 · blinds & awnings · HTML/CSS",
+      "description": "Service site for ESTORESRAINHA. Custom HTML/CSS, designed and shipped before the AI and data stack.",
       "link": "https://estoresrainha.com",
       "image": "/archive/estoresrainha.jpg",
       "images": [
@@ -238,76 +336,20 @@
       ]
     },
     {
-      "id": "arkitek",
-      "title": "arkitek.pt",
-      "note": "Flooring catalog · WordPress · technical SEO",
-      "description": "High-traffic catalog store for vinyl and wood. WordPress, product storytelling, technical SEO. Together with skuba.com.pt this pair reached 15k+ combined monthly visits.",
-      "link": "https://arkitek.pt",
-      "image": "/archive/arkitek.jpg",
-      "images": [
-        "/archive/arkitek.jpg",
-        "/archive/arkitek-catalog.jpg"
-      ]
-    },
-    {
-      "id": "skuba",
-      "title": "skuba.com.pt",
-      "note": "Vinyl catalog · WordPress",
-      "description": "Sister catalog to ARKITEK. WordPress shop/catalog, same SEO and visual pipeline (including SDXL product scenes).",
-      "link": "https://skuba.com.pt",
-      "image": "/archive/skuba.jpg"
+      "id": "habitarmos",
+      "title": "habitarmos.com",
+      "note": "2022 · group corporate · HTML/CSS",
+      "description": "Corporate site for HABITARMOS flooring, custom HTML/CSS, built alongside the Estores Rainha site.",
+      "link": "https://habitarmos.com",
+      "image": "/archive/habitarmos.jpg"
     },
     {
       "id": "rutecarreira",
       "title": "rutecarreira.com",
-      "note": "Coaching brand · WordPress",
-      "description": "Long-term freelance client (Rute C.). Personal brand site from zero, still maintained with the shop and lead properties.",
+      "note": "2022 · coaching brand · WordPress",
+      "description": "Long-term freelance client. Personal brand site from zero, still maintained with the shop and the lead site.",
       "link": "https://rutecarreira.com",
       "image": "/archive/rutecarreira.png"
-    },
-    {
-      "id": "asuaessencia",
-      "title": "asuaessencia.com",
-      "note": "WooCommerce · Stripe + Moloni",
-      "description": "Production shop: WooCommerce, Stripe and other gateways, Moloni invoicing for Portugal. Search, cart, checkout, product pages I built and still run.",
-      "link": "https://asuaessencia.com",
-      "image": "/archive/asuaessencia.webp",
-      "images": [
-        "/archive/asuaessencia.webp",
-        "/archive/asuaessencia-cart.webp",
-        "/archive/asuaessencia-product.webp"
-      ]
-    },
-    {
-      "id": "oseuplanob",
-      "title": "oseuplanob.com",
-      "note": "Lead engine · WordPress",
-      "description": "Program/lead site for the same client. Inbound went from about 2 leads a week to about 5–10 a day after IA and SEO work.",
-      "link": "https://oseuplanob.com",
-      "image": "/archive/oseuplanob.png"
-    },
-    {
-      "id": "categoryweek",
-      "title": "categoryweek.com",
-      "note": "Prefab / architecture · WordPress",
-      "description": "Client project site for prefabricated housing and architecture. WordPress, visual-first layout for architects and buyers.",
-      "link": "https://categoryweek.com",
-      "image": "/archive/categoryweek.png"
-    },
-    {
-      "id": "revigomes-pt",
-      "title": "revigomes.pt",
-      "note": "Construction company · WordPress",
-      "description": "Portuguese construction company website. Secondary freelance property, still listed because it is live work I shipped.",
-      "link": "https://revigomes.pt",
-      "image": "/archive/revigomes.jpg"
-    },
-    {
-      "id": "comfyui-sdxl",
-      "title": "Catalog product pipeline · SDXL LoRAs",
-      "note": "ComfyUI · SKU scenes for ARKITEK / SKUBA",
-      "description": "Custom Stable Diffusion SDXL LoRAs in ComfyUI to generate product scenes, plus computer-vision matching so visuals stay tied to catalog SKUs. Production catalog engineering, not a demo notebook.",
-      "image": "/archive/arkitek-catalog.jpg"
     }
   ],
   "archive_generative": [],

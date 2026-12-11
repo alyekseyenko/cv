@@ -116,7 +116,7 @@ export function CvPage() {
               <div>
                 <p className="text-sm font-medium text-foreground">Archive</p>
                 <p className="mt-1 max-w-xl text-sm text-muted-foreground">
-                  Client sites and catalogs (HabitArmos, Arkitek, Skuba, WooCommerce shops)
+                  Client sites and catalogs, newest first (shops, Verité, Arkitek, Skuba, HabitArmos)
                   plus the catalog image pipeline. Separate from the production systems above.
                 </p>
               </div>
