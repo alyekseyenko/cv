@@ -216,6 +216,8 @@
     },
     {
       "id": "alygen_crm_b2b",
+      "image": "/projects/alygen-crm.png",
+      "image_alt": "Alygen CRM Leads Suite: scored companies, audits and pipeline value",
       "title": "Alygen CRM · B2B Audit & Outreach Engine",
       "period": "Jan 2025 · Present",
       "company": "ALYGEN (freelance B2B practice)",
@@ -262,6 +264,7 @@
   "other_work": [
     {
       "id": "praxis",
+      "image": "/projects/praxis-mission-control.png",
       "title": "Praxis · Evaluation-First Coding Harness (Alpha)",
       "link": "https://github.com/alyekseyenko/praxis-alygen",
       "summary": "R&D harness running coding agents inside disposable Docker sandboxes with deterministic pytest/compiler gates, human git-diff approval in Mission Control (React 19), Langfuse/OpenTelemetry traces, and pgvector instinct memory. Transparent alpha lab."

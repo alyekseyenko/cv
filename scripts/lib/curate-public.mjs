@@ -188,6 +188,8 @@ function mapFeaturedProject(rawProject, overlay) {
     period: normalizeCopy(rawProject.period),
     company: normalizeCopy(rawProject.company),
     link: safePublicLink(rawProject, overlay),
+    image: overlay.image || undefined,
+    image_alt: overlay.image_alt || undefined,
     problem: overlay.problem || normalizeCopy(rawProject.context?.split(/(?<=[.!?])\s+/)[0] || ""),
     built:
       overlay.built ||

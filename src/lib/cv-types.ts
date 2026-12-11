@@ -27,6 +27,8 @@ export type Project = {
   period: string;
   company: string;
   link?: string;
+  image?: string;
+  image_alt?: string;
   problem: string;
   built: string;
   impact: string[];
@@ -38,6 +40,7 @@ export type OtherWork = {
   title: string;
   summary: string;
   link?: string;
+  image?: string;
 };
 
 export type Certification = {

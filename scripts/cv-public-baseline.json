@@ -101,6 +101,8 @@
       "tech": ["Prometheus", "Grafana", "Loki", "Python", "Next.js", "Docker Compose"]
     },
     "alygen_crm_b2b": {
+      "image": "/projects/alygen-crm.png",
+      "image_alt": "Alygen CRM Leads Suite: scored companies, audits and pipeline value",
       "title": "Alygen CRM · B2B Audit & Outreach Engine",
       "problem": "Manual B2B prospecting took ~2 hours per company for technical site checks, competitor research, and tailored Portuguese proposals.",
       "built": "Open-source polyglot CRM (React, Node.js Express, Python FastAPI, PostgreSQL/pgvector, SQLite WAL failover) with 12+ Chromium audits, RandomForest scoring, and multi-channel dispatch.",
@@ -128,6 +130,7 @@
     {
       "id": "praxis",
       "title": "Praxis · Evaluation-First Coding Harness (Alpha)",
+      "image": "/projects/praxis-mission-control.png",
       "link": "https://github.com/alyekseyenko/praxis-alygen",
       "summary": "R&D harness running coding agents inside disposable Docker sandboxes with deterministic pytest/compiler gates, human git-diff approval in Mission Control (React 19), Langfuse/OpenTelemetry traces, and pgvector instinct memory. Transparent alpha lab."
     },
