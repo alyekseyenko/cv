@@ -257,12 +257,11 @@
         "/archive/ohio/advanced-gift-manager-woocommerce-plugin-3.webp"
       ],
       "tech": [
+        "WooCommerce",
         "PHP",
         "JavaScript",
         "CSS",
-        "WooCommerce",
-        "Coupons",
-        "Referrals"
+        "MySQL"
       ],
       "date": "2025-11-24"
     },
@@ -315,7 +314,7 @@
       "id": "skuba",
       "title": "skuba.com.pt",
       "note": "2024 · vinyl catalog · WordPress",
-      "description": "Digital catalog for the SKUBA flooring brand: hundreds of items, material calculators, and a link into Zoho CRM so visits become inquiries.",
+      "description": "WooCommerce catalog for SKUBA flooring: hundreds of items, a material calculator, and forms sent to Zoho Bigin.",
       "link": "https://skuba.com.pt",
       "image": "/archive/ohio/digital-catalog-crm-automation-0.jpg",
       "images": [
@@ -331,7 +330,8 @@
         "JavaScript",
         "CSS",
         "HTML",
-        "Zoho CRM"
+        "WooCommerce",
+        "Zoho Bigin"
       ],
       "date": "2024-06-25"
     },
@@ -361,7 +361,7 @@
       "id": "arkitek",
       "title": "arkitek.pt",
       "note": "2024 · flooring catalog · WordPress",
-      "description": "Online catalog for the ARKITEK flooring store. The portfolio page also mentions AI-generated product images.",
+      "description": "WordPress catalog for ARKITEK flooring, with PHP, JavaScript and CSS, a square-meter calculator, 3ds Max room renders, and AI product images.",
       "link": "https://arkitek.pt",
       "image": "/archive/ohio/arkitek-modern-floor-store-0.jpg",
       "images": [
@@ -376,7 +376,8 @@
         "MySQL",
         "JavaScript",
         "CSS",
-        "HTML"
+        "HTML",
+        "3ds Max"
       ],
       "date": "2024-01-22"
     },
@@ -398,8 +399,7 @@
         "MySQL",
         "JavaScript",
         "CSS",
-        "HTML",
-        "SEO"
+        "HTML"
       ],
       "date": "2023-09-18"
     },
@@ -487,8 +487,7 @@
         "MySQL",
         "JavaScript",
         "CSS",
-        "HTML",
-        "SEO"
+        "HTML"
       ],
       "date": "2022-05-23"
     }
@@ -498,11 +497,13 @@
       "id": "echoes",
       "title": "Indomitable Echoes",
       "note": "2026 · PCD Coimbra",
-      "description": "Interactive piece for PCD Coimbra 2026. It draws poems by Antero de Quental in real time, and uses natural language processing on the text.",
+      "description": "Interactive piece for PCD Coimbra 2026. p5.js draws poems by Antero de Quental in real time, with natural language processing and computer vision. Submissions go through MongoDB.",
       "tech": [
         "p5.js",
         "JavaScript",
-        "NLP"
+        "NLP",
+        "Computer vision",
+        "MongoDB"
       ],
       "image": "/archive/ohio/indomitable-echoes-pcdoimbra-2026-0.webp",
       "images": [
