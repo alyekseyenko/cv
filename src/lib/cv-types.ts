@@ -66,6 +66,7 @@ export type ArchiveItem = {
   title: string;
   note: string;
   description?: string;
+  tech?: string[];
   link?: string;
   image?: string;
   images?: string[];

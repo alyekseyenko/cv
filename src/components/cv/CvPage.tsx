@@ -140,8 +140,8 @@ export function CvPage() {
               <div>
                 <p className="text-sm font-medium text-foreground">Archive</p>
                 <p className="mt-1 max-w-xl text-sm text-muted-foreground">
-                  Client sites and catalogs, newest first (shops, Verité, Arkitek, Skuba, HabitArmos)
-                  plus the catalog image pipeline. Separate from the production systems above.
+                  Client sites and catalogs, newest first, plus generative work (p5.js, Processing).
+                  Separate from the production systems above.
                 </p>
               </div>
               <span className="shrink-0 rounded-md bg-foreground px-4 py-2 text-sm font-medium text-background">

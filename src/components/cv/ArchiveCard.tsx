@@ -8,9 +8,9 @@ export function ArchiveCard({ item }: { item: ArchiveItem }) {
   const cover = item.image || item.images?.[0];
   const gallery = item.images?.length ? item.images : cover ? [cover] : [];
   return (
-    <article className="flex h-full flex-col overflow-hidden rounded-xl border border-border bg-card">
+    <article className="flex h-full flex-col overflow-hidden rounded-xl border-2 border-foreground/25 bg-card shadow-sm">
       {cover ? (
-        <div className="relative h-28 w-full border-b border-border bg-muted sm:h-36">
+        <div className="relative h-28 w-full border-b-2 border-foreground/20 bg-muted sm:h-36">
           <ImageLightbox
             src={cover}
             sources={gallery}
@@ -36,6 +36,9 @@ export function ArchiveCard({ item }: { item: ArchiveItem }) {
         <p className="text-xs text-muted-foreground">{item.note}</p>
         {item.description ? (
           <p className="text-sm leading-relaxed text-foreground/85">{item.description}</p>
+        ) : null}
+        {item.tech?.length ? (
+          <p className="mt-auto pt-1 text-xs text-muted-foreground">{item.tech.join(" · ")}</p>
         ) : null}
       </div>
     </article>

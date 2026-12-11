@@ -302,7 +302,7 @@
       "id": "asuaessencia",
       "title": "asuaessencia.com",
       "note": "2025 · WooCommerce · Stripe + Moloni",
-      "description": "Production shop: search, filters, cart, checkout (MB WAY, Multibanco, card), product pages. Still the live store.",
+      "description": "Impact: the shop is still live, with search, filters, cart and checkout.",
       "link": "https://asuaessencia.com",
       "image": "/archive/ohio/criacao-de-loja-online-wordpress-0.webp",
       "images": [
@@ -310,25 +310,35 @@
         "/archive/ohio/criacao-de-loja-online-wordpress-1.webp",
         "/archive/ohio/criacao-de-loja-online-wordpress-2.webp",
         "/archive/ohio/criacao-de-loja-online-wordpress-3.webp"
+      ],
+      "tech": [
+        "WooCommerce",
+        "Stripe",
+        "MB WAY",
+        "Multibanco",
+        "Moloni"
       ]
     },
     {
       "id": "gift-manager",
       "title": "WooCommerce Gift Manager",
       "note": "2025 · plugin · gift rules on checkout",
-      "description": "WooCommerce plugin for gift rules and checkout automation on the shop stack. Admin and storefront screens from the 2025 case.",
+      "description": "Impact: gift rules run at checkout instead of manual coupons.",
       "image": "/archive/ohio/advanced-gift-manager-woocommerce-plugin-1.webp",
       "images": [
         "/archive/ohio/advanced-gift-manager-woocommerce-plugin-1.webp",
         "/archive/ohio/advanced-gift-manager-woocommerce-plugin-2.webp",
         "/archive/ohio/advanced-gift-manager-woocommerce-plugin-3.webp"
+      ],
+      "tech": [
+        "WooCommerce plugin"
       ]
     },
     {
       "id": "revigomes-pt",
       "title": "revigomes.pt",
       "note": "2025 · construction company · WordPress",
-      "description": "Portuguese construction site: vinyl and floating floors, plasterboard, aluminium. WordPress, shipped and live.",
+      "description": "Impact: live site for a construction company (floors, plasterboard, aluminium).",
       "link": "https://revigomes.pt",
       "image": "/archive/ohio/website-revigomes-empresa-de-construcao-0.webp",
       "images": [
@@ -336,26 +346,32 @@
         "/archive/ohio/website-revigomes-empresa-de-construcao-1.jpg",
         "/archive/ohio/website-revigomes-empresa-de-construcao-2.jpg",
         "/archive/ohio/website-revigomes-empresa-de-construcao-3.jpg"
+      ],
+      "tech": [
+        "WordPress"
       ]
     },
     {
       "id": "verite",
       "title": "Verité · Italian restaurant",
       "note": "2024 · restaurant site · WordPress",
-      "description": "Full restaurant site: hero, tasting menu, gallery, about, reservations. Built in WordPress in late 2024.",
+      "description": "Impact: full restaurant site with menu, gallery and reservations.",
       "image": "/archive/ohio/websites-para-restaurantes-verite-0.webp",
       "images": [
         "/archive/ohio/websites-para-restaurantes-verite-0.webp",
         "/archive/ohio/websites-para-restaurantes-verite-1.jpg",
         "/archive/ohio/websites-para-restaurantes-verite-2.jpg",
         "/archive/ohio/websites-para-restaurantes-verite-3.jpg"
+      ],
+      "tech": [
+        "WordPress"
       ]
     },
     {
       "id": "skuba",
       "title": "skuba.com.pt",
       "note": "2024 · vinyl catalog · WordPress",
-      "description": "Sister catalog to ARKITEK. Filterable product grid (colour, width, wear layer) and the same visual pipeline, including SDXL product scenes.",
+      "description": "Impact: buyers filter vinyl by colour, width and wear layer.",
       "link": "https://skuba.com.pt",
       "image": "/archive/ohio/digital-catalog-crm-automation-0.jpg",
       "images": [
@@ -363,26 +379,32 @@
         "/archive/ohio/digital-catalog-crm-automation-1.jpg",
         "/archive/ohio/digital-catalog-crm-automation-2.jpg",
         "/archive/ohio/digital-catalog-crm-automation-3.jpg"
+      ],
+      "tech": [
+        "WordPress"
       ]
     },
     {
       "id": "categoryweek",
       "title": "categoryweek.com",
       "note": "2024 · prefab / architecture · WordPress",
-      "description": "Client site for prefabricated housing and architecture. Visual-first WordPress layout for architects and buyers.",
+      "description": "Impact: public site for prefab housing, aimed at architects and buyers.",
       "link": "https://categoryweek.com",
       "image": "/archive/ohio/category-week-prefab-houses-platform-0.jpg",
       "images": [
         "/archive/ohio/category-week-prefab-houses-platform-0.jpg",
         "/archive/ohio/category-week-prefab-houses-platform-1.png",
         "/archive/ohio/category-week-prefab-houses-platform-2.png"
+      ],
+      "tech": [
+        "WordPress"
       ]
     },
     {
       "id": "arkitek",
       "title": "arkitek.pt",
       "note": "2024 · flooring catalog · WordPress",
-      "description": "Catalog store for vinyl and wood: homepage, mega menu, filters, product lightbox. With skuba.com.pt this pair reached 15k+ combined monthly visits.",
+      "description": "Impact: with skuba.com.pt, 15k+ combined monthly visits.",
       "link": "https://arkitek.pt",
       "image": "/archive/ohio/arkitek-modern-floor-store-0.jpg",
       "images": [
@@ -390,39 +412,51 @@
         "/archive/ohio/arkitek-modern-floor-store-1.jpg",
         "/archive/ohio/arkitek-modern-floor-store-2.jpg",
         "/archive/ohio/arkitek-modern-floor-store-3.jpg"
+      ],
+      "tech": [
+        "WordPress catalog",
+        "filters",
+        "product lightbox"
       ]
     },
     {
       "id": "oseuplanob",
       "title": "oseuplanob.com",
       "note": "2023 · lead engine · WordPress",
-      "description": "Program and lead site for the same client as the shop. Inbound went from about 2 leads a week to about 5–10 a day after the IA and SEO work.",
+      "description": "Impact: inbound leads went from about 2 a week to about 5-10 a day.",
       "link": "https://oseuplanob.com",
       "image": "/archive/ohio/o-seu-plano-b-0.jpg",
       "images": [
         "/archive/ohio/o-seu-plano-b-0.jpg",
         "/archive/ohio/o-seu-plano-b-1.jpg",
         "/archive/ohio/o-seu-plano-b-2.jpg"
+      ],
+      "tech": [
+        "WordPress",
+        "SEO"
       ]
     },
     {
       "id": "rhp",
       "title": "RHP · artist portfolio",
       "note": "2023 · portfolio site",
-      "description": "Portfolio site for an artist studio: project grid, filters (painting, drawing, sculpture), publications and contacts.",
+      "description": "Impact: filterable portfolio (painting, drawing, sculpture) plus publications.",
       "image": "/archive/ohio/rhp-modern-portfolio-web-design-2023-0.jpg",
       "images": [
         "/archive/ohio/rhp-modern-portfolio-web-design-2023-0.jpg",
         "/archive/ohio/rhp-modern-portfolio-web-design-2023-1.jpg",
         "/archive/ohio/rhp-modern-portfolio-web-design-2023-2.jpg",
         "/archive/ohio/rhp-modern-portfolio-web-design-2023-3.jpg"
+      ],
+      "tech": [
+        "custom portfolio site"
       ]
     },
     {
       "id": "estoresrainha",
       "title": "estoresrainha.com",
       "note": "2022 · blinds & awnings · HTML/CSS",
-      "description": "Service site for ESTORESRAINHA. Custom HTML/CSS, designed and shipped before the AI and data stack.",
+      "description": "Impact: public service site shipped from zero for blinds and awnings.",
       "link": "https://estoresrainha.com",
       "image": "/archive/ohio/blinds-awnings-industrial-catalog-0.jpg",
       "images": [
@@ -430,13 +464,16 @@
         "/archive/ohio/blinds-awnings-industrial-catalog-1.jpg",
         "/archive/ohio/blinds-awnings-industrial-catalog-2.jpg",
         "/archive/ohio/blinds-awnings-industrial-catalog-3.jpg"
+      ],
+      "tech": [
+        "HTML/CSS"
       ]
     },
     {
       "id": "habitarmos",
       "title": "habitarmos.com",
       "note": "2022 · group corporate · HTML/CSS",
-      "description": "Corporate site for HABITARMOS flooring, custom HTML/CSS, built alongside the Estores Rainha site.",
+      "description": "Impact: group corporate site shipped from zero, next to Estores Rainha.",
       "link": "https://habitarmos.com",
       "image": "/archive/ohio/custom-flooring-catalog-html5-0.jpg",
       "images": [
@@ -444,13 +481,16 @@
         "/archive/ohio/custom-flooring-catalog-html5-1.jpg",
         "/archive/ohio/custom-flooring-catalog-html5-2.jpg",
         "/archive/ohio/custom-flooring-catalog-html5-3.jpg"
+      ],
+      "tech": [
+        "HTML/CSS"
       ]
     },
     {
       "id": "rutecarreira",
       "title": "rutecarreira.com",
       "note": "2022 · coaching brand · WordPress",
-      "description": "Long-term freelance client. Personal brand site from zero, still maintained with the shop and the lead site.",
+      "description": "Impact: brand site still maintained alongside the shop and the lead site.",
       "link": "https://rutecarreira.com",
       "image": "/archive/ohio/digital-marketing-website-rute-carreira-0.jpg",
       "images": [
@@ -458,10 +498,159 @@
         "/archive/ohio/digital-marketing-website-rute-carreira-1.jpg",
         "/archive/ohio/digital-marketing-website-rute-carreira-2.jpg",
         "/archive/ohio/digital-marketing-website-rute-carreira-3.jpg"
+      ],
+      "tech": [
+        "WordPress"
       ]
     }
   ],
-  "archive_generative": [],
+  "archive_generative": [
+    {
+      "id": "echoes",
+      "title": "Indomitable Echoes",
+      "note": "2026 · PCD Coimbra",
+      "description": "Impact: shown at Processing Community Day Coimbra, with poster modes and optional webcam input.",
+      "tech": [
+        "p5.js"
+      ],
+      "image": "/archive/ohio/indomitable-echoes-pcdoimbra-2026-0.webp",
+      "images": [
+        "/archive/ohio/indomitable-echoes-pcdoimbra-2026-0.webp",
+        "/archive/ohio/indomitable-echoes-pcdoimbra-2026-1.jpg",
+        "/archive/ohio/indomitable-echoes-pcdoimbra-2026-2.jpg",
+        "/archive/ohio/indomitable-echoes-pcdoimbra-2026-3.jpg"
+      ]
+    },
+    {
+      "id": "m0nk",
+      "title": "M0NK",
+      "note": "2025 · generative type",
+      "description": "Impact: letterforms and flags generated as a series, not a marketing site.",
+      "tech": [
+        "Processing"
+      ],
+      "image": "/archive/ohio/m0nk-tipografia-generativa-bandeiras-1.png",
+      "images": [
+        "/archive/ohio/m0nk-tipografia-generativa-bandeiras-1.png",
+        "/archive/ohio/m0nk-tipografia-generativa-bandeiras-2.png",
+        "/archive/ohio/m0nk-tipografia-generativa-bandeiras-3.png"
+      ]
+    },
+    {
+      "id": "facilita",
+      "title": "FACILITA",
+      "note": "2025 · PCD Porto",
+      "description": "Impact: interactive piece shown at Processing Community Day Porto.",
+      "tech": [
+        "Processing"
+      ],
+      "image": "/archive/ohio/facilita-arte-generativa-interatividade-digital-1.jpg",
+      "images": [
+        "/archive/ohio/facilita-arte-generativa-interatividade-digital-1.jpg",
+        "/archive/ohio/facilita-arte-generativa-interatividade-digital-2.jpg",
+        "/archive/ohio/facilita-arte-generativa-interatividade-digital-3.jpg"
+      ]
+    },
+    {
+      "id": "humanity",
+      "title": "HUMANITY",
+      "note": "2024 · PCD Porto",
+      "description": "Impact: generative piece shown around Processing Community Day Porto.",
+      "tech": [
+        "Processing",
+        "creative code"
+      ],
+      "image": "/archive/ohio/generative-coding-art-humanity-2024-0.jpg",
+      "images": [
+        "/archive/ohio/generative-coding-art-humanity-2024-0.jpg",
+        "/archive/ohio/generative-coding-art-humanity-2024-1.jpg",
+        "/archive/ohio/generative-coding-art-humanity-2024-2.jpg",
+        "/archive/ohio/generative-coding-art-humanity-2024-3.jpg"
+      ]
+    },
+    {
+      "id": "freya",
+      "title": "Charm of Freya",
+      "note": "2023 · 3D type",
+      "description": "Impact: crystalline letterforms for the portfolio, not a web product.",
+      "tech": [
+        "Cinema 4D",
+        "Redshift"
+      ],
+      "image": "/archive/ohio/charm-of-freya-tipografia-3d-cristalina-0.jpg",
+      "images": [
+        "/archive/ohio/charm-of-freya-tipografia-3d-cristalina-0.jpg",
+        "/archive/ohio/charm-of-freya-tipografia-3d-cristalina-1.jpg",
+        "/archive/ohio/charm-of-freya-tipografia-3d-cristalina-2.jpg",
+        "/archive/ohio/charm-of-freya-tipografia-3d-cristalina-3.jpg"
+      ]
+    },
+    {
+      "id": "bjorn",
+      "title": "Bjorn",
+      "note": "2023 · generative series",
+      "description": "Impact: a still series from a generative system, kept off the production CV.",
+      "tech": [
+        "p5.js"
+      ],
+      "image": "/archive/ohio/bjorn-generative-art-p5js-0.jpg",
+      "images": [
+        "/archive/ohio/bjorn-generative-art-p5js-0.jpg",
+        "/archive/ohio/bjorn-generative-art-p5js-1.jpg",
+        "/archive/ohio/bjorn-generative-art-p5js-2.jpg",
+        "/archive/ohio/bjorn-generative-art-p5js-3.jpg"
+      ]
+    },
+    {
+      "id": "nightfall",
+      "title": "Nightfall",
+      "note": "2022 · generative series",
+      "description": "Impact: a still series from a generative system.",
+      "tech": [
+        "p5.js"
+      ],
+      "image": "/archive/ohio/nightfall-p5js-generative-art-0.jpg",
+      "images": [
+        "/archive/ohio/nightfall-p5js-generative-art-0.jpg",
+        "/archive/ohio/nightfall-p5js-generative-art-1.jpg",
+        "/archive/ohio/nightfall-p5js-generative-art-2.jpg",
+        "/archive/ohio/nightfall-p5js-generative-art-3.jpg"
+      ]
+    },
+    {
+      "id": "celestial",
+      "title": "Celestial Elements",
+      "note": "2022 · generative series",
+      "description": "Impact: parameter stills from a generative system.",
+      "tech": [
+        "p5.js"
+      ],
+      "image": "/archive/ohio/ce-p5js-generative-art-nft-0.png",
+      "images": [
+        "/archive/ohio/ce-p5js-generative-art-nft-0.png",
+        "/archive/ohio/ce-p5js-generative-art-nft-1.png",
+        "/archive/ohio/ce-p5js-generative-art-nft-2.png",
+        "/archive/ohio/ce-p5js-generative-art-nft-3.png"
+      ]
+    },
+    {
+      "id": "phantom",
+      "title": "Phantom Shader",
+      "note": "2020 · shaders",
+      "description": "Impact: shader studies from the older portfolio.",
+      "tech": [
+        "p5.js",
+        "shaders"
+      ],
+      "image": "/archive/ohio/phantom-shader-p5js-0.jpg",
+      "images": [
+        "/archive/ohio/phantom-shader-p5js-0.jpg",
+        "/archive/ohio/phantom-shader-p5js-1.jpg",
+        "/archive/ohio/phantom-shader-p5js-2.jpg",
+        "/archive/ohio/phantom-shader-p5js-3.png"
+      ]
+    }
+  ],
   "skill_groups": {
     "AI": [
       "LangGraph",
