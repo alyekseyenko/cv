@@ -223,13 +223,12 @@
       "note": "2025 · WooCommerce · Stripe + Moloni",
       "description": "Production shop: search, filters, cart, checkout (MB WAY, Multibanco, card), product pages. Still the live store.",
       "link": "https://asuaessencia.com",
-      "image": "/archive/asuaessencia-filters.webp",
+      "image": "/archive/ohio/criacao-de-loja-online-wordpress-0.webp",
       "images": [
-        "/archive/asuaessencia-filters.webp",
-        "/archive/asuaessencia-product-desktop.webp",
-        "/archive/asuaessencia-checkout.webp",
-        "/archive/asuaessencia.webp",
-        "/archive/asuaessencia-cart.webp"
+        "/archive/ohio/criacao-de-loja-online-wordpress-0.webp",
+        "/archive/ohio/criacao-de-loja-online-wordpress-1.webp",
+        "/archive/ohio/criacao-de-loja-online-wordpress-2.webp",
+        "/archive/ohio/criacao-de-loja-online-wordpress-3.webp"
       ]
     },
     {
@@ -237,11 +236,11 @@
       "title": "WooCommerce Gift Manager",
       "note": "2025 · plugin · gift rules on checkout",
       "description": "WooCommerce plugin for gift rules and checkout automation on the shop stack. Admin and storefront screens from the 2025 case.",
-      "image": "/archive/gift-manager-1.webp",
+      "image": "/archive/ohio/advanced-gift-manager-woocommerce-plugin-1.webp",
       "images": [
-        "/archive/gift-manager-1.webp",
-        "/archive/gift-manager-2.webp",
-        "/archive/gift-manager-3.webp"
+        "/archive/ohio/advanced-gift-manager-woocommerce-plugin-1.webp",
+        "/archive/ohio/advanced-gift-manager-woocommerce-plugin-2.webp",
+        "/archive/ohio/advanced-gift-manager-woocommerce-plugin-3.webp"
       ]
     },
     {
@@ -250,18 +249,25 @@
       "note": "2025 · construction company · WordPress",
       "description": "Portuguese construction site: vinyl and floating floors, plasterboard, aluminium. WordPress, shipped and live.",
       "link": "https://revigomes.pt",
-      "image": "/archive/revigomes.jpg"
+      "image": "/archive/ohio/website-revigomes-empresa-de-construcao-0.webp",
+      "images": [
+        "/archive/ohio/website-revigomes-empresa-de-construcao-0.webp",
+        "/archive/ohio/website-revigomes-empresa-de-construcao-1.jpg",
+        "/archive/ohio/website-revigomes-empresa-de-construcao-2.jpg",
+        "/archive/ohio/website-revigomes-empresa-de-construcao-3.jpg"
+      ]
     },
     {
       "id": "verite",
       "title": "Verité · Italian restaurant",
       "note": "2024 · restaurant site · WordPress",
       "description": "Full restaurant site: hero, tasting menu, gallery, about, reservations. Built in WordPress in late 2024.",
-      "image": "/archive/verite.jpg",
+      "image": "/archive/ohio/websites-para-restaurantes-verite-0.webp",
       "images": [
-        "/archive/verite.jpg",
-        "/archive/verite-gallery.jpg",
-        "/archive/verite-about.jpg"
+        "/archive/ohio/websites-para-restaurantes-verite-0.webp",
+        "/archive/ohio/websites-para-restaurantes-verite-1.jpg",
+        "/archive/ohio/websites-para-restaurantes-verite-2.jpg",
+        "/archive/ohio/websites-para-restaurantes-verite-3.jpg"
       ]
     },
     {
@@ -270,18 +276,13 @@
       "note": "2024 · vinyl catalog · WordPress",
       "description": "Sister catalog to ARKITEK. Filterable product grid (colour, width, wear layer) and the same visual pipeline, including SDXL product scenes.",
       "link": "https://skuba.com.pt",
-      "image": "/archive/skuba-catalog.jpg",
+      "image": "/archive/ohio/digital-catalog-crm-automation-0.jpg",
       "images": [
-        "/archive/skuba-catalog.jpg",
-        "/archive/skuba.jpg"
+        "/archive/ohio/digital-catalog-crm-automation-0.jpg",
+        "/archive/ohio/digital-catalog-crm-automation-1.jpg",
+        "/archive/ohio/digital-catalog-crm-automation-2.jpg",
+        "/archive/ohio/digital-catalog-crm-automation-3.jpg"
       ]
-    },
-    {
-      "id": "comfyui-sdxl",
-      "title": "Catalog product pipeline · SDXL",
-      "note": "2024 · ComfyUI · SKU scenes for ARKITEK / SKUBA",
-      "description": "Custom SDXL LoRAs in ComfyUI for product scenes, plus computer-vision matching so visuals stay tied to catalog SKUs.",
-      "image": "/archive/arkitek-catalog.jpg"
     },
     {
       "id": "categoryweek",
@@ -289,7 +290,12 @@
       "note": "2024 · prefab / architecture · WordPress",
       "description": "Client site for prefabricated housing and architecture. Visual-first WordPress layout for architects and buyers.",
       "link": "https://categoryweek.com",
-      "image": "/archive/categoryweek.png"
+      "image": "/archive/ohio/category-week-prefab-houses-platform-0.jpg",
+      "images": [
+        "/archive/ohio/category-week-prefab-houses-platform-0.jpg",
+        "/archive/ohio/category-week-prefab-houses-platform-1.png",
+        "/archive/ohio/category-week-prefab-houses-platform-2.png"
+      ]
     },
     {
       "id": "arkitek",
@@ -297,11 +303,12 @@
       "note": "2024 · flooring catalog · WordPress",
       "description": "Catalog store for vinyl and wood: homepage, mega menu, filters, product lightbox. With skuba.com.pt this pair reached 15k+ combined monthly visits.",
       "link": "https://arkitek.pt",
-      "image": "/archive/arkitek-home.jpg",
+      "image": "/archive/ohio/arkitek-modern-floor-store-0.jpg",
       "images": [
-        "/archive/arkitek-home.jpg",
-        "/archive/arkitek.jpg",
-        "/archive/arkitek-catalog.jpg"
+        "/archive/ohio/arkitek-modern-floor-store-0.jpg",
+        "/archive/ohio/arkitek-modern-floor-store-1.jpg",
+        "/archive/ohio/arkitek-modern-floor-store-2.jpg",
+        "/archive/ohio/arkitek-modern-floor-store-3.jpg"
       ]
     },
     {
@@ -310,17 +317,24 @@
       "note": "2023 · lead engine · WordPress",
       "description": "Program and lead site for the same client as the shop. Inbound went from about 2 leads a week to about 5–10 a day after the IA and SEO work.",
       "link": "https://oseuplanob.com",
-      "image": "/archive/oseuplanob.png"
+      "image": "/archive/ohio/o-seu-plano-b-0.jpg",
+      "images": [
+        "/archive/ohio/o-seu-plano-b-0.jpg",
+        "/archive/ohio/o-seu-plano-b-1.jpg",
+        "/archive/ohio/o-seu-plano-b-2.jpg"
+      ]
     },
     {
       "id": "rhp",
       "title": "RHP · artist portfolio",
       "note": "2023 · portfolio site",
       "description": "Portfolio site for an artist studio: project grid, filters (painting, drawing, sculpture), publications and contacts.",
-      "image": "/archive/rhp.jpg",
+      "image": "/archive/ohio/rhp-modern-portfolio-web-design-2023-0.jpg",
       "images": [
-        "/archive/rhp.jpg",
-        "/archive/rhp-2.jpg"
+        "/archive/ohio/rhp-modern-portfolio-web-design-2023-0.jpg",
+        "/archive/ohio/rhp-modern-portfolio-web-design-2023-1.jpg",
+        "/archive/ohio/rhp-modern-portfolio-web-design-2023-2.jpg",
+        "/archive/ohio/rhp-modern-portfolio-web-design-2023-3.jpg"
       ]
     },
     {
@@ -329,10 +343,12 @@
       "note": "2022 · blinds & awnings · HTML/CSS",
       "description": "Service site for ESTORESRAINHA. Custom HTML/CSS, designed and shipped before the AI and data stack.",
       "link": "https://estoresrainha.com",
-      "image": "/archive/estoresrainha.jpg",
+      "image": "/archive/ohio/blinds-awnings-industrial-catalog-0.jpg",
       "images": [
-        "/archive/estoresrainha.jpg",
-        "/archive/estoresrainha-2.webp"
+        "/archive/ohio/blinds-awnings-industrial-catalog-0.jpg",
+        "/archive/ohio/blinds-awnings-industrial-catalog-1.jpg",
+        "/archive/ohio/blinds-awnings-industrial-catalog-2.jpg",
+        "/archive/ohio/blinds-awnings-industrial-catalog-3.jpg"
       ]
     },
     {
@@ -341,7 +357,13 @@
       "note": "2022 · group corporate · HTML/CSS",
       "description": "Corporate site for HABITARMOS flooring, custom HTML/CSS, built alongside the Estores Rainha site.",
       "link": "https://habitarmos.com",
-      "image": "/archive/habitarmos.jpg"
+      "image": "/archive/ohio/custom-flooring-catalog-html5-0.jpg",
+      "images": [
+        "/archive/ohio/custom-flooring-catalog-html5-0.jpg",
+        "/archive/ohio/custom-flooring-catalog-html5-1.jpg",
+        "/archive/ohio/custom-flooring-catalog-html5-2.jpg",
+        "/archive/ohio/custom-flooring-catalog-html5-3.jpg"
+      ]
     },
     {
       "id": "rutecarreira",
@@ -349,7 +371,13 @@
       "note": "2022 · coaching brand · WordPress",
       "description": "Long-term freelance client. Personal brand site from zero, still maintained with the shop and the lead site.",
       "link": "https://rutecarreira.com",
-      "image": "/archive/rutecarreira.png"
+      "image": "/archive/ohio/digital-marketing-website-rute-carreira-0.jpg",
+      "images": [
+        "/archive/ohio/digital-marketing-website-rute-carreira-0.jpg",
+        "/archive/ohio/digital-marketing-website-rute-carreira-1.jpg",
+        "/archive/ohio/digital-marketing-website-rute-carreira-2.jpg",
+        "/archive/ohio/digital-marketing-website-rute-carreira-3.jpg"
+      ]
     }
   ],
   "archive_generative": [],

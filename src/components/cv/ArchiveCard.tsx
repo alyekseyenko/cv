@@ -10,8 +10,13 @@ export function ArchiveCard({ item }: { item: ArchiveItem }) {
   return (
     <article className="flex h-full flex-col overflow-hidden rounded-xl border border-border bg-card">
       {cover ? (
-        <div className="relative aspect-[16/9] w-full border-b border-border bg-muted">
-          <ImageLightbox src={cover} sources={gallery} alt={item.title} />
+        <div className="relative h-28 w-full border-b border-border bg-muted sm:h-36">
+          <ImageLightbox
+            src={cover}
+            sources={gallery}
+            alt={item.title}
+            imgClassName="size-full object-contain object-center"
+          />
         </div>
       ) : null}
       <div className="flex flex-1 flex-col gap-2 p-4">
