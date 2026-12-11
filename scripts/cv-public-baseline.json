@@ -93,7 +93,7 @@
     },
     "blinds_field_ops_pwa": {
       "title": "app-tecnicos · Field Operations PWA",
-      "problem": "Field installation and warehouse prep ran on WhatsApp, spreadsheets, and phone calls: no route planning, no view of fuel or km per technician, and no live visit state when customers called.",
+      "problem": "Everything ran on paper and only one person knew the schedule: no route planning, no fuel or km per technician, and no live visit state when customers called.",
       "built": "The field-service system technicians and office run the day on: routes, scheduling, interventions, measurements, payments, and customer history, synced to Twenty CRM.",
       "decision": "Offline-first with a transactional outbox because technicians work in dead zones; voice notes instead of typing because they log visits between drives.",
       "impact": [
