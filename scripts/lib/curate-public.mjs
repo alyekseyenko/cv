@@ -147,10 +147,31 @@ function buildSkillGroups(hardSkills) {
   return groups;
 }
 
+const CREDENTIAL_URLS = {
+  DY8V2U7C4YC4: "https://www.coursera.org/account/accomplishments/professional-cert/certificate/DY8V2U7C4YC4",
+  T95U1EXCHTHQ: "https://www.coursera.org/account/accomplishments/professional-cert/certificate/T95U1EXCHTHQ",
+  "1QBOR80C182E": "https://www.coursera.org/account/accomplishments/specialization/1QBOR80C182E",
+  VYO26WQBYLLS: "https://www.coursera.org/account/accomplishments/specialization/certificate/VYO26WQBYLLS",
+  "4PJL24V5WC3R": "https://www.coursera.org/account/accomplishments/professional-cert/certificate/4PJL24V5WC3R",
+  VW6KM7YWY1OT: "https://www.coursera.org/account/accomplishments/specialization/certificate/VW6KM7YWY1OT",
+  "6MWDOUY9JBN1": "https://www.coursera.org/account/accomplishments/specialization/6MWDOUY9JBN1",
+  "2AE8A541NFG4": "https://www.coursera.org/account/accomplishments/records/2AE8A541NFG4",
+  PJH1QHH4LNEH: "https://www.coursera.org/account/accomplishments/professional-cert/certificate/PJH1QHH4LNEH",
+  BNCZQ23R6FMT: "https://www.coursera.org/account/accomplishments/specialization/certificate/BNCZQ23R6FMT",
+  CXLF09XAY7XC: "https://www.coursera.org/account/accomplishments/specialization/certificate/CXLF09XAY7XC",
+  H7AIO8L1508N: "https://www.coursera.org/account/accomplishments/specialization/certificate/H7AIO8L1508N",
+  X3UAFUW0SE13: "https://www.coursera.org/account/accomplishments/professional-cert/certificate/X3UAFUW0SE13",
+  "46HBG6LCN03M": "https://www.coursera.org/account/accomplishments/specialization/certificate/46HBG6LCN03M",
+  "8OPQ72ETCEOY": "https://www.coursera.org/account/accomplishments/professional-cert/certificate/8OPQ72ETCEOY",
+  OPWZF0JR4LI4: "https://www.coursera.org/account/accomplishments/professional-cert/certificate/OPWZF0JR4LI4",
+};
+
 function credentialUrl(cert) {
+  if (cert.name?.includes("PSM I")) {
+    return "https://www.credly.com/badges/179d7159-315d-4631-9a48-0a57d972e0d8";
+  }
   const id = String(cert.credential_id ?? "").trim();
-  if (!/^[A-Z0-9]{10,16}$/.test(id)) return undefined;
-  return `https://www.coursera.org/account/accomplishments/verify/${id}`;
+  return CREDENTIAL_URLS[id];
 }
 
 function curateCertifications(certs, allowlist, images = {}) {

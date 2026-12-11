@@ -542,31 +542,32 @@
       "name": "Microsoft Generative AI Engineering",
       "issuer": "Microsoft",
       "issued": "2026",
-      "url": "https://www.coursera.org/account/accomplishments/verify/DY8V2U7C4YC4"
+      "url": "https://www.coursera.org/account/accomplishments/professional-cert/certificate/DY8V2U7C4YC4"
     },
     {
       "name": "Google IT Automation with Python",
       "issuer": "Google",
       "issued": "2026",
-      "url": "https://www.coursera.org/account/accomplishments/verify/6MWDOUY9JBN1"
+      "url": "https://www.coursera.org/account/accomplishments/specialization/6MWDOUY9JBN1"
     },
     {
       "name": "Professional Scrum Master I (PSM I)",
       "issuer": "Scrum.org",
       "issued": "2026",
-      "image": "/projects/psm-i.webp"
+      "image": "/projects/psm-i.webp",
+      "url": "https://www.credly.com/badges/179d7159-315d-4631-9a48-0a57d972e0d8"
     },
     {
       "name": "Machine Learning",
       "issuer": "DeepLearning.AI",
       "issued": "2026",
-      "url": "https://www.coursera.org/account/accomplishments/verify/VYO26WQBYLLS"
+      "url": "https://www.coursera.org/account/accomplishments/specialization/certificate/VYO26WQBYLLS"
     },
     {
       "name": "Google Digital Marketing & E-commerce",
       "issuer": "Google",
       "issued": "2025",
-      "url": "https://www.coursera.org/account/accomplishments/verify/OPWZF0JR4LI4"
+      "url": "https://www.coursera.org/account/accomplishments/professional-cert/certificate/OPWZF0JR4LI4"
     },
     {
       "name": "PMP Exam Prep Course (35 PDU / 35h)",
@@ -577,69 +578,70 @@
       "name": "Search Engine Optimization (SEO)",
       "issuer": "University of California, Davis",
       "issued": "2025",
-      "url": "https://www.coursera.org/account/accomplishments/verify/CXLF09XAY7XC"
+      "url": "https://www.coursera.org/account/accomplishments/specialization/certificate/CXLF09XAY7XC"
     },
     {
       "name": "Fullstack Development",
       "issuer": "United Latino Students Association",
       "issued": "2025",
-      "url": "https://www.coursera.org/account/accomplishments/verify/H7AIO8L1508N"
+      "url": "https://www.coursera.org/account/accomplishments/specialization/certificate/H7AIO8L1508N"
     },
     {
       "name": "SEO Masterclass: Beginner to Advanced Including AI SEO",
       "issuer": "Alex Genadinik",
       "issued": "2025",
-      "url": "https://www.coursera.org/account/accomplishments/verify/BNCZQ23R6FMT"
+      "url": "https://www.coursera.org/account/accomplishments/specialization/certificate/BNCZQ23R6FMT"
     },
     {
       "name": "Google UX Design",
       "issuer": "Google",
       "issued": "2025",
-      "url": "https://www.coursera.org/account/accomplishments/verify/X3UAFUW0SE13"
+      "url": "https://www.coursera.org/account/accomplishments/professional-cert/certificate/X3UAFUW0SE13"
     },
     {
       "name": "AI-Powered Content Marketing and Strategy",
       "issuer": "Adobe",
-      "issued": "2025"
+      "issued": "2025",
+      "url": "https://www.coursera.org/account/accomplishments/specialization/certificate/46HBG6LCN03M"
     },
     {
       "name": "Google Data Analytics",
       "issuer": "Google",
       "issued": "2025",
-      "url": "https://www.coursera.org/account/accomplishments/verify/PJH1QHH4LNEH"
+      "url": "https://www.coursera.org/account/accomplishments/professional-cert/certificate/PJH1QHH4LNEH"
     },
     {
       "name": "Adobe Content Creator: Launching Your Creative Career",
       "issuer": "Adobe",
       "issued": "2025",
-      "url": "https://www.coursera.org/account/accomplishments/verify/8OPQ72ETCEOY"
+      "url": "https://www.coursera.org/account/accomplishments/professional-cert/certificate/8OPQ72ETCEOY"
     },
     {
       "name": "IBM AI Product Manager",
       "issuer": "IBM",
       "issued": "2025",
-      "url": "https://www.coursera.org/account/accomplishments/verify/1QBOR80C182E"
+      "url": "https://www.coursera.org/account/accomplishments/specialization/1QBOR80C182E"
     },
     {
       "name": "English Communication for Tech Professionals",
       "issuer": "Arizona State University",
       "issued": "2024",
-      "url": "https://www.coursera.org/account/accomplishments/verify/2AE8A541NFG4"
+      "url": "https://www.coursera.org/account/accomplishments/records/2AE8A541NFG4"
     },
     {
       "name": "Generative AI Leader",
       "issuer": "Google Cloud",
-      "url": "https://www.coursera.org/account/accomplishments/verify/VW6KM7YWY1OT"
+      "url": "https://www.coursera.org/account/accomplishments/specialization/certificate/VW6KM7YWY1OT"
     },
     {
       "name": "Google Advanced Data Analytics",
       "issuer": "Google",
-      "url": "https://www.coursera.org/account/accomplishments/verify/T95U1EXCHTHQ"
+      "url": "https://www.coursera.org/account/accomplishments/professional-cert/certificate/T95U1EXCHTHQ"
     },
     {
       "name": "Google Project Management",
       "issuer": "Google",
-      "url": "https://www.coursera.org/account/accomplishments/verify/4PJL24V5WC3R"
+      "url": "https://www.coursera.org/account/accomplishments/professional-cert/certificate/4PJL24V5WC3R"
     }
   ]
 }
