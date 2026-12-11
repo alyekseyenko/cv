@@ -50,7 +50,7 @@
         "Built the HABITAI cockpit across four brands (read-only MCP agents, multimodal RAG, predictive inventory) and 80+ production workflows (~22.5k n8n runs/week); light AI jobs run on local Ollama/Qwen for cost and privacy.",
         "Founded the 55-project Innovation Hub (~465h/month saved, ~28-day delivery) and brought Kanban and Scrum to both companies' commercial, marketing and UX/design teams; as acting Scrum Master I cleared the blockers behind stalled projects.",
         "Own the group's tech roadmap and spend proposals, open-source on Hetzner first: ~€40k/year in SaaS licences avoided at public list prices (estimate, Dec 2026).",
-        "Run the live ARKITEK and SKUBA catalogs (15k+ monthly visits, leads into Zoho Bigin) through my own MCP agent workflow with preview, approval and audit log.",
+        "Moved internal communication from email to a self-hosted Mattermost instead of paid Slack, and made it the team's control room: alerts from every system, human-in-the-loop approvals, customer replies, complaint tickets and quotes in one place.",
         "Design and ship the systems myself, review junior developer and design work, and coach the ~40 daily users, turning their feedback into a continuous loop of process, bug and UX fixes."
       ]
     },
@@ -72,7 +72,7 @@
       "role": "Software and Automation Developer",
       "period": "Jul 2020 – Dec 2023",
       "bullets": [
-        "Built the group's web footprint from zero across 4 brands: corporate sites habitarmos.com and estoresrainha.com (custom HTML/CSS) and high-traffic catalog properties arkitek.pt and skuba.com.pt (WordPress), scaling ARKITEK/SKUBA to 15k+ combined monthly visits through technical SEO and catalog storytelling.",
+        "Built the group's web footprint from zero across 4 brands: habitarmos.com and estoresrainha.com (custom HTML/CSS) and the arkitek.pt and skuba.com.pt WordPress catalogs, grown to 15k+ monthly visits through technical SEO; I still run both catalogs, with leads into Zoho Bigin, through my own MCP agent workflow with preview and approval.",
         "Automated product visual generation with custom Stable Diffusion SDXL LoRAs via ComfyUI and built multimodal computer-vision pipelines for SKU matching and catalog synchronization."
       ]
     },
