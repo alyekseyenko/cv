@@ -30,8 +30,8 @@
       "value": "~40 people"
     },
     {
-      "label": "Freelance revenue from automated B2B audits",
-      "value": "€20k+"
+      "label": "New client in the CRM with AI capture (was ~5 min)",
+      "value": "~30 s"
     }
   ],
   "include_all_master_projects": false,
@@ -78,7 +78,7 @@
       "decision": "ERP stays read-only; staff confirm every CRM AI write with de-duplication and scoped API keys (create/read, no delete); light jobs stay on local Ollama/Qwen.",
       "impact": [
         "Read-only MCP orchestration over governed dbt marts so leadership queries live KPIs safely",
-        "CRM AI: photo/text contact capture, risk search, and NL account Q&A with logged writes",
+        "CRM AI: a photo or free text becomes a confirmed client record in ~30 s instead of ~5 min, plus risk search and NL account Q&A",
         "Multimodal RAG for technical product consultation (Docling, ColPali, Qdrant)",
         "Distribution 360, debt investigator, and predictive inventory over ~7.1k active SKUs by unit of measure"
       ],
@@ -93,12 +93,13 @@
     },
     "blinds_field_ops_pwa": {
       "title": "app-tecnicos · Field Operations PWA",
-      "problem": "Field installation and warehouse prep ran on WhatsApp, spreadsheets, and phone calls with no live visit state when customers called.",
-      "built": "Offline-first Next.js PWA with Dexie sync, transactional outbox, Twenty CRM GraphQL, and PDF/XLSX measurements.",
-      "decision": "Offline-first with a transactional outbox because technicians work in dead zones; a 600-line file cap keeps it reviewable.",
+      "problem": "Field installation and warehouse prep ran on WhatsApp, spreadsheets, and phone calls: no route planning, no view of fuel or km per technician, and no live visit state when customers called.",
+      "built": "The field-service system technicians and office run the day on: routes, scheduling, interventions, measurements, payments, and customer history, synced to Twenty CRM.",
+      "decision": "Offline-first with a transactional outbox because technicians work in dead zones; voice notes instead of typing because they log visits between drives.",
       "impact": [
-        "640+ automated tests and a cap of 600 lines per file, so the app stays reviewable",
-        "Offline capture survives dead zones and reconciles cleanly to Twenty CRM without duplicate writes"
+        "Automatic routes by zone and priority, with fuel, km and success rate per technician for the CEO",
+        "AI repair recommendations from a summary of every customer note; photos at each visit to settle complaints",
+        "Technicians open clients and services by voice on the road; stalled services surface for follow-up"
       ],
       "tech": [
         "Next.js",

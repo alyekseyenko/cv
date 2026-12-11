@@ -76,8 +76,12 @@ const COPY_FIXES = [
     "custom HTML/CSS for habitarmos.com and estoresrainha.com and WordPress catalogs on arkitek.pt and skuba.com.pt",
   ],
   [/BA in Graphic and Multimedia Design/gi, "BA in Multimedia Design"],
-  [/\b40 daily users\b/gi, "~20 people"],
 ];
+
+function normalizePeriod(text) {
+  if (typeof text !== "string") return text;
+  return text.replace(/\s*[\u2013\u2014·-]\s*/g, " – ").replace(/\s+/g, " ").trim();
+}
 
 export function normalizeCopy(text) {
   if (typeof text !== "string") return text;
@@ -113,7 +117,7 @@ function curateExperience(experience) {
     company: role.company,
     location: role.location,
     role: role.role,
-    period: normalizeCopy(role.period),
+    period: normalizePeriod(role.period),
     bullets: (role.bullets ?? [])
       .map((b) => normalizeCopy(b))
       .filter((b) => b && !BULLET_BLOCK_RE.test(b))
@@ -224,7 +228,7 @@ function mapFeaturedProject(rawProject, overlay) {
   return {
     id: rawProject.id,
     title: overlay.title || normalizeCopy(rawProject.title),
-    period: normalizeCopy(rawProject.period),
+    period: normalizePeriod(rawProject.period),
     company: normalizeCopy(rawProject.company),
     link: safePublicLink(rawProject, overlay),
     image: overlay.image || overlay.images?.[0] || undefined,

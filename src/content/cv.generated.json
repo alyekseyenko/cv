@@ -34,8 +34,8 @@
       "value": "~40 people"
     },
     {
-      "label": "Freelance revenue from automated B2B audits",
-      "value": "€20k+"
+      "label": "New client in the CRM with AI capture (was ~5 min)",
+      "value": "~30 s"
     }
   ],
   "experience": [
@@ -43,34 +43,34 @@
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "location": "Portugal",
       "role": "AI & Automation Engineer · Digital Transformation Lead",
-      "period": "Jan 2026 · Present",
+      "period": "Jan 2026 – Present",
       "bullets": [
-        "Architected a production PHC ERP cloud read replica (5M+ rows across 46 allowlisted tables in two company schemas, 15-min incremental sync, 99.1% 7-day sync success) with dbt semantic marts, Metabase executive dashboards, and read-only MCP metric tools so leadership and CRM run on governed data instead of on-prem SQL.",
-        "Built the HABITAI operations cockpit across four brands: read-only MCP agents, multimodal RAG, predictive inventory, and executive KPIs; light AI (triage, summaries, PHC SQL help) on local Ollama/Qwen for cost and privacy, cloud models for vision and heavy RAG.",
-        "Founded the 55-project Innovation Hub (~465h/month, ~28-day delivery) and scaled 80+ production workflows (n8n, Zoho Flow, Make.com) to ~22.5k n8n runs per week and ~4k Zoho Flow runs per month for ERP-CRM sync, operational alerts, and automated failure monitoring.",
-        "Propose the group's tech spend, open-source on Hetzner first (~€40k/year in SaaS licences avoided vs Salesforce-class CRM and workflow tools at public list; estimate Dec 2026); owners approve.",
-        "Shipped CRM AI for the group's ~40 users in Twenty and Zoho Bigin: create clients and contacts from a photo or free text, surface risks and problems, and answer natural-language questions on accounts. Writes are confirmed by the user, de-duplicated, logged, and made with scoped API keys (no delete).",
-        "Operate ARKITEK and SKUBA WordPress/WooCommerce catalogs (15k+ combined monthly visits, quote forms into Zoho Bigin, uptime in Container Risk Radar), maintained through my own MCP agent workflow: scoped access, preview, my approval before any write, audit log.",
-        "I design and ship the production systems myself. I review junior developer and design work before release, and I coach ~40 people in sales, warehouse, and operations on the new workflows, measured by time saved rather than tool logins."
+        "Moved leadership and CRM off on-prem SQL onto a governed PHC ERP read replica: 5M+ rows synced every 15 min at 99.1% success, dbt semantic marts, Metabase dashboards, and read-only MCP metric tools.",
+        "Built the HABITAI operations cockpit across four brands (read-only MCP agents, multimodal RAG, predictive inventory, executive KPIs), routing light AI jobs to local Ollama/Qwen for cost and data privacy.",
+        "Cut new-client setup in the CRM from ~5 minutes to ~30 seconds with AI capture in Twenty and Zoho Bigin: a photo or free text fills the record, notes and services for staff to confirm; the same AI surfaces account risks and answers natural-language questions.",
+        "Founded the 55-project Innovation Hub (~465h/month saved, ~28-day delivery) and scaled 80+ production workflows (n8n, Zoho Flow, Make.com) to ~22.5k n8n runs per week for ERP-CRM sync, alerts, and failure monitoring.",
+        "Own the group's tech roadmap and spend proposals, open-source on Hetzner first: ~€40k/year in SaaS licences avoided vs Salesforce-class CRM and workflow tools at public list prices (estimate, Dec 2026).",
+        "Operate the ARKITEK and SKUBA WordPress/WooCommerce catalogs (15k+ monthly visits, quote forms into Zoho Bigin, uptime in Container Risk Radar) through my own MCP agent workflow with preview, approval and audit log.",
+        "Design and ship the production systems myself, review junior developer and design work before release, and coach the ~40 people in sales, warehouse and operations who use the tools, measured by time saved rather than logins."
       ]
     },
     {
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "location": "Portugal",
       "role": "Senior AI Systems and Automation Engineer",
-      "period": "Jan 2024 · Dec 2025",
+      "period": "Jan 2024 – Dec 2025",
       "bullets": [
         "Built ZohoSync (PHC SQL Server to Zoho Bigin EU) for 500+ distributors: synced 893 accounts, 2,405 contacts, and ~2k pipeline records so reps track targets, gap-to-goal, and stalled deals live.",
         "Led ESTORESRAINHA digital turnaround for 15k+ customers (~11.4k migrated into Twenty CRM with NIF deduplication): replaced paper workflows with automated scheduling, catalog sync, service tracking, and agent-assisted CRM ingestion.",
-        "Shipped and extended app-tecnicos (https://github.com/alyekseyenko/services-blinds), an offline-first field operations PWA (Dexie sync, Twenty CRM GraphQL, transactional outbox, PDF/XLSX measurements, on-site repair payments, CEO metrics, HMAC customer rating) in daily use by the same ~40 internal users with 640+ Vitest tests.",
-        "Engineered the orcamentos-ia quoting platform (FastAPI, React): 124k+ deterministic pricing tiers across 20+ supplier price-list plug-ins with Docling/Celery PDF ingestion, cutting multi-brand quote turnaround from days to minutes with zero price hallucination."
+        "Built app-tecnicos, the field-service system ESTORESRAINHA runs on: automatic routes by zone and priority, technician scheduling, intervention tracking, fuel and km per technician, success rates, voice notes instead of typing, photo evidence against complaints, and AI repair recommendations from each customer's history. Offline-first, 640+ tests.",
+        "Engineered the orcamentos-ia quoting platform (FastAPI, React): 124k+ deterministic pricing tiers across 20+ supplier price lists, cutting multi-brand quote turnaround from days to minutes; the LLM only calls tools, so no quote carries an invented price."
       ]
     },
     {
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "location": "Portugal",
       "role": "Software and Automation Developer",
-      "period": "Jul 2020 · Dec 2023",
+      "period": "Jul 2020 – Dec 2023",
       "bullets": [
         "Built the group's web footprint from zero across 4 brands: corporate sites habitarmos.com and estoresrainha.com (custom HTML/CSS) and high-traffic catalog properties arkitek.pt and skuba.com.pt (WordPress), scaling ARKITEK/SKUBA to 15k+ combined monthly visits through technical SEO and catalog storytelling.",
         "Automated product visual generation with custom Stable Diffusion SDXL LoRAs via ComfyUI and built multimodal computer-vision pipelines for SKU matching and catalog synchronization."
@@ -80,7 +80,7 @@
       "company": "ALYGEN (freelance B2B practice)",
       "location": "Portugal / Remote",
       "role": "Freelance B2B Automation & Digital Services Consultant",
-      "period": "2021 · Present",
+      "period": "2021 – Present",
       "bullets": [
         "Built Alygen CRM (https://github.com/alyekseyenko/alygen) for my B2B practice (React, Node.js, FastAPI, pgvector): Chromium audits, ML scoring, and multi-agent outreach scaled prospecting ~4 to ~200 leads/day (<3-min proposals), auditing 6,000+ SMBs and closing €20k+.",
         "Long-term e-commerce and events client: three production sites from zero, inbound leads from ~2/week to ~5-10/day, with e-commerce and event ticketing still running after 3+ years."
@@ -91,7 +91,7 @@
     {
       "id": "container_risk_radar_habitarmos",
       "title": "Container Risk Radar · Fleet Observability",
-      "period": "Jan 2026 · Present",
+      "period": "Jan 2026 – Present",
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "problem": "Multi-brand websites, containers, hosts, and 80+ workflows were monitored across separate tools, turning incident triage into manual log hunting.",
       "built": "Docker Compose stack with Prometheus, Loki, Grafana Alloy, Python risk engine, and a Next.js SSE dashboard.",
@@ -114,14 +114,14 @@
     {
       "id": "habitai_unified_platform",
       "title": "HABITAI · Unified Operations Cockpit",
-      "period": "Jan 2026 · Present",
+      "period": "Jan 2026 – Present",
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "problem": "Operational data lived across ERP, CRM, logistics, and spreadsheets with no shared cockpit for owners or commercial teams.",
       "built": "Next.js and FastAPI cockpit with governed ERP metrics, read-only MCP Q&A, CRM AI in Twenty and Bigin for ~40 staff, multimodal RAG, and executive dashboards.",
       "decision": "ERP stays read-only; staff confirm every CRM AI write with de-duplication and scoped API keys (create/read, no delete); light jobs stay on local Ollama/Qwen.",
       "impact": [
         "Read-only MCP orchestration over governed dbt marts so leadership queries live KPIs safely",
-        "CRM AI: photo/text contact capture, risk search, and NL account Q&A with logged writes",
+        "CRM AI: a photo or free text becomes a confirmed client record in ~30 s instead of ~5 min, plus risk search and NL account Q&A",
         "Multimodal RAG for technical product consultation (Docling, ColPali, Qdrant)",
         "Distribution 360, debt investigator, and predictive inventory over ~7.1k active SKUs by unit of measure"
       ],
@@ -137,7 +137,7 @@
     {
       "id": "phc_cloud_data_platform_elt",
       "title": "PHC ERP · Cloud Read Replica & Semantic Layer",
-      "period": "2025-2026",
+      "period": "2025 – 2026",
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "problem": "Two companies ran on separate on-prem ERP databases and Excel—CRM, automation, and leadership had no single trusted view of revenue, debt, stock, or customers.",
       "built": "Outbound-only Python sync to PostgreSQL, dbt marts (67 models, 114 tests), Metabase dashboards, read-only MCP metrics.",
@@ -159,7 +159,7 @@
     {
       "id": "alygen_crm_b2b",
       "title": "Alygen CRM · B2B Audit & Outreach Engine",
-      "period": "Jan 2025 · Present",
+      "period": "Jan 2025 – Present",
       "company": "ALYGEN (freelance B2B practice)",
       "link": "https://github.com/alyekseyenko/alygen",
       "image": "/projects/alygen-crm.png",
@@ -190,7 +190,7 @@
     {
       "id": "zohosync_habitarmos",
       "title": "ZohoSync · ERP-to-CRM Commercial Intelligence",
-      "period": "Jan 2024 · Present",
+      "period": "Jan 2024 – Present",
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "image": "/projects/zohosync.jpg",
       "images": [
@@ -220,15 +220,16 @@
     {
       "id": "blinds_field_ops_pwa",
       "title": "app-tecnicos · Field Operations PWA",
-      "period": "2024 · Present",
+      "period": "2024 – Present",
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "link": "https://github.com/alyekseyenko/services-blinds",
-      "problem": "Field installation and warehouse prep ran on WhatsApp, spreadsheets, and phone calls with no live visit state when customers called.",
-      "built": "Offline-first Next.js PWA with Dexie sync, transactional outbox, Twenty CRM GraphQL, and PDF/XLSX measurements.",
-      "decision": "Offline-first with a transactional outbox because technicians work in dead zones; a 600-line file cap keeps it reviewable.",
+      "problem": "Field installation and warehouse prep ran on WhatsApp, spreadsheets, and phone calls: no route planning, no view of fuel or km per technician, and no live visit state when customers called.",
+      "built": "The field-service system technicians and office run the day on: routes, scheduling, interventions, measurements, payments, and customer history, synced to Twenty CRM.",
+      "decision": "Offline-first with a transactional outbox because technicians work in dead zones; voice notes instead of typing because they log visits between drives.",
       "impact": [
-        "640+ automated tests and a cap of 600 lines per file, so the app stays reviewable",
-        "Offline capture survives dead zones and reconciles cleanly to Twenty CRM without duplicate writes"
+        "Automatic routes by zone and priority, with fuel, km and success rate per technician for the CEO",
+        "AI repair recommendations from a summary of every customer note; photos at each visit to settle complaints",
+        "Technicians open clients and services by voice on the road; stalled services surface for follow-up"
       ],
       "tech": [
         "Next.js",
@@ -242,7 +243,7 @@
     {
       "id": "orcamentos_ia_platform",
       "title": "orcamentos-ia · Multi-Supplier Quoting Core",
-      "period": "2024 · Present",
+      "period": "2024 – Present",
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "problem": "Multi-brand quoting relied on manual PDF and spreadsheet lookup across 20+ suppliers—sales and technicians waited days while unit prices had to stay auditable.",
       "built": "FastAPI and React with per-supplier pricing plug-ins, Docling/Celery PDF ingestion, and tool-only LLM assistance.",
