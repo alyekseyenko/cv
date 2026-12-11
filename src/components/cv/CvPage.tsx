@@ -104,7 +104,7 @@ export function CvPage() {
                     <li key={ed.degree} className="print-break-inside-avoid">
                       <h3 className="text-sm font-medium">{ed.degree}</h3>
                       <p className="text-sm text-muted-foreground">
-                        {ed.institution} · {ed.details}
+                        {ed.institution ? `${ed.institution} · ${ed.details}` : ed.details}
                       </p>
                       {ed.honors ? (
                         <p className="mt-1 text-xs text-muted-foreground">{ed.honors}</p>

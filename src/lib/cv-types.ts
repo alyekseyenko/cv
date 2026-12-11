@@ -55,7 +55,7 @@ export type Certification = {
 
 export type Education = {
   degree: string;
-  institution: string;
+  institution?: string;
   details: string;
   honors?: string;
   supplementary?: string;
