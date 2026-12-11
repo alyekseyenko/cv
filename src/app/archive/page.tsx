@@ -3,6 +3,7 @@ import { SiteNav } from "@/components/cv/SiteNav";
 import { Container } from "@/components/ds";
 import { cv } from "@/lib/cv";
 import type { Metadata } from "next";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Archive · Vadym Alyekseyenko",
@@ -59,9 +60,9 @@ export default function ArchivePage() {
       </main>
       <footer className="border-t border-border/60 py-8 text-center text-xs text-muted-foreground">
         <Container>
-          <a href="/" className="text-foreground underline-offset-4 hover:underline">
+          <Link href="/" className="text-foreground underline-offset-4 hover:underline">
             Back to CV
-          </a>
+          </Link>
           <p className="mt-3">© {new Date().getFullYear()} {cv.personal_info.name}</p>
         </Container>
       </footer>
