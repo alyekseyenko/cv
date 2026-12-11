@@ -30,7 +30,7 @@
       "value": "124k+"
     },
     {
-      "label": "Use the field app daily, and ~40 the quoting tool",
+      "label": "Use the internal tools daily (field app, quoting, CRM AI)",
       "value": "~40 people"
     },
     {
@@ -46,11 +46,11 @@
       "period": "Jan 2026 · Present",
       "bullets": [
         "Architected a production PHC ERP cloud read replica (5M+ rows across 46 allowlisted tables in two company schemas, 15-min incremental sync, 99.1% 7-day sync success) with dbt semantic marts, Metabase executive dashboards, and read-only MCP metric tools so leadership and CRM run on governed data instead of on-prem SQL.",
-        "Built the HABITAI operations cockpit across four brands: read-only MCP agents, multimodal RAG, predictive inventory, and executive KPIs; local Ollama Qwen fine-tuned for more accurate PHC SQL.",
-        "Scaled 80+ production workflows (n8n, Zoho Flow, Make.com) to ~22.5k n8n runs per week and ~4k Zoho Flow runs per month for ERP-CRM sync, operational alerts, and automated failure monitoring.",
-        "Founded and run the 55-project Innovation Hub: ~465h/month saved, ~28-day average delivery.",
+        "Built the HABITAI operations cockpit across four brands: read-only MCP agents, multimodal RAG, predictive inventory, and executive KPIs; light AI (triage, summaries, PHC SQL help) on local Ollama/Qwen for cost and privacy, cloud models for vision and heavy RAG.",
+        "Founded the 55-project Innovation Hub (~465h/month, ~28-day delivery) and scaled 80+ production workflows (n8n, Zoho Flow, Make.com) to ~22.5k n8n runs per week and ~4k Zoho Flow runs per month for ERP-CRM sync, operational alerts, and automated failure monitoring.",
         "Propose the group's tech spend, open-source on Hetzner first (~€40k/year in SaaS licences avoided vs Salesforce-class CRM and workflow tools at public list; estimate Dec 2026); owners approve.",
-        "Still operate ARKITEK and SKUBA WordPress/WooCommerce catalogs (15k+ combined monthly visits): daily traffic, quote forms into Zoho Bigin, catalog changes via MCP-connected agents, and public-site uptime in Container Risk Radar with the rest of the fleet.",
+        "Shipped CRM AI for the group's ~40 users in Twenty and Zoho Bigin: create clients and contacts from a photo or free text, surface risks and problems, and answer natural-language questions on accounts. Writes are confirmed by the user, de-duplicated, logged, and made with scoped API keys (no delete).",
+        "Operate ARKITEK and SKUBA WordPress/WooCommerce catalogs (15k+ combined monthly visits, quote forms into Zoho Bigin, uptime in Container Risk Radar), maintained through my own MCP agent workflow: scoped access, preview, my approval before any write, audit log.",
         "I design and ship the production systems myself. I review junior developer and design work before release, and I coach ~40 people in sales, warehouse, and operations on the new workflows, measured by time saved rather than tool logins."
       ]
     },
@@ -62,7 +62,7 @@
       "bullets": [
         "Built ZohoSync (PHC SQL Server to Zoho Bigin EU) for 500+ distributors: synced 893 accounts, 2,405 contacts, and ~2k pipeline records so reps track targets, gap-to-goal, and stalled deals live.",
         "Led ESTORESRAINHA digital turnaround for 15k+ customers (~11.4k migrated into Twenty CRM with NIF deduplication): replaced paper workflows with automated scheduling, catalog sync, service tracking, and agent-assisted CRM ingestion.",
-        "Shipped and extended app-tecnicos (https://github.com/alyekseyenko/services-blinds), an offline-first field operations PWA (Dexie sync, Twenty CRM GraphQL, transactional outbox, PDF/XLSX measurements, on-site repair payments, CEO metrics, HMAC customer rating) in daily use by ~40 people with 640+ Vitest tests.",
+        "Shipped and extended app-tecnicos (https://github.com/alyekseyenko/services-blinds), an offline-first field operations PWA (Dexie sync, Twenty CRM GraphQL, transactional outbox, PDF/XLSX measurements, on-site repair payments, CEO metrics, HMAC customer rating) in daily use by the same ~40 internal users with 640+ Vitest tests.",
         "Engineered the orcamentos-ia quoting platform (FastAPI, React): 124k+ deterministic pricing tiers across 20+ supplier price-list plug-ins with Docling/Celery PDF ingestion, cutting multi-brand quote turnaround from days to minutes with zero price hallucination."
       ]
     },
@@ -117,10 +117,11 @@
       "period": "Jan 2026 · Present",
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "problem": "Operational data lived across ERP, CRM, logistics, and spreadsheets with no shared cockpit for owners or commercial teams.",
-      "built": "Next.js and FastAPI cockpit with governed ERP metrics, read-only MCP Q&A, multimodal RAG, and executive dashboards.",
-      "decision": "Agents are read-only over governed metrics from one catalog, so answers match the ERP instead of free-form SQL.",
+      "built": "Next.js and FastAPI cockpit with governed ERP metrics, read-only MCP Q&A, CRM AI in Twenty and Bigin for ~40 staff, multimodal RAG, and executive dashboards.",
+      "decision": "ERP stays read-only; staff confirm every CRM AI write with de-duplication and scoped API keys (create/read, no delete); light jobs stay on local Ollama/Qwen.",
       "impact": [
         "Read-only MCP orchestration over governed dbt marts so leadership queries live KPIs safely",
+        "CRM AI: photo/text contact capture, risk search, and NL account Q&A with logged writes",
         "Multimodal RAG for technical product consultation (Docling, ColPali, Qdrant)",
         "Distribution 360, debt investigator, and predictive inventory over ~7.1k active SKUs by unit of measure"
       ],

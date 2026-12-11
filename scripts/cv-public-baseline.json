@@ -26,7 +26,7 @@
       "value": "124k+"
     },
     {
-      "label": "Use the field app daily, and ~40 the quoting tool",
+      "label": "Use the internal tools daily (field app, quoting, CRM AI)",
       "value": "~40 people"
     },
     {
@@ -74,10 +74,11 @@
     "habitai_unified_platform": {
       "title": "HABITAI · Unified Operations Cockpit",
       "problem": "Operational data lived across ERP, CRM, logistics, and spreadsheets with no shared cockpit for owners or commercial teams.",
-      "built": "Next.js and FastAPI cockpit with governed ERP metrics, read-only MCP Q&A, multimodal RAG, and executive dashboards.",
-      "decision": "Agents are read-only over governed metrics from one catalog, so answers match the ERP instead of free-form SQL.",
+      "built": "Next.js and FastAPI cockpit with governed ERP metrics, read-only MCP Q&A, CRM AI in Twenty and Bigin for ~40 staff, multimodal RAG, and executive dashboards.",
+      "decision": "ERP stays read-only; staff confirm every CRM AI write with de-duplication and scoped API keys (create/read, no delete); light jobs stay on local Ollama/Qwen.",
       "impact": [
         "Read-only MCP orchestration over governed dbt marts so leadership queries live KPIs safely",
+        "CRM AI: photo/text contact capture, risk search, and NL account Q&A with logged writes",
         "Multimodal RAG for technical product consultation (Docling, ColPali, Qdrant)",
         "Distribution 360, debt investigator, and predictive inventory over ~7.1k active SKUs by unit of measure"
       ],
