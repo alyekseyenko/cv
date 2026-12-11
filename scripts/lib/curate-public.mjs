@@ -297,7 +297,7 @@ export function buildPublicCv(raw, baselinePath) {
   return {
     personal_info: {
       name: info.name || "Vadym Alyekseyenko",
-      title: baseline.personal_info.title || info.title || "Applied AI & Automation Engineer",
+      title: baseline.personal_info.title || info.title || "AI & Automation Engineer · Digital Transformation Lead",
       tagline,
       email: info.email,
       phone: info.phone,

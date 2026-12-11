@@ -1,7 +1,7 @@
 {
   "personal_info": {
     "name": "Vadym Alyekseyenko",
-    "title": "Applied AI & Automation Engineer",
+    "title": "AI & Automation Engineer · Digital Transformation Lead",
     "tagline": "Sole technology owner for a four-brand industrial group. I turn ERP data into trusted numbers, AI tools and automations people actually use, and I build, ship and run them in production.",
     "email": "vadymalyekseyenko@gmail.com",
     "phone": "+351910799500",
@@ -49,9 +49,9 @@
         "Cut new-client setup in the CRM from ~5 minutes to ~30 seconds (tested on 100+ contacts): AI in Twenty and Zoho Bigin turns a photo or free text into a record staff confirm, and surfaces account risks.",
         "Built the HABITAI cockpit across four brands (read-only MCP agents, multimodal RAG, predictive inventory) and 80+ production workflows (~22.5k n8n runs/week); light AI jobs run on local Ollama/Qwen for cost and privacy.",
         "Founded the 55-project Innovation Hub (~465h/month saved, ~28-day delivery) and brought Kanban and Scrum to both companies' commercial, marketing and UX/design teams; as acting Scrum Master I cleared the blockers behind stalled projects.",
+        "Design and ship the systems myself with coding agents under spec-driven development (specs and plans first, AGENTS.md rules per repo, tests as the gate), review junior developer and design work, and coach the ~40 people who use the tools daily, turning their feedback into process, bug and UX fixes.",
         "Own the group's tech roadmap and spend proposals, open-source on Hetzner first: ~€40k/year in SaaS licences avoided at public list prices (estimate, Dec 2026).",
-        "Moved internal communication from email to a self-hosted Mattermost instead of paid Slack, and made it the team's control room: alerts from every system, human-in-the-loop approvals, customer replies, complaint tickets and quotes in one place.",
-        "Design and ship the systems myself with coding agents under spec-driven development (specs and plans first, AGENTS.md rules per repo, tests as the gate), review junior developer and design work, and coach the ~40 daily users, turning their feedback into process, bug and UX fixes."
+        "Moved internal communication from email to a self-hosted Mattermost instead of paid Slack, and made it the team's control room: alerts from every system, human-in-the-loop approvals, customer replies, complaint tickets and quotes in one place."
       ]
     },
     {
