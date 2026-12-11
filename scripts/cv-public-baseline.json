@@ -222,7 +222,8 @@
       "title": "habitarmos.com",
       "note": "Group corporate · HTML/CSS from zero",
       "description": "Corporate site for HABITARMOS flooring, built from nothing in 2020–2023 alongside the Estores Rainha site. Custom HTML/CSS, not a page builder.",
-      "link": "https://habitarmos.com"
+      "link": "https://habitarmos.com",
+      "image": "/archive/habitarmos.jpg"
     },
     {
       "id": "estoresrainha",
@@ -261,7 +262,8 @@
       "title": "rutecarreira.com",
       "note": "Coaching brand · WordPress",
       "description": "Long-term freelance client (Rute C.). Personal brand site from zero, still maintained with the shop and lead properties.",
-      "link": "https://rutecarreira.com"
+      "link": "https://rutecarreira.com",
+      "image": "/archive/rutecarreira.png"
     },
     {
       "id": "asuaessencia",
@@ -281,7 +283,8 @@
       "title": "oseuplanob.com",
       "note": "Lead engine · WordPress",
       "description": "Program/lead site for the same client. Inbound went from about 2 leads a week to about 5–10 a day after IA and SEO work.",
-      "link": "https://oseuplanob.com"
+      "link": "https://oseuplanob.com",
+      "image": "/archive/oseuplanob.png"
     },
     {
       "id": "categoryweek",
@@ -296,91 +299,18 @@
       "title": "revigomes.pt",
       "note": "Construction company · WordPress",
       "description": "Portuguese construction company website. Secondary freelance property, still listed because it is live work I shipped.",
-      "link": "https://revigomes.pt"
+      "link": "https://revigomes.pt",
+      "image": "/archive/revigomes.jpg"
     },
-    {
-      "id": "revigomes-com",
-      "title": "revigomes.com",
-      "note": "Revigomes international · WordPress",
-      "description": "International companion domain to revigomes.pt.",
-      "link": "https://revigomes.com"
-    }
-  ],
-  "archive_generative": [
     {
       "id": "comfyui-sdxl",
-      "title": "Catalog product visuals · SDXL LoRAs",
-      "note": "ComfyUI · SKU scenes for ARKITEK/SKUBA",
-      "description": "Custom Stable Diffusion SDXL LoRAs in ComfyUI to generate product scenes, plus computer-vision matching so visuals stay tied to catalog SKUs. This is production catalog work, not a demo notebook.",
+      "title": "Catalog product pipeline · SDXL LoRAs",
+      "note": "ComfyUI · SKU scenes for ARKITEK / SKUBA",
+      "description": "Custom Stable Diffusion SDXL LoRAs in ComfyUI to generate product scenes, plus computer-vision matching so visuals stay tied to catalog SKUs. Production catalog engineering, not a demo notebook.",
       "image": "/archive/arkitek-catalog.jpg"
-    },
-    {
-      "id": "facilita",
-      "title": "FACILITA · PCD@Porto 2025",
-      "note": "Interactive generative · Processing Community Day",
-      "description": "Interactive generative piece for Processing Community Day Porto 2025. Code + installation, not a marketing site.",
-      "image": "/archive/facilita.png",
-      "images": [
-        "/archive/facilita.png",
-        "/archive/facilita-2.png"
-      ]
-    },
-    {
-      "id": "humanity",
-      "title": "HUMANITY @2024",
-      "note": "Generative coding art · PCD Porto",
-      "description": "Generative coding work shown around Processing Community Day. Blend of real-time visuals and coded composition.",
-      "image": "/archive/humanity.png"
-    },
-    {
-      "id": "echoes",
-      "title": "Indomitable Echoes · PCD@Coimbra 2026",
-      "note": "p5.js · exhibition modes",
-      "description": "p5.js piece for PCD Coimbra: generative connections, exhibition poster modes, optional webcam input.",
-      "image": "/archive/echoes.webp",
-      "images": [
-        "/archive/echoes.webp",
-        "/archive/echoes-poster.jpg"
-      ]
-    },
-    {
-      "id": "phantom",
-      "title": "Phantom Shader",
-      "note": "p5.js shaders",
-      "description": "Shader experiments in p5.js (older portfolio piece).",
-      "image": "/archive/phantom.jpg"
-    },
-    {
-      "id": "m0nk",
-      "title": "M0NK · generative typography",
-      "note": "Type / flags · Processing",
-      "description": "Generative typography and flag experiments from the WordPress portfolio."
-    },
-    {
-      "id": "freya",
-      "title": "Charm of Freya",
-      "note": "3D type · Cinema 4D + Redshift",
-      "description": "Crystalline 3D typography. Cinema 4D and Redshift, not a web product."
-    },
-    {
-      "id": "bjorn",
-      "title": "Bjorn",
-      "note": "Generative · p5.js",
-      "description": "p5.js generative series from the 2023 portfolio."
-    },
-    {
-      "id": "nightfall",
-      "title": "Nightfall",
-      "note": "Generative · p5.js",
-      "description": "p5.js generative series (2022)."
-    },
-    {
-      "id": "celestial",
-      "title": "Celestial Elements",
-      "note": "Generative series · p5.js",
-      "description": "p5.js generative series from the older portfolio."
     }
   ],
+  "archive_generative": [],
   "experience_overlays": {},
   "other_work": [
     {

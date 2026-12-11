@@ -8,12 +8,11 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Archive · Vadym Alyekseyenko",
   description:
-    "Client websites, catalogs, and generative / Processing work kept off the main CV.",
+    "Client websites, catalogs, and catalog engineering kept off the main CV.",
 };
 
 export default function ArchivePage() {
   const sites = cv.archive_sites ?? [];
-  const generative = cv.archive_generative ?? [];
   return (
     <>
       <SiteNav variant="archive" />
@@ -22,35 +21,22 @@ export default function ArchivePage() {
           <header className="pt-16 pb-8 sm:pt-20">
             <p className="text-section-title">Archive</p>
             <h1 className="font-heading mt-2 text-3xl text-foreground sm:text-4xl">
-              Sites, catalogs, generative work
+              Web & catalog engineering
             </h1>
             <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
               Extra page on purpose. The main CV is production AI, data, and field systems.
-              This is the web trail (group brands, freelance shops) and the p5.js / Processing /
-              ComfyUI work from the old portfolio.
+              This is the public web trail: group brands, freelance shops, WordPress catalogs,
+              and the SDXL product-scene pipeline behind ARKITEK / SKUBA.
             </p>
           </header>
 
           {sites.length ? (
-            <section className="pb-12" aria-labelledby="archive-sites">
+            <section className="pb-20" aria-labelledby="archive-sites">
               <h2 id="archive-sites" className="text-section-title mb-4">
                 Sites & catalogs
               </h2>
               <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
                 {sites.map((item) => (
-                  <ArchiveCard key={item.id} item={item} />
-                ))}
-              </div>
-            </section>
-          ) : null}
-
-          {generative.length ? (
-            <section className="pb-20" aria-labelledby="archive-gen">
-              <h2 id="archive-gen" className="text-section-title mb-4">
-                Generative & interactive
-              </h2>
-              <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-                {generative.map((item) => (
                   <ArchiveCard key={item.id} item={item} />
                 ))}
               </div>
