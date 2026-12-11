@@ -7,7 +7,7 @@
     "photo": "/profile.jpeg",
     "pdf_url": "/Vadym_Alyekseyenko_CV.pdf"
   },
-  "summary": "I build AI and automation that runs a real business, not demos. For six years I have been the sole technology owner behind the production systems of HABITARMOS / ESTORESRAINHA, a four-brand industrial group in Portugal. I connect ERP, CRM, field ops, quoting, and leadership dashboards into one governed stack, and I ship the automations and AI tools people use every day. Through the Innovation Hub I prioritize and deliver internal builds that cut manual work across commercial, warehouse, and finance.\n\nI work directly with the owners, from the business question to the system in production, and I coach the ~40 people who use what I build. My freelance practice, ALYGEN, has closed €20k+ after automated audits of 6,000+ companies.\n\nWhat I bring: one person who can sit with the business, write the code, run it in production and get it adopted, on a lean, mostly open-source stack.",
+  "summary": "I build AI and automation that runs a real business, not demos. For six years I have been the sole technology owner at HABITARMOS / ESTORESRAINHA, a four-brand industrial group in Portugal, connecting ERP, CRM, field operations, quoting and leadership dashboards into one governed stack.\n\nThe clearest result is ESTORESRAINHA. It ran on paper, and only one person knew the schedule. Today the whole team works from one CRM, the field team handles more than twice the jobs, and AI captures a new client in seconds. I also brought Kanban and Scrum to the commercial, marketing and design teams, so everyone can see what ships and what is stuck.\n\nI work directly with both CEOs, from the business question to the system in production, and coach the people who use what I build. One person who can sit with the business, write the code, run it in production and get it adopted, on a lean, mostly open-source stack. My freelance practice, ALYGEN, has closed €20k+ after automated audits of 6,000+ companies.",
   "highlights": [
     {
       "label": "Hours saved by 55 internal automations",
@@ -22,8 +22,8 @@
       "value": "5M+ rows"
     },
     {
-      "label": "Price tiers automated across 20+ suppliers",
-      "value": "124k+"
+      "label": "Field service jobs a month after the app rollout (~40-50 to ~120)",
+      "value": "~2.5x"
     },
     {
       "label": "Use the internal tools daily (field app, quoting, CRM AI)",

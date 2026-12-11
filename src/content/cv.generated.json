@@ -11,7 +11,7 @@
     "photo": "/profile.jpeg",
     "pdf_url": "/Vadym_Alyekseyenko_CV.pdf"
   },
-  "summary": "I build AI and automation that runs a real business, not demos. For six years I have been the sole technology owner behind the production systems of HABITARMOS / ESTORESRAINHA, a four-brand industrial group in Portugal. I connect ERP, CRM, field ops, quoting, and leadership dashboards into one governed stack, and I ship the automations and AI tools people use every day. Through the Innovation Hub I prioritize and deliver internal builds that cut manual work across commercial, warehouse, and finance.\n\nI work directly with the owners, from the business question to the system in production, and I coach the ~40 people who use what I build. My freelance practice, ALYGEN, has closed €20k+ after automated audits of 6,000+ companies.\n\nWhat I bring: one person who can sit with the business, write the code, run it in production and get it adopted, on a lean, mostly open-source stack.",
+  "summary": "I build AI and automation that runs a real business, not demos. For six years I have been the sole technology owner at HABITARMOS / ESTORESRAINHA, a four-brand industrial group in Portugal, connecting ERP, CRM, field operations, quoting and leadership dashboards into one governed stack.\n\nThe clearest result is ESTORESRAINHA. It ran on paper, and only one person knew the schedule. Today the whole team works from one CRM, the field team handles more than twice the jobs, and AI captures a new client in seconds. I also brought Kanban and Scrum to the commercial, marketing and design teams, so everyone can see what ships and what is stuck.\n\nI work directly with both CEOs, from the business question to the system in production, and coach the people who use what I build. One person who can sit with the business, write the code, run it in production and get it adopted, on a lean, mostly open-source stack. My freelance practice, ALYGEN, has closed €20k+ after automated audits of 6,000+ companies.",
   "highlights": [
     {
       "label": "Hours saved by 55 internal automations",
@@ -26,8 +26,8 @@
       "value": "5M+ rows"
     },
     {
-      "label": "Price tiers automated across 20+ suppliers",
-      "value": "124k+"
+      "label": "Field service jobs a month after the app rollout (~40-50 to ~120)",
+      "value": "~2.5x"
     },
     {
       "label": "Use the internal tools daily (field app, quoting, CRM AI)",
@@ -45,13 +45,13 @@
       "role": "AI & Automation Engineer · Digital Transformation Lead",
       "period": "Jan 2026 – Present",
       "bullets": [
-        "Gave both CEOs one governed view of the two companies' sales and results by moving leadership and CRM off on-prem SQL onto a PHC ERP read replica: 5M+ rows synced every 15 min at 99.1% success, dbt semantic marts, Metabase dashboards, and read-only MCP metric tools.",
-        "Built the HABITAI operations cockpit across four brands (read-only MCP agents, multimodal RAG, predictive inventory, executive KPIs), routing light AI jobs to local Ollama/Qwen for cost and data privacy.",
-        "Cut new-client setup in the CRM from ~5 minutes to ~30 seconds with AI capture in Twenty and Zoho Bigin: a photo or free text fills the record, notes and services for staff to confirm; the same AI surfaces account risks and answers natural-language questions.",
-        "Founded the 55-project Innovation Hub (~465h/month saved, ~28-day delivery) and scaled 80+ production workflows (n8n, Zoho Flow, Make.com) to ~22.5k n8n runs per week for ERP-CRM sync, alerts, and failure monitoring.",
-        "Own the group's tech roadmap and spend proposals, open-source on Hetzner first: ~€40k/year in SaaS licences avoided vs Salesforce-class CRM and workflow tools at public list prices (estimate, Dec 2026).",
-        "Operate the ARKITEK and SKUBA WordPress/WooCommerce catalogs (15k+ monthly visits, quote forms into Zoho Bigin, uptime in Container Risk Radar) through my own MCP agent workflow with preview, approval and audit log.",
-        "Design and ship the production systems myself and review junior developer and design work before release; onboard and coach the ~40 daily users in sales, warehouse and operations, and turn their feedback into a continuous loop of process, bug and UX fixes, measured by time saved rather than logins."
+        "Gave both CEOs one governed view of the two companies' sales and results: a PHC ERP read replica (5M+ rows, 15-min sync, 99.1% success) with dbt marts, Metabase dashboards and read-only MCP metrics.",
+        "Cut new-client setup in the CRM from ~5 minutes to ~30 seconds: AI in Twenty and Zoho Bigin turns a photo or free text into a record staff confirm, and surfaces account risks.",
+        "Built the HABITAI cockpit across four brands (read-only MCP agents, multimodal RAG, predictive inventory) and 80+ production workflows (~22.5k n8n runs/week); light AI jobs run on local Ollama/Qwen for cost and privacy.",
+        "Founded the 55-project Innovation Hub (~465h/month saved, ~28-day delivery) and brought Kanban and Scrum to both companies' commercial, marketing and UX/design teams; as acting Scrum Master I cleared the blockers behind stalled projects.",
+        "Own the group's tech roadmap and spend proposals, open-source on Hetzner first: ~€40k/year in SaaS licences avoided at public list prices (estimate, Dec 2026).",
+        "Run the live ARKITEK and SKUBA catalogs (15k+ monthly visits, leads into Zoho Bigin) through my own MCP agent workflow with preview, approval and audit log.",
+        "Design and ship the systems myself, review junior developer and design work, and coach the ~40 daily users, turning their feedback into a continuous loop of process, bug and UX fixes."
       ]
     },
     {
@@ -60,10 +60,10 @@
       "role": "Senior AI Systems and Automation Engineer",
       "period": "Jan 2024 – Dec 2025",
       "bullets": [
-        "Built ZohoSync (PHC SQL Server to Zoho Bigin EU) for 500+ distributors: synced 893 accounts, 2,405 contacts, and ~2k pipeline records so reps track targets, gap-to-goal, and stalled deals live.",
-        "Led the ESTORESRAINHA move from paper and a schedule only one person knew to Twenty CRM as the single source of truth (~11.4k customers migrated, NIF de-duplicated): anyone can open services, book visits and add notes, with quotes, payments and history on one record, cutting the 15-25 minute complaint calls that tied up the phones.",
-        "Built app-tecnicos, the field-service system ESTORESRAINHA runs on; service and follow-up jobs handled rose from ~40-50 to ~120 a month after rollout. Automatic routes by zone and priority, fuel and km per technician, voice notes on the road, photo evidence against complaints, and AI repair recommendations from each customer's history.",
-        "Engineered the orcamentos-ia quoting platform (FastAPI, React): 124k+ deterministic pricing tiers across 20+ supplier price lists, cutting multi-brand quote turnaround from days to minutes; the LLM only calls tools, so no quote carries an invented price."
+        "Built ZohoSync (PHC ERP to Zoho Bigin) for 500+ distributors: 893 accounts, 2,405 contacts and ~2k deals synced, so reps track targets, gap-to-goal and stalled deals live.",
+        "Moved ESTORESRAINHA from paper and a schedule only one person knew to Twenty CRM as the single source of truth (~11.4k customers migrated): anyone can book and log work, and fewer 15-25 minute complaint calls tie up the phones.",
+        "Built app-tecnicos, the field-service system ESTORESRAINHA runs on: service and follow-up jobs rose from ~40-50 to ~120 a month after rollout, with zone-based routes, voice notes on the road, photo evidence and AI repair suggestions.",
+        "Built the orcamentos-ia quoting platform: 124k+ deterministic price tiers across 20+ suppliers cut quote turnaround from days to minutes, and the LLM only calls tools, so no quote carries an invented price."
       ]
     },
     {
