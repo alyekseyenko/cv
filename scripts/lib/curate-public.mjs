@@ -117,7 +117,7 @@ function curateExperience(experience) {
     bullets: (role.bullets ?? [])
       .map((b) => normalizeCopy(b))
       .filter((b) => b && !BULLET_BLOCK_RE.test(b))
-      .slice(0, 5),
+      .slice(0, 6),
   }));
 }
 
@@ -234,6 +234,7 @@ function mapFeaturedProject(rawProject, overlay) {
     built:
       overlay.built ||
       normalizeCopy(rawProject.role || rawProject.context?.split(/(?<=[.!?])\s+/)[1] || ""),
+    decision: overlay.decision ? normalizeCopy(overlay.decision) : undefined,
     impact,
     tech,
   };

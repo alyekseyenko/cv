@@ -32,6 +32,7 @@ export type Project = {
   image_alt?: string;
   problem: string;
   built: string;
+  decision?: string;
   impact: string[];
   tech: string[];
 };

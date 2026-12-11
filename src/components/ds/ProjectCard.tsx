@@ -59,6 +59,12 @@ export function ProjectCard({ project }: { project: Project }) {
               <p className="text-foreground/85">{project.built}</p>
             </div>
           ) : null}
+          {project.decision ? (
+            <div>
+              <p className="text-section-title mb-1">Key decision</p>
+              <p className="text-foreground/85">{project.decision}</p>
+            </div>
+          ) : null}
           {project.impact?.length ? (
             <div>
               <p className="text-section-title mb-1">Impact</p>

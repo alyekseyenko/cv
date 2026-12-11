@@ -2,7 +2,7 @@
   "personal_info": {
     "name": "Vadym Alyekseyenko",
     "title": "Applied AI & Automation Engineer",
-    "tagline": "I turn a company's ERP data into trusted numbers, AI tools and automations that people actually use. I build, ship and run them in production for a four-brand industrial group.",
+    "tagline": "Sole technology owner for a four-brand industrial group. I turn ERP data into trusted numbers, AI tools and automations people actually use, and I build, ship and run them in production.",
     "email": "vadymalyekseyenko@gmail.com",
     "phone": "+351910799500",
     "location": "Portugal · Remote",
@@ -11,7 +11,7 @@
     "photo": "/profile.jpeg",
     "pdf_url": "/Vadym_Alyekseyenko_CV.pdf"
   },
-  "summary": "I build AI and automation that runs a real business, not demos. For six years I have been the engineer behind the production systems of HABITARMOS / ESTORESRAINHA, a four-brand industrial group in Portugal. That includes a 5M+ row ERP replica synced every 15 minutes, 80+ workflows running ~22.5k times a week, a quoting engine with 124k+ price tiers across 20+ suppliers, and a field app and quoting tool, each used by ~40 people every day. Through the Innovation Hub I have shipped 55 internal projects that save ~465 hours a month.\n\nI work directly with the owners, from the business question to the system in production, and I coach the ~40 people who use what I build. My freelance practice, ALYGEN, has closed €20k+ after automated audits of 6,000+ companies.\n\nWhat I bring: one person who can sit with the business, write the code, run it in production and get it adopted, on a lean, mostly open-source stack.",
+  "summary": "I build AI and automation that runs a real business, not demos. For six years I have been the sole technology owner behind the production systems of HABITARMOS / ESTORESRAINHA, a four-brand industrial group in Portugal. I connect ERP, CRM, field ops, quoting, and leadership dashboards into one governed stack, and I ship the automations and AI tools people use every day. Through the Innovation Hub I prioritize and deliver internal builds that cut manual work across commercial, warehouse, and finance.\n\nI work directly with the owners, from the business question to the system in production, and I coach the ~40 people who use what I build. My freelance practice, ALYGEN, has closed €20k+ after automated audits of 6,000+ companies.\n\nWhat I bring: one person who can sit with the business, write the code, run it in production and get it adopted, on a lean, mostly open-source stack.",
   "highlights": [
     {
       "label": "Hours saved by 55 internal automations",
@@ -46,9 +46,10 @@
       "period": "Jan 2026 · Present",
       "bullets": [
         "Architected a production PHC ERP cloud read replica (5M+ rows across 46 allowlisted tables in two company schemas, 15-min incremental sync, 99.1% 7-day sync success) with dbt semantic marts, Metabase executive dashboards, and read-only MCP metric tools so leadership and CRM run on governed data instead of on-prem SQL.",
-        "Built the HABITAI operations cockpit across four brands: read-only MCP agent orchestration, multimodal RAG (Docling, ColPali, Qdrant), predictive inventory, Distribution 360, and executive KPI dashboards; Ollama Qwen runs on the company server, with open-weight models fine-tuned for more accurate PHC SQL.",
+        "Built the HABITAI operations cockpit across four brands: read-only MCP agents, multimodal RAG, predictive inventory, and executive KPIs; local Ollama Qwen fine-tuned for more accurate PHC SQL.",
         "Scaled 80+ production workflows (n8n, Zoho Flow, Make.com) to ~22.5k n8n runs per week and ~4k Zoho Flow runs per month for ERP-CRM sync, operational alerts, and automated failure monitoring.",
-        "Founded and run the 55-project Innovation Hub (~465h/month saved, ~28-day average delivery), prioritizing and shipping internal automations across commercial, warehouse, accounting, and marketing (including carrier alerts, marketing Kanban sync, and order-to-CRM intake). I propose the tech spend across ESTORESRAINHA and HABITARMOS, cheaper or open-source first; the owners hold the budget and normally approve.",
+        "Founded and run the 55-project Innovation Hub: ~465h/month saved, ~28-day average delivery.",
+        "Propose the group's tech spend, open-source on Hetzner first (~€40k/year in SaaS licences avoided vs Salesforce-class CRM and workflow tools at public list; estimate Dec 2026); owners approve.",
         "I design and ship the production systems myself. I review junior developer and design work before release, and I coach ~40 people in sales, warehouse, and operations on the new workflows, measured by time saved rather than tool logins."
       ]
     },
@@ -92,7 +93,8 @@
       "period": "Jan 2026 · Present",
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "problem": "Multi-brand websites, containers, hosts, and 80+ workflows were monitored across separate tools, turning incident triage into manual log hunting.",
-      "built": "Docker Compose observability stack with Prometheus, Loki, Grafana Alloy, Alertmanager, a Python YAML-weighted risk engine, and a Next.js SSE dashboard.",
+      "built": "Docker Compose stack with Prometheus, Loki, Grafana Alloy, Python risk engine, and a Next.js SSE dashboard.",
+      "decision": "Explainable weighted score instead of a black-box anomaly model, so whoever is on call sees why a container is flagged.",
       "impact": [
         "Computes an explainable per-container risk score (0.0-1.0) across containers, hosts, and n8n workflows",
         "Routes live degradation and sync-failure alerts directly to Slack and Telegram",
@@ -113,10 +115,11 @@
       "period": "Jan 2026 · Present",
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "problem": "Operational data lived across ERP, CRM, logistics, and spreadsheets with no shared cockpit for owners or commercial teams.",
-      "built": "Multi-brand Next.js and FastAPI cockpit unifying governed ERP metrics, read-only MCP Q&A, multimodal technical RAG, Distribution 360, debt auditing, and predictive inventory.",
+      "built": "Next.js and FastAPI cockpit with governed ERP metrics, read-only MCP Q&A, multimodal RAG, and executive dashboards.",
+      "decision": "Agents are read-only over governed metrics from one catalog, so answers match the ERP instead of free-form SQL.",
       "impact": [
         "Read-only MCP orchestration over governed dbt marts so leadership queries live KPIs safely",
-        "Multimodal RAG pipeline (Docling, ColPali, Qdrant, BGE/Jina rerankers) for technical product consultation",
+        "Multimodal RAG for technical product consultation (Docling, ColPali, Qdrant)",
         "Distribution 360, debt investigator, and predictive inventory over ~7.1k active SKUs by unit of measure"
       ],
       "tech": [
@@ -134,9 +137,9 @@
       "period": "2025-2026",
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "problem": "Two companies ran on separate on-prem ERP databases and Excel—CRM, automation, and leadership had no single trusted view of revenue, debt, stock, or customers.",
-      "built": "Outbound-only Python incremental sync into PostgreSQL, dbt semantic marts (67 models, 114 tests), Metabase executive dashboards, and read-only MCP metric tools.",
+      "built": "Outbound-only Python sync to PostgreSQL, dbt marts (67 models, 114 tests), Metabase dashboards, read-only MCP metrics.",
+      "decision": "Outbound-only read replica instead of connecting AI and CRM to the on-prem ERP, so no agent or sync can ever write to billing data.",
       "impact": [
-        "5M+ rows across 46 allowlisted tables on a 15-minute incremental cadence (99.1% 7-day sync success)",
         "Single reconciled metrics catalog with daily ERP checks and a 49-question regression suite (validation in progress)",
         "Decoupled ~11.4k CRM customer migrations and executive BI from on-prem SQL Server"
       ],
@@ -166,10 +169,10 @@
       ],
       "image_alt": "Alygen CRM Leads Suite: scored companies, audits and pipeline value",
       "problem": "Manual B2B prospecting took ~2 hours per company for technical site checks, competitor research, and tailored Portuguese proposals.",
-      "built": "Open-source polyglot CRM (React, Node.js Express, Python FastAPI, PostgreSQL/pgvector, SQLite WAL failover) with 12+ Chromium audits, RandomForest scoring, and multi-channel dispatch.",
+      "built": "Open-source polyglot CRM (React, Node.js, FastAPI, PostgreSQL/pgvector) with Chromium audits and ML scoring.",
+      "decision": "Audits run in Chromium before any outreach, so every proposal is based on what the prospect's site actually shows.",
       "impact": [
-        "Closed €20k+ in freelance B2B work after prospecting and auditing 6,000+ SMBs",
-        "Scaled outreach from ~4 to ~200 leads/day with localized proposals generated in under 3 minutes",
+        "Localized proposals generated in under 3 minutes after automated site audits",
         "Backed by 65+ automated tests (Vitest, Pytest) and GitHub Actions CI"
       ],
       "tech": [
@@ -196,9 +199,9 @@
       ],
       "image_alt": "ZohoSync dashboard: Python backend and React frontend for ERP-to-CRM commercial intelligence",
       "problem": "Commercial leadership tracked a 500+ distributor network on disconnected spreadsheets instead of live ERP-backed objectives and stalled-deal signals.",
-      "built": "FastAPI and Redis incremental bridge syncing PHC SQL Server into Zoho Bigin EU with live rep KPIs, gap-to-target tracking, and geospatial distributor analytics.",
+      "built": "FastAPI and Redis incremental bridge from PHC SQL Server to Zoho Bigin EU with rep KPIs and distributor analytics.",
+      "decision": "Incremental sync with a Redis cache so reps see live targets without loading the production ERP.",
       "impact": [
-        "Synced 893 accounts, 2,405 contacts, and ~2k pipeline records for live commercial tracking",
         "Surfaces gap-to-target, stalled deals, and at-risk accounts across 500+ distributors",
         "Feeds HABITAI commercial coaching views and executive reporting"
       ],
@@ -218,9 +221,9 @@
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "link": "https://github.com/alyekseyenko/services-blinds",
       "problem": "Field installation and warehouse prep ran on WhatsApp, spreadsheets, and phone calls with no live visit state when customers called.",
-      "built": "Offline-first Next.js PWA with Dexie IndexedDB sync, transactional outbox, Twenty CRM GraphQL contract layer, PDF/XLSX measurements, CEO metrics, and HMAC customer rating portals.",
+      "built": "Offline-first Next.js PWA with Dexie sync, transactional outbox, Twenty CRM GraphQL, and PDF/XLSX measurements.",
+      "decision": "Offline-first with a transactional outbox because technicians work in dead zones; a 600-line file cap keeps it reviewable.",
       "impact": [
-        "In daily use by ~40 people across field, warehouse, dispatch, and management",
         "640+ automated tests and a cap of 600 lines per file, so the app stays reviewable",
         "Offline capture survives dead zones and reconciles cleanly to Twenty CRM without duplicate writes"
       ],
@@ -239,10 +242,9 @@
       "period": "2024 · Present",
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "problem": "Multi-brand quoting relied on manual PDF and spreadsheet lookup across 20+ suppliers—sales and technicians waited days while unit prices had to stay auditable.",
-      "built": "Modular FastAPI and React platform with per-supplier pricing plug-ins, Docling/Celery PDF ingestion, deterministic width×height pricing, and tool-only LLM line-item assistance.",
+      "built": "FastAPI and React with per-supplier pricing plug-ins, Docling/Celery PDF ingestion, and tool-only LLM assistance.",
+      "decision": "Prices come only from deterministic supplier tables; the LLM suggests line items through tools, so no quote can carry an invented price.",
       "impact": [
-        "124k+ deterministic pricing tiers across 20+ supplier catalogs with zero price hallucination",
-        "Used daily by ~40 people in sales and field teams",
         "Collapsed quote turnaround from days to minutes with frozen, auditable unit prices per proposal",
         "Writes proposals directly into Twenty CRM alongside measurements from the field PWA"
       ],
