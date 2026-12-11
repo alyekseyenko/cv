@@ -45,13 +45,13 @@
       "role": "AI & Automation Engineer · Digital Transformation Lead",
       "period": "Jan 2026 – Present",
       "bullets": [
-        "Moved leadership and CRM off on-prem SQL onto a governed PHC ERP read replica: 5M+ rows synced every 15 min at 99.1% success, dbt semantic marts, Metabase dashboards, and read-only MCP metric tools.",
+        "Gave both CEOs one governed view of the two companies' sales and results by moving leadership and CRM off on-prem SQL onto a PHC ERP read replica: 5M+ rows synced every 15 min at 99.1% success, dbt semantic marts, Metabase dashboards, and read-only MCP metric tools.",
         "Built the HABITAI operations cockpit across four brands (read-only MCP agents, multimodal RAG, predictive inventory, executive KPIs), routing light AI jobs to local Ollama/Qwen for cost and data privacy.",
         "Cut new-client setup in the CRM from ~5 minutes to ~30 seconds with AI capture in Twenty and Zoho Bigin: a photo or free text fills the record, notes and services for staff to confirm; the same AI surfaces account risks and answers natural-language questions.",
         "Founded the 55-project Innovation Hub (~465h/month saved, ~28-day delivery) and scaled 80+ production workflows (n8n, Zoho Flow, Make.com) to ~22.5k n8n runs per week for ERP-CRM sync, alerts, and failure monitoring.",
         "Own the group's tech roadmap and spend proposals, open-source on Hetzner first: ~€40k/year in SaaS licences avoided vs Salesforce-class CRM and workflow tools at public list prices (estimate, Dec 2026).",
         "Operate the ARKITEK and SKUBA WordPress/WooCommerce catalogs (15k+ monthly visits, quote forms into Zoho Bigin, uptime in Container Risk Radar) through my own MCP agent workflow with preview, approval and audit log.",
-        "Design and ship the production systems myself, review junior developer and design work before release, and coach the ~40 people in sales, warehouse and operations who use the tools, measured by time saved rather than logins."
+        "Design and ship the production systems myself and review junior developer and design work before release; onboard and coach the ~40 daily users in sales, warehouse and operations, and turn their feedback into a continuous loop of process, bug and UX fixes, measured by time saved rather than logins."
       ]
     },
     {
