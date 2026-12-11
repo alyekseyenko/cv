@@ -64,7 +64,10 @@ export type ArchiveItem = {
   id: string;
   title: string;
   note: string;
+  description?: string;
   link?: string;
+  image?: string;
+  images?: string[];
 };
 
 export type CvData = {

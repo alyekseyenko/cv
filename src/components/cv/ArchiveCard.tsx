@@ -1,0 +1,38 @@
+"use client";
+
+import type { ArchiveItem } from "@/lib/cv-types";
+import { ImageLightbox } from "@/components/cv/ImageLightbox";
+import { ExternalLink } from "lucide-react";
+
+export function ArchiveCard({ item }: { item: ArchiveItem }) {
+  const cover = item.image || item.images?.[0];
+  const gallery = item.images?.length ? item.images : cover ? [cover] : [];
+  return (
+    <article className="flex h-full flex-col overflow-hidden rounded-xl border border-border bg-card">
+      {cover ? (
+        <div className="relative aspect-[16/9] w-full border-b border-border bg-muted">
+          <ImageLightbox src={cover} sources={gallery} alt={item.title} />
+        </div>
+      ) : null}
+      <div className="flex flex-1 flex-col gap-2 p-4">
+        {item.link ? (
+          <a
+            href={item.link}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 text-sm font-medium hover:underline"
+          >
+            {item.title}
+            <ExternalLink className="size-3.5 opacity-50" aria-hidden />
+          </a>
+        ) : (
+          <h3 className="text-sm font-medium">{item.title}</h3>
+        )}
+        <p className="text-xs text-muted-foreground">{item.note}</p>
+        {item.description ? (
+          <p className="text-sm leading-relaxed text-foreground/85">{item.description}</p>
+        ) : null}
+      </div>
+    </article>
+  );
+}

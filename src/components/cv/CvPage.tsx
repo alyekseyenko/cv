@@ -7,7 +7,6 @@ import {
   Timeline,
   WorkList,
 } from "@/components/ds";
-import { ArchiveSection } from "@/components/cv/ArchiveSection";
 import { Certifications } from "@/components/cv/Certifications";
 import { HeroSection } from "@/components/cv/HeroSection";
 import { SiteNav } from "@/components/cv/SiteNav";
@@ -64,19 +63,6 @@ export function CvPage() {
             </Section>
           ) : null}
 
-          {(cv.archive_sites?.length || cv.archive_generative?.length) ? (
-            <Section
-              id="archive"
-              title="Archive"
-              subtitle="Older client sites and generative work. Not the production AI systems above — kept here so the web and Processing/p5.js trail is visible without crowding Selected systems."
-            >
-              <ArchiveSection
-                sites={cv.archive_sites ?? []}
-                generative={cv.archive_generative ?? []}
-              />
-            </Section>
-          ) : null}
-
           <Section id="skills" title="Technical stack">
             <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
               {skillEntries.map(([name, skills]) => (
@@ -85,7 +71,7 @@ export function CvPage() {
             </div>
           </Section>
 
-          <Section id="education" title="Education & credentials" className="pb-20">
+          <Section id="education" title="Education & credentials">
             <div className="grid gap-10 lg:grid-cols-2 lg:gap-12">
               <div>
                 <p className="text-section-title mb-4">Education</p>
@@ -122,6 +108,23 @@ export function CvPage() {
               </ul>
             </div>
           </Section>
+          <div className="pb-16 pt-4">
+            <a
+              href="/archive"
+              className="flex flex-col items-start gap-2 rounded-xl border border-border bg-card px-5 py-6 transition-colors hover:bg-muted/50 sm:flex-row sm:items-center sm:justify-between"
+            >
+              <div>
+                <p className="text-sm font-medium text-foreground">Archive</p>
+                <p className="mt-1 max-w-xl text-sm text-muted-foreground">
+                  Client sites (HabitArmos, Arkitek, Skuba, Rute, Category Week, Revigomes…) and
+                  generative work (p5.js, Processing, ComfyUI). Separate from the production systems above.
+                </p>
+              </div>
+              <span className="shrink-0 rounded-md bg-foreground px-4 py-2 text-sm font-medium text-background">
+                Open archive
+              </span>
+            </a>
+          </div>
         </Container>
       </main>
       <footer className="border-t border-border/60 py-8 text-center text-xs text-muted-foreground">
