@@ -1,6 +1,9 @@
+"use client";
+
 import type { Project } from "@/lib/cv-types";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { ImageLightbox } from "@/components/cv/ImageLightbox";
 import { ExternalLink } from "lucide-react";
 
 export function ProjectCard({ project }: { project: Project }) {
@@ -8,11 +11,9 @@ export function ProjectCard({ project }: { project: Project }) {
     <Card className="flex h-full flex-col overflow-hidden border border-border bg-card shadow-none ring-0 print-break-inside-avoid">
       {project.image ? (
         <div className="relative aspect-[16/9] w-full border-b border-border bg-muted">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
+          <ImageLightbox
             src={project.image}
             alt={project.image_alt || project.title}
-            className="size-full object-cover object-top"
           />
         </div>
       ) : null}

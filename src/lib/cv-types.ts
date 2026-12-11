@@ -47,6 +47,7 @@ export type Certification = {
   name: string;
   issuer: string;
   issued?: string;
+  image?: string;
 };
 
 export type Education = {

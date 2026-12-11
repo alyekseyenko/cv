@@ -1,4 +1,7 @@
+"use client";
+
 import type { OtherWork } from "@/lib/cv-types";
+import { ImageLightbox } from "@/components/cv/ImageLightbox";
 import { ExternalLink } from "lucide-react";
 
 export function WorkList({ items }: { items: OtherWork[] }) {
@@ -8,8 +11,7 @@ export function WorkList({ items }: { items: OtherWork[] }) {
         <li key={item.id} className="flex gap-4 px-5 py-4">
           {item.image ? (
             <div className="hidden h-16 w-28 shrink-0 overflow-hidden rounded-md border border-border sm:block">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={item.image} alt="" className="size-full object-cover object-top" />
+              <ImageLightbox src={item.image} alt={item.title} />
             </div>
           ) : null}
           <div className="min-w-0 flex-1">

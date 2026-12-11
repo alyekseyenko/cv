@@ -147,14 +147,16 @@ function buildSkillGroups(hardSkills) {
   return groups;
 }
 
-function curateCertifications(certs, allowlist) {
-  const allowed = new Set(allowlist);
+function curateCertifications(certs, allowlist, images = {}) {
+  const order = new Map(allowlist.map((name, i) => [name, i]));
   return (certs ?? [])
-    .filter((c) => allowed.has(c.name) && Boolean(c.issued))
+    .filter((c) => order.has(c.name) && Boolean(c.issued))
+    .sort((a, b) => (order.get(a.name) ?? 99) - (order.get(b.name) ?? 99))
     .map(({ name, issuer, issued }) => ({
       name,
       issuer,
       issued: String(issued).slice(0, 4),
+      image: images[name] || undefined,
     }));
 }
 
@@ -276,6 +278,7 @@ export function buildPublicCv(raw, baselinePath) {
     certifications: curateCertifications(
       raw.certifications,
       baseline.certification_allowlist,
+      baseline.certification_images,
     ),
   };
 }

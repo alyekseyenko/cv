@@ -7,6 +7,7 @@ import {
   Timeline,
   WorkList,
 } from "@/components/ds";
+import { Certifications } from "@/components/cv/Certifications";
 import { HeroSection } from "@/components/cv/HeroSection";
 import { SiteNav } from "@/components/cv/SiteNav";
 import { cv } from "@/lib/cv";
@@ -95,21 +96,7 @@ export function CvPage() {
               </div>
               <div>
                 <p className="text-section-title mb-4">Certifications</p>
-                <ul className="space-y-2 text-sm">
-                  {cv.certifications.map((cert) => (
-                    <li
-                      key={cert.name}
-                      className="break-inside-avoid text-foreground/85"
-                    >
-                      <span className="font-medium">{cert.name}</span>
-                      <span className="text-muted-foreground">
-                        {" "}
-                        · {cert.issuer}
-                        {cert.issued ? ` (${cert.issued})` : ""}
-                      </span>
-                    </li>
-                  ))}
-                </ul>
+                <Certifications items={cv.certifications} />
               </div>
             </div>
             <div className="mt-8">
