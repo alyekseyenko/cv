@@ -51,7 +51,7 @@
         "Founded the 55-project Innovation Hub (~465h/month saved, ~28-day delivery) and brought Kanban and Scrum to both companies' commercial, marketing and UX/design teams; as acting Scrum Master I cleared the blockers behind stalled projects.",
         "Own the group's tech roadmap and spend proposals, open-source on Hetzner first: ~€40k/year in SaaS licences avoided at public list prices (estimate, Dec 2026).",
         "Moved internal communication from email to a self-hosted Mattermost instead of paid Slack, and made it the team's control room: alerts from every system, human-in-the-loop approvals, customer replies, complaint tickets and quotes in one place.",
-        "Design and ship the systems myself, review junior developer and design work, and coach the ~40 daily users, turning their feedback into a continuous loop of process, bug and UX fixes."
+        "Design and ship the systems myself with coding agents under spec-driven development (specs and plans first, AGENTS.md rules per repo, tests as the gate), review junior developer and design work, and coach the ~40 daily users, turning their feedback into process, bug and UX fixes."
       ]
     },
     {
@@ -118,7 +118,7 @@
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "problem": "Operational data lived across ERP, CRM, logistics, and spreadsheets with no shared cockpit for owners or commercial teams.",
       "built": "Next.js and FastAPI cockpit with governed ERP metrics, read-only MCP Q&A, CRM AI in Twenty and Bigin for ~40 staff, multimodal RAG, and executive dashboards.",
-      "decision": "ERP stays read-only; staff confirm every CRM AI write with de-duplication and scoped API keys (create/read, no delete); light jobs stay on local Ollama/Qwen.",
+      "decision": "ERP stays read-only and staff confirm every CRM AI write; the platform is built spec-first (Spec Kit constitution, specs and plans) so coding agents work inside written rules.",
       "impact": [
         "Read-only MCP orchestration over governed dbt marts so leadership queries live KPIs safely",
         "CRM AI: a photo or free text becomes a confirmed client record in ~30 s instead of ~5 min, plus risk search and NL account Q&A",
