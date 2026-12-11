@@ -42,14 +42,14 @@
     "habitarmos_automation_portfolio"
   ],
   "featured_project_ids": [
+    "container_risk_radar_habitarmos",
     "phc_cloud_data_platform_elt",
-    "habitai_unified_platform",
+    "lfg_discord_bot",
+    "alygen_crm_b2b",
     "blinds_field_ops_pwa",
     "orcamentos_ia_platform",
-    "zohosync_habitarmos",
-    "container_risk_radar_habitarmos",
-    "alygen_crm_b2b",
-    "lfg_discord_bot"
+    "habitai_unified_platform",
+    "zohosync_habitarmos"
   ],
   "project_overlays": {
     "phc_cloud_data_platform_elt": {
@@ -382,7 +382,19 @@
     "Microsoft Generative AI Engineering",
     "Google IT Automation with Python",
     "Machine Learning",
+    "Generative AI Leader",
+    "Google Advanced Data Analytics",
     "Google Data Analytics",
-    "IBM AI Product Manager"
+    "Google UX Design",
+    "Google Digital Marketing & E-commerce",
+    "Search Engine Optimization (SEO)",
+    "SEO Masterclass: Beginner to Advanced Including AI SEO",
+    "AI-Powered Content Marketing and Strategy",
+    "Adobe Content Creator: Launching Your Creative Career",
+    "Fullstack Development",
+    "PMP Exam Prep Course (35 PDU / 35h)",
+    "IBM AI Product Manager",
+    "Google Project Management",
+    "English Communication for Tech Professionals"
   ]
 }

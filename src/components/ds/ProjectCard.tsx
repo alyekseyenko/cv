@@ -10,7 +10,7 @@ export function ProjectCard({ project }: { project: Project }) {
   return (
     <Card className="flex h-full flex-col overflow-hidden border border-border bg-card shadow-none ring-0 print-break-inside-avoid">
       {project.image ? (
-        <div className="relative aspect-[16/9] w-full border-b border-border bg-muted">
+        <div className="relative h-24 w-full border-b border-border bg-muted sm:h-28">
           <ImageLightbox
             src={project.image}
             sources={project.images?.length ? project.images : [project.image]}

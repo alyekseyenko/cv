@@ -16,18 +16,18 @@ export function HeroSection({
 
   return (
     <header id="top" className="pt-14 pb-8 sm:pt-20 sm:pb-10">
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,280px)_1fr] xl:grid-cols-[minmax(0,320px)_1fr_minmax(0,280px)] xl:items-start xl:gap-12">
+      <div className="grid gap-8 lg:grid-cols-[minmax(0,180px)_1fr] xl:grid-cols-[minmax(0,200px)_1fr_minmax(0,280px)] xl:items-start xl:gap-10">
         {photoSrc ? (
-          <div className="mx-auto w-full max-w-[280px] lg:mx-0 lg:max-w-none">
-            <div className="overflow-hidden rounded-3xl border border-border bg-muted/40">
+          <div className="mx-auto w-full max-w-[180px] lg:mx-0 lg:max-w-none">
+            <div className="overflow-hidden rounded-2xl border border-border bg-muted/40">
               <Image
                 src={photoSrc}
                 alt={info.name}
-                width={640}
-                height={800}
+                width={480}
+                height={600}
                 priority
-                sizes="(max-width: 1024px) 280px, 320px"
-                className="aspect-[4/5] w-full object-cover object-[center_18%] sm:max-h-[min(520px,58vh)]"
+                sizes="200px"
+                className="aspect-[4/5] max-h-56 w-full object-cover object-[center_18%] sm:max-h-64"
               />
             </div>
           </div>

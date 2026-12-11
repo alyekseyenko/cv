@@ -49,6 +49,7 @@ export type Certification = {
   name: string;
   issuer: string;
   issued?: string;
+  url?: string;
   image?: string;
 };
 

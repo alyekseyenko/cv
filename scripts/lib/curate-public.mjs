@@ -147,17 +147,26 @@ function buildSkillGroups(hardSkills) {
   return groups;
 }
 
+function credentialUrl(cert) {
+  const id = String(cert.credential_id ?? "").trim();
+  if (!/^[A-Z0-9]{10,16}$/.test(id)) return undefined;
+  return `https://www.coursera.org/account/accomplishments/verify/${id}`;
+}
+
 function curateCertifications(certs, allowlist, images = {}) {
-  const order = new Map(allowlist.map((name, i) => [name, i]));
+  const allowed = new Set(allowlist);
   return (certs ?? [])
-    .filter((c) => order.has(c.name) && Boolean(c.issued))
-    .sort((a, b) => (order.get(a.name) ?? 99) - (order.get(b.name) ?? 99))
-    .map(({ name, issuer, issued }) => ({
-      name,
-      issuer,
-      issued: String(issued).slice(0, 4),
-      image: images[name] || undefined,
-    }));
+    .filter((c) => allowed.has(c.name))
+    .map((c) => ({
+      name: c.name,
+      issuer: c.issuer,
+      issued: c.issued ? String(c.issued).slice(0, 4) : undefined,
+      url: credentialUrl(c),
+      image: images[c.name] || undefined,
+      _sort: c.issued ? String(c.issued) : "0000-00",
+    }))
+    .sort((a, b) => (a._sort < b._sort ? 1 : a._sort > b._sort ? -1 : 0))
+    .map(({ _sort, ...rest }) => rest);
 }
 
 function safePublicLink(rawProject, overlay) {

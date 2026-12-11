@@ -11,6 +11,23 @@ import { Certifications } from "@/components/cv/Certifications";
 import { HeroSection } from "@/components/cv/HeroSection";
 import { SiteNav } from "@/components/cv/SiteNav";
 import { cv } from "@/lib/cv";
+import type { Project } from "@/lib/cv-types";
+
+function startYear(period: string) {
+  const match = period.match(/20\d{2}/);
+  return match ? match[0] : "Earlier";
+}
+
+function groupProjects(projects: Project[]) {
+  const groups: [string, Project[]][] = [];
+  for (const project of projects) {
+    const year = startYear(project.period);
+    const last = groups.at(-1);
+    if (last && last[0] === year) last[1].push(project);
+    else groups.push([year, [project]]);
+  }
+  return groups;
+}
 
 export function CvPage() {
   const skillEntries = Object.entries(cv.skill_groups).filter(
@@ -44,11 +61,18 @@ export function CvPage() {
           <Section
             id="projects"
             title="Selected systems"
-            subtitle="Production platforms, data pipelines, and open-source tools I architected and operate."
+            subtitle="Newest first. Production platforms, data pipelines, and open-source tools I architected and operate."
           >
-            <div className="grid grid-cols-1 gap-4 md:grid-cols-2 md:items-start">
-              {cv.projects.map((project) => (
-                <ProjectCard key={project.id} project={project} />
+            <div className="space-y-10">
+              {groupProjects(cv.projects).map(([year, items]) => (
+                <div key={year}>
+                  <h3 className="mb-3 font-mono-data text-xs text-muted-foreground">{year}</h3>
+                  <div className="grid grid-cols-1 gap-4 md:grid-cols-2 md:items-start">
+                    {items.map((project) => (
+                      <ProjectCard key={project.id} project={project} />
+                    ))}
+                  </div>
+                </div>
               ))}
             </div>
           </Section>

@@ -87,6 +87,27 @@
   ],
   "projects": [
     {
+      "id": "container_risk_radar_habitarmos",
+      "title": "Container Risk Radar · Fleet Observability",
+      "period": "Jan 2026 · Present",
+      "company": "HABITARMOS / ESTORESRAINHA GROUP",
+      "problem": "Multi-brand websites, containers, hosts, and 80+ workflows were monitored across separate tools, turning incident triage into manual log hunting.",
+      "built": "Docker Compose observability stack with Prometheus, Loki, Grafana Alloy, Alertmanager, a Python YAML-weighted risk engine, and a Next.js SSE dashboard.",
+      "impact": [
+        "Computes an explainable per-container risk score (0.0-1.0) across containers, hosts, and n8n workflows",
+        "Routes live degradation and sync-failure alerts directly to Slack and Telegram",
+        "Replaced manual multi-tool checks with one operational view for early failure detection"
+      ],
+      "tech": [
+        "Prometheus",
+        "Grafana",
+        "Loki",
+        "Python",
+        "Next.js",
+        "Docker Compose"
+      ]
+    },
+    {
       "id": "phc_cloud_data_platform_elt",
       "title": "PHC ERP · Cloud Read Replica & Semantic Layer",
       "period": "2025-2026",
@@ -109,24 +130,56 @@
       ]
     },
     {
-      "id": "habitai_unified_platform",
-      "title": "HABITAI · Unified Operations Cockpit",
-      "period": "2023 · Present",
-      "company": "HABITARMOS / ESTORESRAINHA GROUP",
-      "problem": "Operational data lived across ERP, CRM, logistics, and spreadsheets with no shared cockpit for owners or commercial teams.",
-      "built": "Multi-brand Next.js and FastAPI cockpit unifying governed ERP metrics, read-only MCP Q&A, multimodal technical RAG, Distribution 360, debt auditing, and predictive inventory.",
+      "id": "lfg_discord_bot",
+      "title": "LFG Valorant · Discord Community Platform",
+      "period": "Oct 2025 · Present",
+      "company": "Independent / Portfolio (community ops)",
+      "link": "https://github.com/alyekseyenko/lfgbot",
+      "problem": "Portugal's largest Valorant LFG guild (~13k members) coordinated matches via manual chat codes that broke down at peak load.",
+      "built": "Open-source Discord bot, FastAPI backend, PostgreSQL lobby state machine, gamification layer, and React OAuth PWA with GDPR self-erasure.",
       "impact": [
-        "Read-only MCP orchestration over governed dbt marts so leadership queries live KPIs safely",
-        "Multimodal RAG pipeline (Docling, ColPali, Qdrant, BGE/Jina rerankers) for technical product consultation",
-        "Distribution 360, debt investigator, and predictive inventory over ~7.1k active SKUs by unit of measure"
+        "4,186 structured LFG requests created per week in production (~13k members, ~11.9k peak online)",
+        "380k+ lifetime LFG requests tracked with ~+35% higher channel activity after migration",
+        "Containerized with Docker Compose and automated CI (pytest, ruff, mypy)"
       ],
       "tech": [
-        "Next.js",
-        "FastAPI",
         "Python",
-        "MCP",
-        "Docling",
-        "Qdrant"
+        "FastAPI",
+        "PostgreSQL",
+        "React",
+        "Docker Compose",
+        "OAuth2"
+      ]
+    },
+    {
+      "id": "alygen_crm_b2b",
+      "title": "Alygen CRM · B2B Audit & Outreach Engine",
+      "period": "Jan 2025 · Present",
+      "company": "ALYGEN (freelance B2B practice)",
+      "link": "https://github.com/alyekseyenko/alygen",
+      "image": "/projects/alygen-crm.png",
+      "images": [
+        "/projects/alygen-crm.png",
+        "/projects/alygen-funnel.png",
+        "/projects/alygen-audit.png",
+        "/projects/alygen-drawer.png",
+        "/projects/alygen-automations.png"
+      ],
+      "image_alt": "Alygen CRM Leads Suite: scored companies, audits and pipeline value",
+      "problem": "Manual B2B prospecting took ~2 hours per company for technical site checks, competitor research, and tailored Portuguese proposals.",
+      "built": "Open-source polyglot CRM (React, Node.js Express, Python FastAPI, PostgreSQL/pgvector, SQLite WAL failover) with 12+ Chromium audits, RandomForest scoring, and multi-channel dispatch.",
+      "impact": [
+        "Closed €20k+ in freelance B2B work after prospecting and auditing 6,000+ SMBs",
+        "Scaled outreach from ~4 to ~200 leads/day with localized proposals generated in under 3 minutes",
+        "Backed by 65+ automated tests (Vitest, Pytest) and GitHub Actions CI"
+      ],
+      "tech": [
+        "React",
+        "Node.js",
+        "FastAPI",
+        "PostgreSQL",
+        "pgvector",
+        "n8n"
       ]
     },
     {
@@ -173,6 +226,27 @@
       ]
     },
     {
+      "id": "habitai_unified_platform",
+      "title": "HABITAI · Unified Operations Cockpit",
+      "period": "2023 · Present",
+      "company": "HABITARMOS / ESTORESRAINHA GROUP",
+      "problem": "Operational data lived across ERP, CRM, logistics, and spreadsheets with no shared cockpit for owners or commercial teams.",
+      "built": "Multi-brand Next.js and FastAPI cockpit unifying governed ERP metrics, read-only MCP Q&A, multimodal technical RAG, Distribution 360, debt auditing, and predictive inventory.",
+      "impact": [
+        "Read-only MCP orchestration over governed dbt marts so leadership queries live KPIs safely",
+        "Multimodal RAG pipeline (Docling, ColPali, Qdrant, BGE/Jina rerankers) for technical product consultation",
+        "Distribution 360, debt investigator, and predictive inventory over ~7.1k active SKUs by unit of measure"
+      ],
+      "tech": [
+        "Next.js",
+        "FastAPI",
+        "Python",
+        "MCP",
+        "Docling",
+        "Qdrant"
+      ]
+    },
+    {
       "id": "zohosync_habitarmos",
       "title": "ZohoSync · ERP-to-CRM Commercial Intelligence",
       "period": "2023 · Present",
@@ -200,80 +274,6 @@
         "PHC ERP",
         "Next.js",
         "Python"
-      ]
-    },
-    {
-      "id": "container_risk_radar_habitarmos",
-      "title": "Container Risk Radar · Fleet Observability",
-      "period": "Jan 2026 · Present",
-      "company": "HABITARMOS / ESTORESRAINHA GROUP",
-      "problem": "Multi-brand websites, containers, hosts, and 80+ workflows were monitored across separate tools, turning incident triage into manual log hunting.",
-      "built": "Docker Compose observability stack with Prometheus, Loki, Grafana Alloy, Alertmanager, a Python YAML-weighted risk engine, and a Next.js SSE dashboard.",
-      "impact": [
-        "Computes an explainable per-container risk score (0.0-1.0) across containers, hosts, and n8n workflows",
-        "Routes live degradation and sync-failure alerts directly to Slack and Telegram",
-        "Replaced manual multi-tool checks with one operational view for early failure detection"
-      ],
-      "tech": [
-        "Prometheus",
-        "Grafana",
-        "Loki",
-        "Python",
-        "Next.js",
-        "Docker Compose"
-      ]
-    },
-    {
-      "id": "alygen_crm_b2b",
-      "title": "Alygen CRM · B2B Audit & Outreach Engine",
-      "period": "Jan 2025 · Present",
-      "company": "ALYGEN (freelance B2B practice)",
-      "link": "https://github.com/alyekseyenko/alygen",
-      "image": "/projects/alygen-crm.png",
-      "images": [
-        "/projects/alygen-crm.png",
-        "/projects/alygen-funnel.png",
-        "/projects/alygen-audit.png",
-        "/projects/alygen-drawer.png",
-        "/projects/alygen-automations.png"
-      ],
-      "image_alt": "Alygen CRM Leads Suite: scored companies, audits and pipeline value",
-      "problem": "Manual B2B prospecting took ~2 hours per company for technical site checks, competitor research, and tailored Portuguese proposals.",
-      "built": "Open-source polyglot CRM (React, Node.js Express, Python FastAPI, PostgreSQL/pgvector, SQLite WAL failover) with 12+ Chromium audits, RandomForest scoring, and multi-channel dispatch.",
-      "impact": [
-        "Closed €20k+ in freelance B2B work after prospecting and auditing 6,000+ SMBs",
-        "Scaled outreach from ~4 to ~200 leads/day with localized proposals generated in under 3 minutes",
-        "Backed by 65+ automated tests (Vitest, Pytest) and GitHub Actions CI"
-      ],
-      "tech": [
-        "React",
-        "Node.js",
-        "FastAPI",
-        "PostgreSQL",
-        "pgvector",
-        "n8n"
-      ]
-    },
-    {
-      "id": "lfg_discord_bot",
-      "title": "LFG Valorant · Discord Community Platform",
-      "period": "Oct 2025 · Present",
-      "company": "Independent / Portfolio (community ops)",
-      "link": "https://github.com/alyekseyenko/lfgbot",
-      "problem": "Portugal's largest Valorant LFG guild (~13k members) coordinated matches via manual chat codes that broke down at peak load.",
-      "built": "Open-source Discord bot, FastAPI backend, PostgreSQL lobby state machine, gamification layer, and React OAuth PWA with GDPR self-erasure.",
-      "impact": [
-        "4,186 structured LFG requests created per week in production (~13k members, ~11.9k peak online)",
-        "380k+ lifetime LFG requests tracked with ~+35% higher channel activity after migration",
-        "Containerized with Docker Compose and automated CI (pytest, ruff, mypy)"
-      ],
-      "tech": [
-        "Python",
-        "FastAPI",
-        "PostgreSQL",
-        "React",
-        "Docker Compose",
-        "OAuth2"
       ]
     }
   ],
@@ -511,35 +511,107 @@
   ],
   "certifications": [
     {
+      "name": "Microsoft Generative AI Engineering",
+      "issuer": "Microsoft",
+      "issued": "2026",
+      "url": "https://www.coursera.org/account/accomplishments/verify/DY8V2U7C4YC4"
+    },
+    {
+      "name": "Google IT Automation with Python",
+      "issuer": "Google",
+      "issued": "2026",
+      "url": "https://www.coursera.org/account/accomplishments/verify/6MWDOUY9JBN1"
+    },
+    {
       "name": "Professional Scrum Master I (PSM I)",
       "issuer": "Scrum.org",
       "issued": "2026",
       "image": "/projects/psm-i.webp"
     },
     {
-      "name": "Microsoft Generative AI Engineering",
-      "issuer": "Microsoft",
-      "issued": "2026"
-    },
-    {
-      "name": "Google IT Automation with Python",
-      "issuer": "Google",
-      "issued": "2026"
-    },
-    {
       "name": "Machine Learning",
       "issuer": "DeepLearning.AI",
-      "issued": "2026"
+      "issued": "2026",
+      "url": "https://www.coursera.org/account/accomplishments/verify/VYO26WQBYLLS"
+    },
+    {
+      "name": "Google Digital Marketing & E-commerce",
+      "issuer": "Google",
+      "issued": "2025",
+      "url": "https://www.coursera.org/account/accomplishments/verify/OPWZF0JR4LI4"
+    },
+    {
+      "name": "PMP Exam Prep Course (35 PDU / 35h)",
+      "issuer": "TIA Education",
+      "issued": "2025"
+    },
+    {
+      "name": "Search Engine Optimization (SEO)",
+      "issuer": "University of California, Davis",
+      "issued": "2025",
+      "url": "https://www.coursera.org/account/accomplishments/verify/CXLF09XAY7XC"
+    },
+    {
+      "name": "Fullstack Development",
+      "issuer": "United Latino Students Association",
+      "issued": "2025",
+      "url": "https://www.coursera.org/account/accomplishments/verify/H7AIO8L1508N"
+    },
+    {
+      "name": "SEO Masterclass: Beginner to Advanced Including AI SEO",
+      "issuer": "Alex Genadinik",
+      "issued": "2025",
+      "url": "https://www.coursera.org/account/accomplishments/verify/BNCZQ23R6FMT"
+    },
+    {
+      "name": "Google UX Design",
+      "issuer": "Google",
+      "issued": "2025",
+      "url": "https://www.coursera.org/account/accomplishments/verify/X3UAFUW0SE13"
+    },
+    {
+      "name": "AI-Powered Content Marketing and Strategy",
+      "issuer": "Adobe",
+      "issued": "2025"
     },
     {
       "name": "Google Data Analytics",
       "issuer": "Google",
-      "issued": "2025"
+      "issued": "2025",
+      "url": "https://www.coursera.org/account/accomplishments/verify/PJH1QHH4LNEH"
+    },
+    {
+      "name": "Adobe Content Creator: Launching Your Creative Career",
+      "issuer": "Adobe",
+      "issued": "2025",
+      "url": "https://www.coursera.org/account/accomplishments/verify/8OPQ72ETCEOY"
     },
     {
       "name": "IBM AI Product Manager",
       "issuer": "IBM",
-      "issued": "2025"
+      "issued": "2025",
+      "url": "https://www.coursera.org/account/accomplishments/verify/1QBOR80C182E"
+    },
+    {
+      "name": "English Communication for Tech Professionals",
+      "issuer": "Arizona State University",
+      "issued": "2024",
+      "url": "https://www.coursera.org/account/accomplishments/verify/2AE8A541NFG4"
+    },
+    {
+      "name": "Generative AI Leader",
+      "issuer": "Google Cloud",
+      "url": "https://www.coursera.org/account/accomplishments/verify/VW6KM7YWY1OT"
+    },
+    {
+      "name": "Google Advanced Data Analytics",
+      "issuer": "Google",
+      "url": "https://www.coursera.org/account/accomplishments/verify/T95U1EXCHTHQ"
+    },
+    {
+      "name": "Google Project Management",
+      "issuer": "Google",
+      "url": "https://www.coursera.org/account/accomplishments/verify/4PJL24V5WC3R"
     }
   ]
 }
