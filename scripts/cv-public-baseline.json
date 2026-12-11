@@ -220,7 +220,7 @@
       "id": "asuaessencia",
       "title": "asuaessencia.com",
       "note": "2025 · WooCommerce · Stripe + Moloni",
-      "description": "WordPress and WooCommerce shop for a perfume and cosmetics brand. The portfolio lists Moloni invoicing, IfthenPay and MB WAY.",
+      "description": "Shop I still run for a perfume and cosmetics brand. Built with Stripe, Moloni, IfthenPay and MB WAY.",
       "link": "https://asuaessencia.com",
       "image": "/archive/ohio/criacao-de-loja-online-wordpress-0.webp",
       "images": [
@@ -230,12 +230,6 @@
         "/archive/ohio/criacao-de-loja-online-wordpress-3.webp"
       ],
       "tech": [
-        "WordPress",
-        "PHP",
-        "MySQL",
-        "JavaScript",
-        "CSS",
-        "HTML",
         "WooCommerce",
         "Stripe",
         "Moloni",
@@ -257,10 +251,7 @@
       ],
       "tech": [
         "WooCommerce",
-        "PHP",
-        "JavaScript",
-        "CSS",
-        "MySQL"
+        "PHP"
       ],
       "date": "2025-11-24"
     },
@@ -278,12 +269,7 @@
         "/archive/ohio/website-revigomes-empresa-de-construcao-3.jpg"
       ],
       "tech": [
-        "WordPress",
-        "PHP",
-        "MySQL",
-        "JavaScript",
-        "CSS",
-        "HTML"
+        "WordPress"
       ],
       "date": "2025-09-19"
     },
@@ -300,12 +286,7 @@
         "/archive/ohio/websites-para-restaurantes-verite-3.jpg"
       ],
       "tech": [
-        "WordPress",
-        "PHP",
-        "MySQL",
-        "JavaScript",
-        "CSS",
-        "HTML"
+        "WordPress"
       ],
       "date": "2024-11-28"
     },
@@ -313,7 +294,7 @@
       "id": "skuba",
       "title": "skuba.com.pt",
       "note": "2024 · vinyl catalog · WordPress",
-      "description": "WooCommerce catalog for SKUBA flooring: hundreds of items, a material calculator, and forms sent to Zoho Bigin.",
+      "description": "Catalog of hundreds of SKUBA floors, with a material calculator and quote forms sent to Zoho Bigin.",
       "link": "https://skuba.com.pt",
       "image": "/archive/ohio/digital-catalog-crm-automation-0.jpg",
       "images": [
@@ -323,14 +304,9 @@
         "/archive/ohio/digital-catalog-crm-automation-3.jpg"
       ],
       "tech": [
-        "WordPress",
-        "PHP",
-        "MySQL",
-        "JavaScript",
-        "CSS",
-        "HTML",
         "WooCommerce",
-        "Zoho Bigin"
+        "Zoho Bigin",
+        "Calculator"
       ],
       "date": "2024-06-25"
     },
@@ -347,12 +323,7 @@
         "/archive/ohio/category-week-prefab-houses-platform-2.png"
       ],
       "tech": [
-        "WordPress",
-        "PHP",
-        "MySQL",
-        "JavaScript",
-        "CSS",
-        "HTML"
+        "WordPress"
       ],
       "date": "2024-05-29"
     },
@@ -360,7 +331,7 @@
       "id": "arkitek",
       "title": "arkitek.pt",
       "note": "2024 · flooring catalog · WordPress",
-      "description": "WordPress catalog for ARKITEK flooring, with PHP, JavaScript and CSS, a square-meter calculator, 3ds Max room renders, and AI product images.",
+      "description": "Flooring catalog with a square-meter calculator, 3ds Max room renders and AI product images. With SKUBA, 15k+ combined monthly visits.",
       "link": "https://arkitek.pt",
       "image": "/archive/ohio/arkitek-modern-floor-store-0.jpg",
       "images": [
@@ -371,12 +342,8 @@
       ],
       "tech": [
         "WordPress",
-        "PHP",
-        "MySQL",
-        "JavaScript",
-        "CSS",
-        "HTML",
-        "3ds Max"
+        "3ds Max",
+        "Calculator"
       ],
       "date": "2024-01-22"
     },
@@ -384,7 +351,7 @@
       "id": "oseuplanob",
       "title": "oseuplanob.com",
       "note": "2023 · lead engine · WordPress",
-      "description": "Landing page for Chogan Group consultants in Portugal, built to turn visits into sign-ups.",
+      "description": "Lead site for Chogan consultants in Portugal. Inbound went from about 2 leads a week to about 5-10 a day.",
       "link": "https://oseuplanob.com",
       "image": "/archive/ohio/o-seu-plano-b-0.jpg",
       "images": [
@@ -394,11 +361,7 @@
       ],
       "tech": [
         "WordPress",
-        "PHP",
-        "MySQL",
-        "JavaScript",
-        "CSS",
-        "HTML"
+        "SEO"
       ],
       "date": "2023-09-18"
     },
@@ -415,12 +378,7 @@
         "/archive/ohio/rhp-modern-portfolio-web-design-2023-3.jpg"
       ],
       "tech": [
-        "WordPress",
-        "PHP",
-        "MySQL",
-        "JavaScript",
-        "CSS",
-        "HTML"
+        "WordPress"
       ],
       "link": "https://ruihortapereira.com/",
       "date": "2023-05-22"
@@ -429,7 +387,7 @@
       "id": "estoresrainha",
       "title": "estoresrainha.com",
       "note": "2022 · blinds & awnings · HTML/CSS",
-      "description": "Site for a blinds, awnings and pergolas company, with a product catalog and quote requests.",
+      "description": "Service site for blinds, awnings and pergolas, shipped from nothing, with a catalog and quote requests.",
       "link": "https://estoresrainha.com",
       "image": "/archive/ohio/blinds-awnings-industrial-catalog-0.jpg",
       "images": [
@@ -450,7 +408,7 @@
       "id": "habitarmos",
       "title": "habitarmos.com",
       "note": "2022 · group corporate · HTML/CSS",
-      "description": "Site for HABITARMOS flooring, with a material catalog and quote requests.",
+      "description": "Corporate site for the flooring group, shipped from nothing, with a material catalog and quote requests.",
       "link": "https://habitarmos.com",
       "image": "/archive/ohio/custom-flooring-catalog-html5-0.jpg",
       "images": [
@@ -482,11 +440,7 @@
       ],
       "tech": [
         "WordPress",
-        "PHP",
-        "MySQL",
-        "JavaScript",
-        "CSS",
-        "HTML"
+        "SEO"
       ],
       "date": "2022-05-23"
     }
@@ -496,10 +450,9 @@
       "id": "echoes",
       "title": "Indomitable Echoes",
       "note": "2026 · PCD Coimbra",
-      "description": "Interactive piece for PCD Coimbra 2026. p5.js draws poems by Antero de Quental in real time, with natural language processing and computer vision. Submissions go through MongoDB.",
+      "description": "Shown at PCD Coimbra 2026. Draws poems by Antero de Quental in real time.",
       "tech": [
         "p5.js",
-        "JavaScript",
         "NLP",
         "Computer vision",
         "MongoDB"
@@ -521,8 +474,7 @@
       "description": "Generative typography. Each letter takes its colors from a national flag.",
       "tech": [
         "Processing",
-        "p5.js",
-        "JavaScript"
+        "p5.js"
       ],
       "image": "/archive/ohio/m0nk-tipografia-generativa-bandeiras-1.png",
       "images": [
@@ -536,10 +488,9 @@
       "id": "facilita",
       "title": "FACILITA",
       "note": "2025 · PCD Porto",
-      "description": "Generative images and glitch text, a different frame on each run. Shown at PCD Porto 2025.",
+      "description": "Interactive generative piece shown at PCD Porto 2025. Each run draws a different frame.",
       "tech": [
-        "p5.js",
-        "JavaScript"
+        "p5.js"
       ],
       "image": "/archive/ohio/facilita-arte-generativa-interatividade-digital-1.jpg",
       "images": [
@@ -548,7 +499,7 @@
         "/archive/ohio/facilita-arte-generativa-interatividade-digital-3.jpg"
       ],
       "link": "https://pcd.fba.up.pt/2025/",
-      "date": "2024-11-25"
+      "date": "2025-11-25"
     },
     {
       "id": "humanity",
@@ -556,8 +507,7 @@
       "note": "2024 · PCD Porto",
       "description": "Shown at PCD Porto 2024. The poster is drawn from every country, using color, area and population.",
       "tech": [
-        "p5.js",
-        "JavaScript"
+        "p5.js"
       ],
       "image": "/archive/ohio/generative-coding-art-humanity-2024-0.jpg",
       "images": [
@@ -576,8 +526,7 @@
       "description": "3D crystalline lettering. The brief was futuristic letters that stay readable.",
       "tech": [
         "Cinema 4D",
-        "Redshift",
-        "Photoshop"
+        "Redshift"
       ],
       "image": "/archive/ohio/charm-of-freya-tipografia-3d-cristalina-0.jpg",
       "images": [
@@ -595,9 +544,7 @@
       "note": "2023 · generative series",
       "description": "Generative lines and colors. Refreshing the page draws a new image.",
       "tech": [
-        "p5.js",
-        "JavaScript",
-        "Photoshop"
+        "p5.js"
       ],
       "image": "/archive/ohio/bjorn-generative-art-p5js-0.jpg",
       "images": [
@@ -614,9 +561,7 @@
       "note": "2022 · generative series",
       "description": "Hypotrochoid drawings. A click on the canvas pauses the animation.",
       "tech": [
-        "p5.js",
-        "JavaScript",
-        "Photoshop"
+        "p5.js"
       ],
       "image": "/archive/ohio/nightfall-p5js-generative-art-0.jpg",
       "images": [
@@ -633,8 +578,7 @@
       "note": "2022 · generative series",
       "description": "Generative images in p5.js. The portfolio page presents the series as an NFT collection.",
       "tech": [
-        "p5.js",
-        "JavaScript"
+        "p5.js"
       ],
       "image": "/archive/ohio/ce-p5js-generative-art-nft-0.png",
       "images": [
@@ -652,9 +596,7 @@
       "description": "Shader study made for exhibition in museums and black boxes.",
       "tech": [
         "p5.js",
-        "JavaScript",
-        "Shaders",
-        "Photoshop"
+        "Shaders"
       ],
       "image": "/archive/ohio/phantom-shader-p5js-0.jpg",
       "images": [

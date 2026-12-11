@@ -6,26 +6,38 @@ import type { ArchiveItem } from "@/lib/cv-types";
 import type { Metadata } from "next";
 import Link from "next/link";
 
-function byYear(items: ArchiveItem[]) {
-  const sorted = [...items].sort((a, b) => (b.date ?? "").localeCompare(a.date ?? ""));
-  const groups: [string, ArchiveItem[]][] = [];
-  for (const item of sorted) {
-    const year = (item.date ?? item.note).match(/20\d{2}/)?.[0] ?? "Earlier";
-    const last = groups.at(-1);
-    if (last && last[0] === year) last[1].push(item);
-    else groups.push([year, [item]]);
-  }
-  return groups;
+const FEATURED_WEB = [
+  "asuaessencia",
+  "skuba",
+  "arkitek",
+  "oseuplanob",
+  "estoresrainha",
+  "habitarmos",
+];
+const FEATURED_GEN = ["echoes", "facilita", "humanity"];
+
+function byDate(items: ArchiveItem[]) {
+  return [...items].sort((a, b) => (b.date ?? "").localeCompare(a.date ?? ""));
+}
+
+function pick(items: ArchiveItem[], ids: string[]) {
+  const allowed = new Set(ids);
+  return byDate(items.filter((item) => allowed.has(item.id)));
 }
 
 export const metadata: Metadata = {
   title: "Archive · Vadym Alyekseyenko",
   description:
-    "Client websites, catalogs, and generative p5.js / Processing work kept off the main CV.",
+    "Sites designed and shipped end to end, and generative work shown at Processing Community Day.",
 };
 
 export default function ArchivePage() {
-  const groups = byYear([...(cv.archive_sites ?? []), ...(cv.archive_generative ?? [])]);
+  const all = [...(cv.archive_sites ?? []), ...(cv.archive_generative ?? [])];
+  const web = pick(all, FEATURED_WEB);
+  const shows = pick(all, FEATURED_GEN);
+  const shown = new Set([...FEATURED_WEB, ...FEATURED_GEN]);
+  const more = byDate(all.filter((item) => !shown.has(item.id)));
+
   return (
     <>
       <SiteNav variant="archive" />
@@ -34,30 +46,48 @@ export default function ArchivePage() {
           <header className="pt-16 pb-8 sm:pt-20">
             <p className="text-section-title">Archive</p>
             <h1 className="font-heading mt-2 text-3xl text-foreground sm:text-4xl">
-              Web, catalogs, generative code
+              Sites and exhibitions
             </h1>
             <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
-              Newest first, one list. Copy and tools come from the Ohio portfolio fields.
-              The main CV stays on production AI, data, and field systems.
+              Work the main CV does not carry: sites I designed and shipped, and generative
+              pieces shown at Processing Community Day.
             </p>
           </header>
 
-          {groups.map(([year, items], index) => (
-            <section
-              key={year}
-              className={index === groups.length - 1 ? "pb-20" : "pb-12"}
-              aria-labelledby={`archive-${year}`}
-            >
-              <h2 id={`archive-${year}`} className="text-section-title mb-4">
-                {year}
-              </h2>
-              <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-                {items.map((item) => (
+          <section className="pb-12" aria-labelledby="archive-web">
+            <h2 id="archive-web" className="text-section-title mb-4">
+              Web and e-commerce
+            </h2>
+            <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+              {web.map((item) => (
+                <ArchiveCard key={item.id} item={item} />
+              ))}
+            </div>
+          </section>
+
+          <section className="pb-12" aria-labelledby="archive-shows">
+            <h2 id="archive-shows" className="text-section-title mb-4">
+              Generative work and exhibitions
+            </h2>
+            <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+              {shows.map((item) => (
+                <ArchiveCard key={item.id} item={item} />
+              ))}
+            </div>
+          </section>
+
+          {more.length ? (
+            <details className="pb-20">
+              <summary className="cursor-pointer text-sm font-medium text-foreground">
+                See {more.length} more
+              </summary>
+              <div className="mt-4 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+                {more.map((item) => (
                   <ArchiveCard key={item.id} item={item} />
                 ))}
               </div>
-            </section>
-          ))}
+            </details>
+          ) : null}
         </Container>
       </main>
       <footer className="border-t border-border/60 py-8 text-center text-xs text-muted-foreground">
