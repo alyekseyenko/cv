@@ -2,8 +2,21 @@ import { ArchiveCard } from "@/components/cv/ArchiveCard";
 import { SiteNav } from "@/components/cv/SiteNav";
 import { Container } from "@/components/ds";
 import { cv } from "@/lib/cv";
+import type { ArchiveItem } from "@/lib/cv-types";
 import type { Metadata } from "next";
 import Link from "next/link";
+
+function byYear(items: ArchiveItem[]) {
+  const sorted = [...items].sort((a, b) => (b.date ?? "").localeCompare(a.date ?? ""));
+  const groups: [string, ArchiveItem[]][] = [];
+  for (const item of sorted) {
+    const year = (item.date ?? item.note).match(/20\d{2}/)?.[0] ?? "Earlier";
+    const last = groups.at(-1);
+    if (last && last[0] === year) last[1].push(item);
+    else groups.push([year, [item]]);
+  }
+  return groups;
+}
 
 export const metadata: Metadata = {
   title: "Archive · Vadym Alyekseyenko",
@@ -12,8 +25,7 @@ export const metadata: Metadata = {
 };
 
 export default function ArchivePage() {
-  const sites = cv.archive_sites ?? [];
-  const generative = cv.archive_generative ?? [];
+  const groups = byYear([...(cv.archive_sites ?? []), ...(cv.archive_generative ?? [])]);
   return (
     <>
       <SiteNav variant="archive" />
@@ -25,36 +37,27 @@ export default function ArchivePage() {
               Web, catalogs, generative code
             </h1>
             <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
-              Newest first. Each card is the impact and the stack. The main CV stays on
-              production AI, data, and field systems.
+              Newest first, one list. Copy and tools come from the Ohio portfolio fields.
+              The main CV stays on production AI, data, and field systems.
             </p>
           </header>
 
-          {sites.length ? (
-            <section className="pb-12" aria-labelledby="archive-sites">
-              <h2 id="archive-sites" className="text-section-title mb-4">
-                Sites & catalogs
+          {groups.map(([year, items], index) => (
+            <section
+              key={year}
+              className={index === groups.length - 1 ? "pb-20" : "pb-12"}
+              aria-labelledby={`archive-${year}`}
+            >
+              <h2 id={`archive-${year}`} className="text-section-title mb-4">
+                {year}
               </h2>
               <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-                {sites.map((item) => (
+                {items.map((item) => (
                   <ArchiveCard key={item.id} item={item} />
                 ))}
               </div>
             </section>
-          ) : null}
-
-          {generative.length ? (
-            <section className="pb-20" aria-labelledby="archive-gen">
-              <h2 id="archive-gen" className="text-section-title mb-4">
-                Generative code
-              </h2>
-              <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-                {generative.map((item) => (
-                  <ArchiveCard key={item.id} item={item} />
-                ))}
-              </div>
-            </section>
-          ) : null}
+          ))}
         </Container>
       </main>
       <footer className="border-t border-border/60 py-8 text-center text-xs text-muted-foreground">

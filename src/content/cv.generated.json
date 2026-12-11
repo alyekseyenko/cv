@@ -317,7 +317,8 @@
         "Moloni",
         "IfthenPay",
         "MB WAY"
-      ]
+      ],
+      "date": "2025-12-07"
     },
     {
       "id": "gift-manager",
@@ -332,8 +333,10 @@
       ],
       "tech": [
         "WooCommerce",
-        "Coupons"
-      ]
+        "Coupons",
+        "Referrals"
+      ],
+      "date": "2025-11-24"
     },
     {
       "id": "revigomes-pt",
@@ -349,8 +352,10 @@
         "/archive/ohio/website-revigomes-empresa-de-construcao-3.jpg"
       ],
       "tech": [
-        "WordPress"
-      ]
+        "WordPress",
+        "UI/UX"
+      ],
+      "date": "2025-09-19"
     },
     {
       "id": "verite",
@@ -365,14 +370,16 @@
         "/archive/ohio/websites-para-restaurantes-verite-3.jpg"
       ],
       "tech": [
-        "WordPress"
-      ]
+        "WordPress",
+        "UI/UX"
+      ],
+      "date": "2024-11-28"
     },
     {
       "id": "skuba",
       "title": "skuba.com.pt",
       "note": "2024 · vinyl catalog · WordPress",
-      "description": "Digital catalog for the SKUBA flooring brand, organizing hundreds of items so visitors can send inquiries.",
+      "description": "Digital catalog for the SKUBA flooring brand: hundreds of items, material calculators, and a link into Zoho CRM so visits become inquiries.",
       "link": "https://skuba.com.pt",
       "image": "/archive/ohio/digital-catalog-crm-automation-0.jpg",
       "images": [
@@ -383,8 +390,10 @@
       ],
       "tech": [
         "WordPress",
-        "Catalog"
-      ]
+        "Zoho CRM",
+        "Calculators"
+      ],
+      "date": "2024-06-25"
     },
     {
       "id": "categoryweek",
@@ -400,7 +409,8 @@
       ],
       "tech": [
         "WordPress"
-      ]
+      ],
+      "date": "2024-05-29"
     },
     {
       "id": "arkitek",
@@ -417,8 +427,9 @@
       ],
       "tech": [
         "WordPress",
-        "Catalog"
-      ]
+        "UI/UX"
+      ],
+      "date": "2024-01-22"
     },
     {
       "id": "oseuplanob",
@@ -435,7 +446,8 @@
       "tech": [
         "WordPress",
         "SEO"
-      ]
+      ],
+      "date": "2023-09-18"
     },
     {
       "id": "rhp",
@@ -450,9 +462,11 @@
         "/archive/ohio/rhp-modern-portfolio-web-design-2023-3.jpg"
       ],
       "tech": [
-        "WordPress"
+        "WordPress",
+        "UI/UX"
       ],
-      "link": "https://ruihortapereira.com/"
+      "link": "https://ruihortapereira.com/",
+      "date": "2023-05-22"
     },
     {
       "id": "estoresrainha",
@@ -469,7 +483,8 @@
       ],
       "tech": [
         "HTML5"
-      ]
+      ],
+      "date": "2022-06-22"
     },
     {
       "id": "habitarmos",
@@ -486,7 +501,8 @@
       ],
       "tech": [
         "HTML5"
-      ]
+      ],
+      "date": "2022-06-22"
     },
     {
       "id": "rutecarreira",
@@ -503,8 +519,10 @@
       ],
       "tech": [
         "WordPress",
-        "SEO"
-      ]
+        "SEO",
+        "UI/UX"
+      ],
+      "date": "2022-05-23"
     }
   ],
   "archive_generative": [
@@ -512,9 +530,10 @@
       "id": "echoes",
       "title": "Indomitable Echoes",
       "note": "2026 · PCD Coimbra",
-      "description": "Interactive piece for PCD Coimbra 2026. It draws poems by Antero de Quental in real time.",
+      "description": "Interactive piece for PCD Coimbra 2026. It draws poems by Antero de Quental in real time, and uses natural language processing on the text.",
       "tech": [
-        "p5.js"
+        "p5.js",
+        "NLP"
       ],
       "image": "/archive/ohio/indomitable-echoes-pcdoimbra-2026-0.webp",
       "images": [
@@ -523,7 +542,8 @@
         "/archive/ohio/indomitable-echoes-pcdoimbra-2026-2.jpg",
         "/archive/ohio/indomitable-echoes-pcdoimbra-2026-3.jpg"
       ],
-      "link": "https://pcdcoimbra.dei.uc.pt/2026/"
+      "link": "https://pcdcoimbra.dei.uc.pt/2026/",
+      "date": "2026-01-14"
     },
     {
       "id": "m0nk",
@@ -539,7 +559,8 @@
         "/archive/ohio/m0nk-tipografia-generativa-bandeiras-1.png",
         "/archive/ohio/m0nk-tipografia-generativa-bandeiras-2.png",
         "/archive/ohio/m0nk-tipografia-generativa-bandeiras-3.png"
-      ]
+      ],
+      "date": "2025-01-02"
     },
     {
       "id": "facilita",
@@ -555,7 +576,8 @@
         "/archive/ohio/facilita-arte-generativa-interatividade-digital-2.jpg",
         "/archive/ohio/facilita-arte-generativa-interatividade-digital-3.jpg"
       ],
-      "link": "https://pcd.fba.up.pt/2025/"
+      "link": "https://pcd.fba.up.pt/2025/",
+      "date": "2024-11-25"
     },
     {
       "id": "humanity",
@@ -572,7 +594,8 @@
         "/archive/ohio/generative-coding-art-humanity-2024-2.jpg",
         "/archive/ohio/generative-coding-art-humanity-2024-3.jpg"
       ],
-      "link": "https://pcd.fba.up.pt/2024/exhibition/humanity.htm"
+      "link": "https://pcd.fba.up.pt/2024/exhibition/humanity.htm",
+      "date": "2024-01-29"
     },
     {
       "id": "freya",
@@ -581,7 +604,8 @@
       "description": "3D crystalline lettering. The brief was futuristic letters that stay readable.",
       "tech": [
         "Cinema 4D",
-        "Redshift"
+        "Redshift",
+        "Photoshop"
       ],
       "image": "/archive/ohio/charm-of-freya-tipografia-3d-cristalina-0.jpg",
       "images": [
@@ -590,7 +614,8 @@
         "/archive/ohio/charm-of-freya-tipografia-3d-cristalina-2.jpg",
         "/archive/ohio/charm-of-freya-tipografia-3d-cristalina-3.jpg"
       ],
-      "link": "https://www.behance.net/gallery/175811259/Freya-3D-Typography"
+      "link": "https://www.behance.net/gallery/175811259/Freya-3D-Typography",
+      "date": "2023-08-07"
     },
     {
       "id": "bjorn",
@@ -598,7 +623,8 @@
       "note": "2023 · generative series",
       "description": "Generative lines and colors. Refreshing the page draws a new image.",
       "tech": [
-        "p5.js"
+        "p5.js",
+        "Photoshop"
       ],
       "image": "/archive/ohio/bjorn-generative-art-p5js-0.jpg",
       "images": [
@@ -606,7 +632,8 @@
         "/archive/ohio/bjorn-generative-art-p5js-1.jpg",
         "/archive/ohio/bjorn-generative-art-p5js-2.jpg",
         "/archive/ohio/bjorn-generative-art-p5js-3.jpg"
-      ]
+      ],
+      "date": "2023-02-28"
     },
     {
       "id": "nightfall",
@@ -614,7 +641,8 @@
       "note": "2022 · generative series",
       "description": "Hypotrochoid drawings. A click on the canvas pauses the animation.",
       "tech": [
-        "p5.js"
+        "p5.js",
+        "Photoshop"
       ],
       "image": "/archive/ohio/nightfall-p5js-generative-art-0.jpg",
       "images": [
@@ -622,7 +650,8 @@
         "/archive/ohio/nightfall-p5js-generative-art-1.jpg",
         "/archive/ohio/nightfall-p5js-generative-art-2.jpg",
         "/archive/ohio/nightfall-p5js-generative-art-3.jpg"
-      ]
+      ],
+      "date": "2022-08-03"
     },
     {
       "id": "celestial",
@@ -638,7 +667,8 @@
         "/archive/ohio/ce-p5js-generative-art-nft-1.png",
         "/archive/ohio/ce-p5js-generative-art-nft-2.png",
         "/archive/ohio/ce-p5js-generative-art-nft-3.png"
-      ]
+      ],
+      "date": "2022-04-22"
     },
     {
       "id": "phantom",
@@ -647,7 +677,8 @@
       "description": "Shader study made for exhibition in museums and black boxes.",
       "tech": [
         "p5.js",
-        "Shaders"
+        "Shaders",
+        "Photoshop"
       ],
       "image": "/archive/ohio/phantom-shader-p5js-0.jpg",
       "images": [
@@ -656,7 +687,8 @@
         "/archive/ohio/phantom-shader-p5js-2.jpg",
         "/archive/ohio/phantom-shader-p5js-3.png"
       ],
-      "link": "https://editor.p5js.org/omonymouz/full/zHs7R9Z3Y"
+      "link": "https://editor.p5js.org/omonymouz/full/zHs7R9Z3Y",
+      "date": "2020-06-27"
     }
   ],
   "skill_groups": {
