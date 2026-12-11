@@ -297,6 +297,30 @@
       "summary": "Single 24/7 Linux server (Docker Compose, LAN-only—separate from employer infrastructure): Home Assistant control plane, dual-channel panel metering for previously unmetered PV, surplus→DHW loop with tank probe and hysteresis (bill savings pending invoice validation), and household-adopted apps (Mealie, Paperless-ngx, Immich, Jellyfin, AdGuard)."
     }
   ],
+  "archive_sites": [
+    { "id": "habitarmos", "title": "habitarmos.com", "note": "Group corporate site from zero · custom HTML/CSS", "link": "https://habitarmos.com" },
+    { "id": "estoresrainha", "title": "estoresrainha.com", "note": "Group corporate site from zero · custom HTML/CSS", "link": "https://estoresrainha.com" },
+    { "id": "arkitek", "title": "arkitek.pt", "note": "Catalog / flooring store · WordPress · technical SEO", "link": "https://arkitek.pt" },
+    { "id": "skuba", "title": "skuba.com.pt", "note": "Catalog / vinyl · WordPress · ARKITEK+SKUBA 15k+ monthly visits combined", "link": "https://skuba.com.pt" },
+    { "id": "rutecarreira", "title": "rutecarreira.com", "note": "Personal brand / coaching · WordPress", "link": "https://rutecarreira.com" },
+    { "id": "asuaessencia", "title": "asuaessencia.com", "note": "WooCommerce shop · Stripe + Moloni invoicing", "link": "https://asuaessencia.com" },
+    { "id": "oseuplanob", "title": "oseuplanob.com", "note": "Lead site · ~2/week to ~5–10/day inbound", "link": "https://oseuplanob.com" },
+    { "id": "categoryweek", "title": "categoryweek.com", "note": "Prefab / architecture project site · WordPress", "link": "https://categoryweek.com" },
+    { "id": "revigomes-pt", "title": "revigomes.pt", "note": "Construction company site · WordPress", "link": "https://revigomes.pt" },
+    { "id": "revigomes-com", "title": "revigomes.com", "note": "Revigomes international · WordPress", "link": "https://revigomes.com" }
+  ],
+  "archive_generative": [
+    { "id": "comfyui-sdxl", "title": "Catalog product visuals · SDXL LoRAs", "note": "ComfyUI + custom LoRAs for ARKITEK/SKUBA SKU scenes; CV matching to catalog" },
+    { "id": "m0nk", "title": "M0NK · generative typography", "note": "Flags / type experiments (Processing / generative)" },
+    { "id": "facilita", "title": "FACILITA · PCD@Porto 2025", "note": "Interactive generative installation for Processing Community Day" },
+    { "id": "humanity", "title": "HUMANITY @2024", "note": "Generative coding art" },
+    { "id": "freya", "title": "Charm of Freya", "note": "3D crystalline typography · Cinema 4D + Redshift" },
+    { "id": "bjorn", "title": "Bjorn", "note": "Generative art · p5.js" },
+    { "id": "nightfall", "title": "Nightfall", "note": "Generative art · p5.js" },
+    { "id": "celestial", "title": "Celestial Elements", "note": "Generative series · p5.js" },
+    { "id": "phantom", "title": "Phantom Shader", "note": "Shaders · p5.js" },
+    { "id": "echoes", "title": "Indomitable Echoes · PCD@Coimbra 2026", "note": "Processing Community Day case" }
+  ],
   "skill_groups": {
     "AI": [
       "LangGraph",

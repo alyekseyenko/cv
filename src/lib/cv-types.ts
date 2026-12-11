@@ -60,6 +60,13 @@ export type Education = {
   supplementary?: string;
 };
 
+export type ArchiveItem = {
+  id: string;
+  title: string;
+  note: string;
+  link?: string;
+};
+
 export type CvData = {
   personal_info: PersonalInfo;
   summary: string;
@@ -67,6 +74,8 @@ export type CvData = {
   experience: Experience[];
   projects: Project[];
   other_work: OtherWork[];
+  archive_sites?: ArchiveItem[];
+  archive_generative?: ArchiveItem[];
   skill_groups: Record<string, string[]>;
   languages: string[];
   education: Education[];

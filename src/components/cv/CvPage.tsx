@@ -7,6 +7,7 @@ import {
   Timeline,
   WorkList,
 } from "@/components/ds";
+import { ArchiveSection } from "@/components/cv/ArchiveSection";
 import { Certifications } from "@/components/cv/Certifications";
 import { HeroSection } from "@/components/cv/HeroSection";
 import { SiteNav } from "@/components/cv/SiteNav";
@@ -60,6 +61,19 @@ export function CvPage() {
               subtitle="Internal automation portfolio, R&D harnesses, and self-hosted personal lab—kept separate from employer production."
             >
               <WorkList items={cv.other_work} />
+            </Section>
+          ) : null}
+
+          {(cv.archive_sites?.length || cv.archive_generative?.length) ? (
+            <Section
+              id="archive"
+              title="Archive"
+              subtitle="Older client sites and generative work. Not the production AI systems above — kept here so the web and Processing/p5.js trail is visible without crowding Selected systems."
+            >
+              <ArchiveSection
+                sites={cv.archive_sites ?? []}
+                generative={cv.archive_generative ?? []}
+              />
             </Section>
           ) : null}
 
