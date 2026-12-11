@@ -175,6 +175,13 @@
     {
       "id": "zohosync_habitarmos",
       "image": "/projects/zohosync.jpg",
+      "images": [
+        "/projects/zohosync.jpg",
+        "/projects/zohosync-sales.jpeg",
+        "/projects/zohosync-revenue.jpeg",
+        "/projects/zohosync-sellers.jpg",
+        "/projects/zohosync-login.jpg"
+      ],
       "image_alt": "ZohoSync dashboard: Python backend and React frontend for ERP-to-CRM commercial intelligence",
       "title": "ZohoSync · ERP-to-CRM Commercial Intelligence",
       "period": "2023 · Present",
@@ -219,6 +226,13 @@
     {
       "id": "alygen_crm_b2b",
       "image": "/projects/alygen-crm.png",
+      "images": [
+        "/projects/alygen-crm.png",
+        "/projects/alygen-funnel.png",
+        "/projects/alygen-audit.png",
+        "/projects/alygen-drawer.png",
+        "/projects/alygen-automations.png"
+      ],
       "image_alt": "Alygen CRM Leads Suite: scored companies, audits and pipeline value",
       "title": "Alygen CRM · B2B Audit & Outreach Engine",
       "period": "Jan 2025 · Present",

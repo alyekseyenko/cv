@@ -11,7 +11,7 @@ export function WorkList({ items }: { items: OtherWork[] }) {
         <li key={item.id} className="flex gap-4 px-5 py-4">
           {item.image ? (
             <div className="hidden h-16 w-28 shrink-0 overflow-hidden rounded-md border border-border sm:block">
-              <ImageLightbox src={item.image} alt={item.title} />
+              <ImageLightbox src={item.image} sources={item.images} alt={item.title} />
             </div>
           ) : null}
           <div className="min-w-0 flex-1">

@@ -13,6 +13,7 @@ export function ProjectCard({ project }: { project: Project }) {
         <div className="relative aspect-[16/9] w-full border-b border-border bg-muted">
           <ImageLightbox
             src={project.image}
+            sources={project.images?.length ? project.images : [project.image]}
             alt={project.image_alt || project.title}
           />
         </div>
