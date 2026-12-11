@@ -130,28 +130,6 @@
       ]
     },
     {
-      "id": "lfg_discord_bot",
-      "title": "LFG Valorant · Discord Community Platform",
-      "period": "Oct 2025 · Present",
-      "company": "Independent / Portfolio (community ops)",
-      "link": "https://github.com/alyekseyenko/lfgbot",
-      "problem": "Portugal's largest Valorant LFG guild (~13k members) coordinated matches via manual chat codes that broke down at peak load.",
-      "built": "Open-source Discord bot, FastAPI backend, PostgreSQL lobby state machine, gamification layer, and React OAuth PWA with GDPR self-erasure.",
-      "impact": [
-        "4,186 structured LFG requests created per week in production (~13k members, ~11.9k peak online)",
-        "380k+ lifetime LFG requests tracked with ~+35% higher channel activity after migration",
-        "Containerized with Docker Compose and automated CI (pytest, ruff, mypy)"
-      ],
-      "tech": [
-        "Python",
-        "FastAPI",
-        "PostgreSQL",
-        "React",
-        "Docker Compose",
-        "OAuth2"
-      ]
-    },
-    {
       "id": "alygen_crm_b2b",
       "title": "Alygen CRM · B2B Audit & Outreach Engine",
       "period": "Jan 2025 · Present",
@@ -192,7 +170,7 @@
       "built": "Offline-first Next.js PWA with Dexie IndexedDB sync, transactional outbox, Twenty CRM GraphQL contract layer, PDF/XLSX measurements, CEO metrics, and HMAC customer rating portals.",
       "impact": [
         "In daily production for ~20 people across field, warehouse, dispatch, and management",
-        "640+ Vitest unit tests, Playwright smoke E2E, GitHub Actions CI, and a 600-line file-size ratchet (zero god files)",
+        "640+ automated tests and a cap of 600 lines per file, so the app stays reviewable",
         "Offline capture survives dead zones and reconciles cleanly to Twenty CRM without duplicate writes"
       ],
       "tech": [
@@ -850,8 +828,8 @@
       "name": "Professional Scrum Master I (PSM I)",
       "issuer": "Scrum.org",
       "issued": "2026",
-      "image": "/projects/psm-i.webp",
-      "url": "https://www.credly.com/badges/179d7159-315d-4631-9a48-0a57d972e0d8"
+      "url": "https://www.credly.com/badges/179d7159-315d-4631-9a48-0a57d972e0d8",
+      "image": "/projects/psm-i.webp"
     },
     {
       "name": "Machine Learning",
