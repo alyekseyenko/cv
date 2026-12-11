@@ -108,6 +108,27 @@
       ]
     },
     {
+      "id": "habitai_unified_platform",
+      "title": "HABITAI · Unified Operations Cockpit",
+      "period": "2023 · Present",
+      "company": "HABITARMOS / ESTORESRAINHA GROUP",
+      "problem": "Operational data lived across ERP, CRM, logistics, and spreadsheets with no shared cockpit for owners or commercial teams.",
+      "built": "Multi-brand Next.js and FastAPI cockpit unifying governed ERP metrics, read-only MCP Q&A, multimodal technical RAG, Distribution 360, debt auditing, and predictive inventory.",
+      "impact": [
+        "Read-only MCP orchestration over governed dbt marts so leadership queries live KPIs safely",
+        "Multimodal RAG pipeline (Docling, ColPali, Qdrant, BGE/Jina rerankers) for technical product consultation",
+        "Distribution 360, debt investigator, and predictive inventory over ~7.1k active SKUs by unit of measure"
+      ],
+      "tech": [
+        "Next.js",
+        "FastAPI",
+        "Python",
+        "MCP",
+        "Docling",
+        "Qdrant"
+      ]
+    },
+    {
       "id": "phc_cloud_data_platform_elt",
       "title": "PHC ERP · Cloud Read Replica & Semantic Layer",
       "period": "2025-2026",
@@ -161,6 +182,36 @@
       ]
     },
     {
+      "id": "zohosync_habitarmos",
+      "title": "ZohoSync · ERP-to-CRM Commercial Intelligence",
+      "period": "2023 · Present",
+      "company": "HABITARMOS / ESTORESRAINHA GROUP",
+      "image": "/projects/zohosync.jpg",
+      "images": [
+        "/projects/zohosync.jpg",
+        "/projects/zohosync-sales.jpeg",
+        "/projects/zohosync-revenue.jpeg",
+        "/projects/zohosync-sellers.jpg",
+        "/projects/zohosync-login.jpg"
+      ],
+      "image_alt": "ZohoSync dashboard: Python backend and React frontend for ERP-to-CRM commercial intelligence",
+      "problem": "Commercial leadership tracked a 500+ distributor network on disconnected spreadsheets instead of live ERP-backed objectives and stalled-deal signals.",
+      "built": "FastAPI and Redis incremental bridge syncing PHC SQL Server into Zoho Bigin EU with live rep KPIs, gap-to-target tracking, and geospatial distributor analytics.",
+      "impact": [
+        "Synced 893 accounts, 2,405 contacts, and ~2k pipeline records for live commercial tracking",
+        "Surfaces gap-to-target, stalled deals, and at-risk accounts across 500+ distributors",
+        "Feeds HABITAI commercial coaching views and executive reporting"
+      ],
+      "tech": [
+        "FastAPI",
+        "Redis",
+        "Zoho Bigin",
+        "PHC ERP",
+        "Next.js",
+        "Python"
+      ]
+    },
+    {
       "id": "blinds_field_ops_pwa",
       "title": "app-tecnicos · Field Operations PWA",
       "period": "2024 · Present",
@@ -201,57 +252,6 @@
         "PostgreSQL",
         "Celery",
         "Docling"
-      ]
-    },
-    {
-      "id": "habitai_unified_platform",
-      "title": "HABITAI · Unified Operations Cockpit",
-      "period": "2023 · Present",
-      "company": "HABITARMOS / ESTORESRAINHA GROUP",
-      "problem": "Operational data lived across ERP, CRM, logistics, and spreadsheets with no shared cockpit for owners or commercial teams.",
-      "built": "Multi-brand Next.js and FastAPI cockpit unifying governed ERP metrics, read-only MCP Q&A, multimodal technical RAG, Distribution 360, debt auditing, and predictive inventory.",
-      "impact": [
-        "Read-only MCP orchestration over governed dbt marts so leadership queries live KPIs safely",
-        "Multimodal RAG pipeline (Docling, ColPali, Qdrant, BGE/Jina rerankers) for technical product consultation",
-        "Distribution 360, debt investigator, and predictive inventory over ~7.1k active SKUs by unit of measure"
-      ],
-      "tech": [
-        "Next.js",
-        "FastAPI",
-        "Python",
-        "MCP",
-        "Docling",
-        "Qdrant"
-      ]
-    },
-    {
-      "id": "zohosync_habitarmos",
-      "title": "ZohoSync · ERP-to-CRM Commercial Intelligence",
-      "period": "2023 · Present",
-      "company": "HABITARMOS / ESTORESRAINHA GROUP",
-      "image": "/projects/zohosync.jpg",
-      "images": [
-        "/projects/zohosync.jpg",
-        "/projects/zohosync-sales.jpeg",
-        "/projects/zohosync-revenue.jpeg",
-        "/projects/zohosync-sellers.jpg",
-        "/projects/zohosync-login.jpg"
-      ],
-      "image_alt": "ZohoSync dashboard: Python backend and React frontend for ERP-to-CRM commercial intelligence",
-      "problem": "Commercial leadership tracked a 500+ distributor network on disconnected spreadsheets instead of live ERP-backed objectives and stalled-deal signals.",
-      "built": "FastAPI and Redis incremental bridge syncing PHC SQL Server into Zoho Bigin EU with live rep KPIs, gap-to-target tracking, and geospatial distributor analytics.",
-      "impact": [
-        "Synced 893 accounts, 2,405 contacts, and ~2k pipeline records for live commercial tracking",
-        "Surfaces gap-to-target, stalled deals, and at-risk accounts across 500+ distributors",
-        "Feeds HABITAI commercial coaching views and executive reporting"
-      ],
-      "tech": [
-        "FastAPI",
-        "Redis",
-        "Zoho Bigin",
-        "PHC ERP",
-        "Next.js",
-        "Python"
       ]
     }
   ],

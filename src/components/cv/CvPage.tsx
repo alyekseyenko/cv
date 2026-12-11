@@ -29,7 +29,18 @@ function groupProjects(projects: Project[]) {
   return groups;
 }
 
+const FEATURED_CERTS = new Set([
+  "Professional Scrum Master I (PSM I)",
+  "Microsoft Generative AI Engineering",
+  "Machine Learning",
+  "Google IT Automation with Python",
+  "IBM AI Product Manager",
+  "Google Data Analytics",
+]);
+
 export function CvPage() {
+  const featuredCerts = cv.certifications.filter((cert) => FEATURED_CERTS.has(cert.name));
+  const moreCerts = cv.certifications.filter((cert) => !FEATURED_CERTS.has(cert.name));
   const skillEntries = Object.entries(cv.skill_groups).filter(
     ([, skills]) => skills.length > 0,
   );
@@ -120,7 +131,12 @@ export function CvPage() {
               </div>
               <div>
                 <p className="text-section-title mb-4">Certifications</p>
-                <Certifications items={cv.certifications} />
+                <Certifications items={featuredCerts} />
+                {moreCerts.length ? (
+                  <p className="mt-3 text-xs leading-relaxed text-muted-foreground">
+                    Also: {moreCerts.map((cert) => cert.name).join(", ")}.
+                  </p>
+                ) : null}
               </div>
             </div>
             <div className="mt-8">

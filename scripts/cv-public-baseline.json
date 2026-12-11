@@ -17,8 +17,8 @@
       "value": "80+"
     },
     {
-      "label": "Saved across 55 Innovation Hub builds",
-      "value": "~465h/mo"
+      "label": "Hours saved each month, counted on finished automations",
+      "value": "~465h"
     },
     {
       "label": "Deterministic quoting tiers (20+ suppliers)",
@@ -29,7 +29,7 @@
       "value": "~20 people"
     },
     {
-      "label": "Metric regression suite before MCP changes",
+      "label": "ERP metric checks, all passing before a number is published",
       "value": "49/49"
     }
   ],
@@ -43,13 +43,12 @@
   ],
   "featured_project_ids": [
     "container_risk_radar_habitarmos",
-    "phc_cloud_data_platform_elt",
-    "lfg_discord_bot",
-    "alygen_crm_b2b",
-    "blinds_field_ops_pwa",
-    "orcamentos_ia_platform",
     "habitai_unified_platform",
-    "zohosync_habitarmos"
+    "phc_cloud_data_platform_elt",
+    "alygen_crm_b2b",
+    "zohosync_habitarmos",
+    "blinds_field_ops_pwa",
+    "orcamentos_ia_platform"
   ],
   "project_overlays": {
     "phc_cloud_data_platform_elt": {
@@ -95,7 +94,7 @@
       "built": "Offline-first Next.js PWA with Dexie IndexedDB sync, transactional outbox, Twenty CRM GraphQL contract layer, PDF/XLSX measurements, CEO metrics, and HMAC customer rating portals.",
       "impact": [
         "In daily production for ~20 people across field, warehouse, dispatch, and management",
-        "640+ Vitest unit tests, Playwright smoke E2E, GitHub Actions CI, and a 600-line file-size ratchet (zero god files)",
+        "640+ automated tests and a cap of 600 lines per file, so the app stays reviewable",
         "Offline capture survives dead zones and reconciles cleanly to Twenty CRM without duplicate writes"
       ],
       "tech": [
