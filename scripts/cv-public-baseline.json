@@ -58,6 +58,7 @@
       "built": "Outbound-only Python sync to PostgreSQL, dbt marts (67 models, 114 tests), Metabase dashboards, read-only MCP metrics.",
       "decision": "Outbound-only read replica instead of connecting AI and CRM to the on-prem ERP, so no agent or sync can ever write to billing data.",
       "impact": [
+        "Metabase dashboards the CEOs check daily: distributors, sales by rep, trending products, accounts near target or at risk, and activity",
         "Single reconciled metrics catalog with daily ERP checks and a 49-question regression suite (validation in progress)",
         "Decoupled ~11.4k CRM customer migrations and executive BI from on-prem SQL Server"
       ],
@@ -140,7 +141,7 @@
       ],
       "image_alt": "ZohoSync dashboard: Python backend and React frontend for ERP-to-CRM commercial intelligence",
       "title": "ZohoSync · ERP-to-CRM Commercial Intelligence",
-      "problem": "Commercial leadership tracked a 500+ distributor network on disconnected spreadsheets instead of live ERP-backed objectives and stalled-deal signals.",
+      "problem": "The sales team had no access to customer data: a 500+ distributor network lived in the ERP and spreadsheets, with no live view of targets or stalled deals.",
       "built": "FastAPI and Redis incremental bridge from PHC SQL Server to Zoho Bigin EU with rep KPIs and distributor analytics.",
       "decision": "Incremental sync with a Redis cache so reps see live targets without loading the production ERP.",
       "impact": [
@@ -163,7 +164,7 @@
       "decision": "Explainable weighted score instead of a black-box anomaly model, so whoever is on call sees why a container is flagged.",
       "impact": [
         "Computes an explainable per-container risk score (0.0–1.0) across containers, hosts, and n8n workflows",
-        "Routes live degradation and sync-failure alerts directly to Slack and Telegram",
+        "Routes live degradation and sync-failure alerts into the team's self-hosted Mattermost (and Telegram)",
         "Covers live brand catalog sites (arkitek.pt, skuba.com.pt) together with CRM, ERP sync, and workflow containers",
         "Replaced manual multi-tool checks with one operational view for early failure detection"
       ],

@@ -45,8 +45,8 @@
       "role": "AI & Automation Engineer · Digital Transformation Lead",
       "period": "Jan 2026 – Present",
       "bullets": [
-        "Gave both CEOs one governed view of the two companies' sales and results: a PHC ERP read replica (5M+ rows, 15-min sync, 99.1% success) with dbt marts, Metabase dashboards and read-only MCP metrics.",
-        "Cut new-client setup in the CRM from ~5 minutes to ~30 seconds: AI in Twenty and Zoho Bigin turns a photo or free text into a record staff confirm, and surfaces account risks.",
+        "Gave both CEOs a daily view of the two companies: Metabase dashboards on a governed PHC ERP read replica (5M+ rows, 15-min sync, 99.1% success) for sales by rep and distributor, trending products, and accounts near target or at risk.",
+        "Cut new-client setup in the CRM from ~5 minutes to ~30 seconds (tested on 100+ contacts): AI in Twenty and Zoho Bigin turns a photo or free text into a record staff confirm, and surfaces account risks.",
         "Built the HABITAI cockpit across four brands (read-only MCP agents, multimodal RAG, predictive inventory) and 80+ production workflows (~22.5k n8n runs/week); light AI jobs run on local Ollama/Qwen for cost and privacy.",
         "Founded the 55-project Innovation Hub (~465h/month saved, ~28-day delivery) and brought Kanban and Scrum to both companies' commercial, marketing and UX/design teams; as acting Scrum Master I cleared the blockers behind stalled projects.",
         "Own the group's tech roadmap and spend proposals, open-source on Hetzner first: ~€40k/year in SaaS licences avoided at public list prices (estimate, Dec 2026).",
@@ -60,10 +60,10 @@
       "role": "Senior AI Systems and Automation Engineer",
       "period": "Jan 2024 – Dec 2025",
       "bullets": [
-        "Built ZohoSync (PHC ERP to Zoho Bigin) for 500+ distributors: 893 accounts, 2,405 contacts and ~2k deals synced, so reps track targets, gap-to-goal and stalled deals live.",
+        "Gave the sales team its first access to customer data: ZohoSync brings PHC ERP sales into Zoho Bigin for 500+ distributors, so reps see targets, gap-to-goal and stalled deals live.",
         "Moved ESTORESRAINHA from paper and a schedule only one person knew to Twenty CRM as the single source of truth (~11.4k customers migrated): anyone can book and log work, and fewer 15-25 minute complaint calls tie up the phones.",
         "Built app-tecnicos, the field-service system ESTORESRAINHA runs on: service and follow-up jobs rose from ~40-50 to ~120 a month after rollout, with zone-based routes, voice notes on the road, photo evidence and AI repair suggestions.",
-        "Built the orcamentos-ia quoting platform: 124k+ deterministic price tiers across 20+ suppliers cut quote turnaround from days to minutes, and the LLM only calls tools, so no quote carries an invented price."
+        "Launched the orcamentos-ia quoting platform: 124k+ deterministic price tiers across 20+ suppliers cut quote turnaround from days to minutes, and the LLM only calls tools, so no quote carries an invented price."
       ]
     },
     {
@@ -98,7 +98,7 @@
       "decision": "Explainable weighted score instead of a black-box anomaly model, so whoever is on call sees why a container is flagged.",
       "impact": [
         "Computes an explainable per-container risk score (0.0-1.0) across containers, hosts, and n8n workflows",
-        "Routes live degradation and sync-failure alerts directly to Slack and Telegram",
+        "Routes live degradation and sync-failure alerts into the team's self-hosted Mattermost (and Telegram)",
         "Covers live brand catalog sites (arkitek.pt, skuba.com.pt) together with CRM, ERP sync, and workflow containers",
         "Replaced manual multi-tool checks with one operational view for early failure detection"
       ],
@@ -143,6 +143,7 @@
       "built": "Outbound-only Python sync to PostgreSQL, dbt marts (67 models, 114 tests), Metabase dashboards, read-only MCP metrics.",
       "decision": "Outbound-only read replica instead of connecting AI and CRM to the on-prem ERP, so no agent or sync can ever write to billing data.",
       "impact": [
+        "Metabase dashboards the CEOs check daily: distributors, sales by rep, trending products, accounts near target or at risk, and activity",
         "Single reconciled metrics catalog with daily ERP checks and a 49-question regression suite (validation in progress)",
         "Decoupled ~11.4k CRM customer migrations and executive BI from on-prem SQL Server"
       ],
@@ -201,7 +202,7 @@
         "/projects/zohosync-login.jpg"
       ],
       "image_alt": "ZohoSync dashboard: Python backend and React frontend for ERP-to-CRM commercial intelligence",
-      "problem": "Commercial leadership tracked a 500+ distributor network on disconnected spreadsheets instead of live ERP-backed objectives and stalled-deal signals.",
+      "problem": "The sales team had no access to customer data: a 500+ distributor network lived in the ERP and spreadsheets, with no live view of targets or stalled deals.",
       "built": "FastAPI and Redis incremental bridge from PHC SQL Server to Zoho Bigin EU with rep KPIs and distributor analytics.",
       "decision": "Incremental sync with a Redis cache so reps see live targets without loading the production ERP.",
       "impact": [
