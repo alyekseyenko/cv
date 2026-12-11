@@ -42,7 +42,7 @@ export function dedupeExperienceBullets(experience) {
   const seen = new Set();
 
   return (experience ?? []).map((role, index) => {
-    const cap = index === 0 ? 5 : 4;
+    const cap = index === 0 ? 6 : 4;
     const bullets = [];
     for (const b of role.bullets ?? []) {
       const key = String(b)
