@@ -10,7 +10,7 @@ export function ArchiveCard({ item }: { item: ArchiveItem }) {
   return (
     <article className="flex h-full flex-col overflow-hidden rounded-xl border-2 border-foreground/25 bg-card shadow-sm">
       {cover ? (
-        <div className="relative h-28 w-full border-b-2 border-foreground/20 bg-muted sm:h-36">
+        <div className="relative aspect-[5/3] w-full border-b-2 border-foreground/20 bg-muted">
           <ImageLightbox
             src={cover}
             sources={gallery}
@@ -38,7 +38,11 @@ export function ArchiveCard({ item }: { item: ArchiveItem }) {
           <p className="text-sm leading-relaxed text-foreground/85">{item.description}</p>
         ) : null}
         {item.tech?.length ? (
-          <p className="mt-auto pt-1 text-xs text-muted-foreground">{item.tech.join(" · ")}</p>
+          <ul className="mt-auto grid grid-cols-2 gap-x-3 gap-y-1 pt-2 text-xs text-muted-foreground">
+            {item.tech.map((name) => (
+              <li key={name}>{name}</li>
+            ))}
+          </ul>
         ) : null}
       </div>
     </article>

@@ -250,7 +250,8 @@
         "/archive/ohio/advanced-gift-manager-woocommerce-plugin-3.webp"
       ],
       "tech": [
-        "WooCommerce plugin"
+        "WooCommerce",
+        "Gift rules"
       ]
     },
     {
@@ -300,7 +301,8 @@
         "/archive/ohio/digital-catalog-crm-automation-3.jpg"
       ],
       "tech": [
-        "WordPress"
+        "WordPress",
+        "Catalog filters"
       ]
     },
     {
@@ -333,9 +335,9 @@
         "/archive/ohio/arkitek-modern-floor-store-3.jpg"
       ],
       "tech": [
-        "WordPress catalog",
-        "filters",
-        "product lightbox"
+        "WordPress",
+        "Filters",
+        "Lightbox"
       ]
     },
     {
@@ -368,7 +370,8 @@
         "/archive/ohio/rhp-modern-portfolio-web-design-2023-3.jpg"
       ],
       "tech": [
-        "custom portfolio site"
+        "Filters",
+        "Publications"
       ]
     },
     {
@@ -385,7 +388,8 @@
         "/archive/ohio/blinds-awnings-industrial-catalog-3.jpg"
       ],
       "tech": [
-        "HTML/CSS"
+        "HTML",
+        "CSS"
       ]
     },
     {
@@ -402,7 +406,8 @@
         "/archive/ohio/custom-flooring-catalog-html5-3.jpg"
       ],
       "tech": [
-        "HTML/CSS"
+        "HTML",
+        "CSS"
       ]
     },
     {
@@ -430,7 +435,8 @@
       "note": "2026 · PCD Coimbra",
       "description": "Impact: shown at Processing Community Day Coimbra, with poster modes and optional webcam input.",
       "tech": [
-        "p5.js"
+        "p5.js",
+        "Webcam"
       ],
       "image": "/archive/ohio/indomitable-echoes-pcdoimbra-2026-0.webp",
       "images": [
@@ -559,7 +565,7 @@
       "description": "Impact: shader studies from the older portfolio.",
       "tech": [
         "p5.js",
-        "shaders"
+        "Shaders"
       ],
       "image": "/archive/ohio/phantom-shader-p5js-0.jpg",
       "images": [
