@@ -232,7 +232,13 @@
       ],
       "tech": [
         "WordPress",
+        "PHP",
+        "MySQL",
+        "JavaScript",
+        "CSS",
+        "HTML",
         "WooCommerce",
+        "Stripe",
         "Moloni",
         "IfthenPay",
         "MB WAY"
@@ -251,6 +257,9 @@
         "/archive/ohio/advanced-gift-manager-woocommerce-plugin-3.webp"
       ],
       "tech": [
+        "PHP",
+        "JavaScript",
+        "CSS",
         "WooCommerce",
         "Coupons",
         "Referrals"
@@ -272,7 +281,11 @@
       ],
       "tech": [
         "WordPress",
-        "UI/UX"
+        "PHP",
+        "MySQL",
+        "JavaScript",
+        "CSS",
+        "HTML"
       ],
       "date": "2025-09-19"
     },
@@ -290,7 +303,11 @@
       ],
       "tech": [
         "WordPress",
-        "UI/UX"
+        "PHP",
+        "MySQL",
+        "JavaScript",
+        "CSS",
+        "HTML"
       ],
       "date": "2024-11-28"
     },
@@ -309,8 +326,12 @@
       ],
       "tech": [
         "WordPress",
-        "Zoho CRM",
-        "Calculators"
+        "PHP",
+        "MySQL",
+        "JavaScript",
+        "CSS",
+        "HTML",
+        "Zoho CRM"
       ],
       "date": "2024-06-25"
     },
@@ -327,7 +348,12 @@
         "/archive/ohio/category-week-prefab-houses-platform-2.png"
       ],
       "tech": [
-        "WordPress"
+        "WordPress",
+        "PHP",
+        "MySQL",
+        "JavaScript",
+        "CSS",
+        "HTML"
       ],
       "date": "2024-05-29"
     },
@@ -346,7 +372,11 @@
       ],
       "tech": [
         "WordPress",
-        "UI/UX"
+        "PHP",
+        "MySQL",
+        "JavaScript",
+        "CSS",
+        "HTML"
       ],
       "date": "2024-01-22"
     },
@@ -364,6 +394,11 @@
       ],
       "tech": [
         "WordPress",
+        "PHP",
+        "MySQL",
+        "JavaScript",
+        "CSS",
+        "HTML",
         "SEO"
       ],
       "date": "2023-09-18"
@@ -382,7 +417,11 @@
       ],
       "tech": [
         "WordPress",
-        "UI/UX"
+        "PHP",
+        "MySQL",
+        "JavaScript",
+        "CSS",
+        "HTML"
       ],
       "link": "https://ruihortapereira.com/",
       "date": "2023-05-22"
@@ -391,7 +430,7 @@
       "id": "estoresrainha",
       "title": "estoresrainha.com",
       "note": "2022 · blinds & awnings · HTML/CSS",
-      "description": "HTML5 site for a blinds, awnings and pergolas company, with a product catalog and quote requests.",
+      "description": "Site for a blinds, awnings and pergolas company, with a product catalog and quote requests.",
       "link": "https://estoresrainha.com",
       "image": "/archive/ohio/blinds-awnings-industrial-catalog-0.jpg",
       "images": [
@@ -401,7 +440,10 @@
         "/archive/ohio/blinds-awnings-industrial-catalog-3.jpg"
       ],
       "tech": [
-        "HTML5"
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "PHP"
       ],
       "date": "2022-06-22"
     },
@@ -409,7 +451,7 @@
       "id": "habitarmos",
       "title": "habitarmos.com",
       "note": "2022 · group corporate · HTML/CSS",
-      "description": "HTML5 site for HABITARMOS flooring, with a material catalog and quote requests.",
+      "description": "Site for HABITARMOS flooring, with a material catalog and quote requests.",
       "link": "https://habitarmos.com",
       "image": "/archive/ohio/custom-flooring-catalog-html5-0.jpg",
       "images": [
@@ -419,7 +461,10 @@
         "/archive/ohio/custom-flooring-catalog-html5-3.jpg"
       ],
       "tech": [
-        "HTML5"
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "PHP"
       ],
       "date": "2022-06-22"
     },
@@ -438,8 +483,12 @@
       ],
       "tech": [
         "WordPress",
-        "SEO",
-        "UI/UX"
+        "PHP",
+        "MySQL",
+        "JavaScript",
+        "CSS",
+        "HTML",
+        "SEO"
       ],
       "date": "2022-05-23"
     }
@@ -452,6 +501,7 @@
       "description": "Interactive piece for PCD Coimbra 2026. It draws poems by Antero de Quental in real time, and uses natural language processing on the text.",
       "tech": [
         "p5.js",
+        "JavaScript",
         "NLP"
       ],
       "image": "/archive/ohio/indomitable-echoes-pcdoimbra-2026-0.webp",
@@ -471,7 +521,8 @@
       "description": "Generative typography. Each letter takes its colors from a national flag.",
       "tech": [
         "Processing",
-        "p5.js"
+        "p5.js",
+        "JavaScript"
       ],
       "image": "/archive/ohio/m0nk-tipografia-generativa-bandeiras-1.png",
       "images": [
@@ -487,7 +538,8 @@
       "note": "2025 · PCD Porto",
       "description": "Generative images and glitch text, a different frame on each run. Shown at PCD Porto 2025.",
       "tech": [
-        "p5.js"
+        "p5.js",
+        "JavaScript"
       ],
       "image": "/archive/ohio/facilita-arte-generativa-interatividade-digital-1.jpg",
       "images": [
@@ -504,7 +556,8 @@
       "note": "2024 · PCD Porto",
       "description": "Shown at PCD Porto 2024. The poster is drawn from every country, using color, area and population.",
       "tech": [
-        "p5.js"
+        "p5.js",
+        "JavaScript"
       ],
       "image": "/archive/ohio/generative-coding-art-humanity-2024-0.jpg",
       "images": [
@@ -543,6 +596,7 @@
       "description": "Generative lines and colors. Refreshing the page draws a new image.",
       "tech": [
         "p5.js",
+        "JavaScript",
         "Photoshop"
       ],
       "image": "/archive/ohio/bjorn-generative-art-p5js-0.jpg",
@@ -561,6 +615,7 @@
       "description": "Hypotrochoid drawings. A click on the canvas pauses the animation.",
       "tech": [
         "p5.js",
+        "JavaScript",
         "Photoshop"
       ],
       "image": "/archive/ohio/nightfall-p5js-generative-art-0.jpg",
@@ -578,7 +633,8 @@
       "note": "2022 · generative series",
       "description": "Generative images in p5.js. The portfolio page presents the series as an NFT collection.",
       "tech": [
-        "p5.js"
+        "p5.js",
+        "JavaScript"
       ],
       "image": "/archive/ohio/ce-p5js-generative-art-nft-0.png",
       "images": [
@@ -596,6 +652,7 @@
       "description": "Shader study made for exhibition in museums and black boxes.",
       "tech": [
         "p5.js",
+        "JavaScript",
         "Shaders",
         "Photoshop"
       ],
