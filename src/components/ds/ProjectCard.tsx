@@ -8,9 +8,9 @@ import { ExternalLink } from "lucide-react";
 
 export function ProjectCard({ project }: { project: Project }) {
   return (
-    <Card className="flex h-full flex-col overflow-hidden border border-border bg-card shadow-none ring-0 print-break-inside-avoid">
+    <Card className="flex h-full flex-col overflow-hidden border-2 border-foreground/25 bg-card shadow-sm ring-0 print-break-inside-avoid">
       {project.image ? (
-        <div className="relative h-24 w-full border-b border-border bg-muted sm:h-28">
+        <div className="relative h-24 w-full border-b-2 border-foreground/20 bg-muted sm:h-28">
           <ImageLightbox
             src={project.image}
             sources={project.images?.length ? project.images : [project.image]}
