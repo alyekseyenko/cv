@@ -456,6 +456,35 @@
       "date": "2022-05-23"
     }
   ],
+  "archive_labs": [
+    {
+      "id": "sentinel",
+      "title": "SENTINEL v2 · Multi-agent supply chain defense",
+      "note": "2025 – present · R&D lab · ALYGEN",
+      "description": "Personal R&D case study, not a client system: a multi-agent swarm for high-risk logistics. LangGraph agents behind a semantic guardrail, human approval above €5k, a red-team pass, and a SHA-256 audit trail. It is where I practice Kafka and event-driven patterns.",
+      "image": "/archive/sentinel/cover.webp",
+      "images": [
+        "/archive/sentinel/cover.webp",
+        "/archive/sentinel/sentinel-v2-full-architecture.webp",
+        "/archive/sentinel/sentinel-agent-execution-flow.webp",
+        "/archive/sentinel/sentinel-security-flow-en.webp",
+        "/archive/sentinel/sentinel-1m-users-architecture.webp",
+        "/archive/sentinel/sentinel-data-lineage-causality.webp",
+        "/archive/sentinel/sentinel-incident-response-en.webp",
+        "/archive/sentinel/sentinel-crypto-core-en.webp"
+      ],
+      "tech": [
+        "LangGraph",
+        "FastAPI",
+        "Kafka",
+        "MCP",
+        "PostgreSQL",
+        "Redis",
+        "OpenTelemetry"
+      ],
+      "date": "2026-05-08"
+    }
+  ],
   "archive_generative": [
     {
       "id": "echoes",

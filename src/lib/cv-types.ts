@@ -83,6 +83,7 @@ export type CvData = {
   other_work: OtherWork[];
   archive_sites?: ArchiveItem[];
   archive_generative?: ArchiveItem[];
+  archive_labs?: ArchiveItem[];
   skill_groups: Record<string, string[]>;
   languages: string[];
   education: Education[];

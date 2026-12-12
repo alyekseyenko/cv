@@ -314,6 +314,7 @@ export function buildPublicCv(raw, baselinePath) {
     other_work: baseline.other_work ?? [],
     archive_sites: baseline.archive_sites ?? [],
     archive_generative: baseline.archive_generative ?? [],
+    archive_labs: baseline.archive_labs ?? [],
     skill_groups: buildSkillGroups(raw.hard_skills),
     languages: raw.languages ?? [],
     education: (raw.education ?? []).map((ed) => ({

@@ -35,6 +35,7 @@ export default function ArchivePage() {
   const all = [...(cv.archive_sites ?? []), ...(cv.archive_generative ?? [])];
   const web = pick(all, FEATURED_WEB);
   const shows = pick(all, FEATURED_GEN);
+  const labs = byDate(cv.archive_labs ?? []);
   const shown = new Set([...FEATURED_WEB, ...FEATURED_GEN]);
   const more = byDate(all.filter((item) => !shown.has(item.id)));
 
@@ -49,8 +50,8 @@ export default function ArchivePage() {
               Sites and exhibitions
             </h1>
             <p className="mt-3 max-w-2xl text-sm leading-relaxed text-muted-foreground sm:text-base">
-              Work the main CV does not carry: sites I designed and shipped, and generative
-              pieces shown at Processing Community Day.
+              Work the main CV does not carry: sites I designed and shipped, generative
+              pieces shown at Processing Community Day, and architecture labs.
             </p>
           </header>
 
@@ -75,6 +76,19 @@ export default function ArchivePage() {
               ))}
             </div>
           </section>
+
+          {labs.length ? (
+            <section className="pb-12" aria-labelledby="archive-labs">
+              <h2 id="archive-labs" className="text-section-title mb-4">
+                Architecture labs
+              </h2>
+              <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+                {labs.map((item) => (
+                  <ArchiveCard key={item.id} item={item} />
+                ))}
+              </div>
+            </section>
+          ) : null}
 
           {more.length ? (
             <details className="pb-20">
