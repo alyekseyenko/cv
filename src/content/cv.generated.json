@@ -691,6 +691,7 @@
       "image": "/archive/sentinel/cover.webp",
       "images": [
         "/archive/sentinel/cover.webp",
+        "/archive/sentinel/sentinel-console.webp",
         "/archive/sentinel/sentinel-v2-full-architecture.webp",
         "/archive/sentinel/sentinel-agent-execution-flow.webp",
         "/archive/sentinel/sentinel-security-flow-en.webp",
@@ -700,6 +701,7 @@
         "/archive/sentinel/sentinel-crypto-core-en.webp"
       ],
       "tech": [
+        "Next.js",
         "LangGraph",
         "FastAPI",
         "Kafka",
