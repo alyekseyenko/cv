@@ -37,7 +37,7 @@ const SKILL_GROUPS = {
     "Vitest",
     "Playwright",
   ],
-  Data: [
+  "Data Engineering & Governance": [
     "PostgreSQL",
     "pgvector",
     "dbt",
@@ -161,7 +161,10 @@ function buildSkillGroups(hardSkills, practiceGroups = {}) {
       ...new Set(list.map((s) => s.replace("Google Cloud Platform (GCP)", "Google Cloud Platform"))),
     ];
   }
-  return { ...groups, ...practiceGroups };
+  for (const [name, additions] of Object.entries(practiceGroups)) {
+    groups[name] = [...(groups[name] ?? []), ...additions];
+  }
+  return groups;
 }
 
 const CREDENTIAL_URLS = {

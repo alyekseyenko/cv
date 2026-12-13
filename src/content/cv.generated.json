@@ -30,7 +30,7 @@
       "value": "80+"
     },
     {
-      "label": "ERP data synced every 15 min for dashboards and AI",
+      "label": "Governed ERP read replica across two companies",
       "value": "5M+ rows"
     },
     {
@@ -45,7 +45,7 @@
       "role": "AI & Automation Engineer · Digital Transformation Lead",
       "period": "Jan 2026 – Present",
       "bullets": [
-        "Gave both CEOs a daily view of the two companies: Metabase dashboards on a governed PHC ERP read replica (5M+ rows, 15-min sync, 99.1% success) for sales by rep and distributor, trending products, and accounts near target or at risk.",
+        "Designed and operated a PostgreSQL data platform for two companies, replicating 5M+ PHC ERP rows. I standardized sales metrics in dbt so both CEOs and AI tools use the same definitions.",
         "Cut new-client setup in the CRM from ~5 minutes to ~30 seconds (tested on 100+ contacts): AI in Twenty and Zoho Bigin turns a photo or free text into a record staff confirm, and surfaces account risks.",
         "Built the HABITAI cockpit across four brands (read-only MCP agents, multimodal RAG, predictive inventory) and 80+ production workflows (~22.5k n8n runs/week); light AI jobs run on local Ollama/Qwen for cost and privacy.",
         "Founded the 55-project Innovation Hub (~465 hours saved per month, ~28-day delivery). As acting Scrum Master, I turned leadership priorities into a separate Kanban backlog of ~60 marketing and UX/UI items, cleared blockers and reviewed work before release.",
@@ -60,7 +60,7 @@
       "role": "Senior AI Systems and Automation Engineer",
       "period": "Jan 2024 – Dec 2025",
       "bullets": [
-        "Gave the sales team its first access to customer data: ZohoSync brings PHC ERP sales into Zoho Bigin for 500+ distributors, so reps see targets, gap-to-goal and stalled deals live.",
+        "Built ZohoSync so sales reps could track progress against targets and spot stalled deals across 500+ distributors in Zoho Bigin.",
         "Moved ESTORESRAINHA from paper and a schedule only one person knew to Twenty CRM as the single source of truth (~11.4k customers migrated): anyone can book and log work, and fewer 15-25 minute complaint calls tie up the phones.",
         "Built app-tecnicos, the field-service system ESTORESRAINHA runs on: service and follow-up jobs rose from ~40-50 to ~120 a month after rollout, with zone-based routes, voice notes on the road, photo evidence and AI repair suggestions.",
         "Launched the orcamentos-ia quoting platform: 124k+ deterministic price tiers across 20+ suppliers cut quote turnaround from days to minutes, and the LLM only calls tools, so no quote carries an invented price."
@@ -140,13 +140,13 @@
       "title": "PHC ERP · Cloud Read Replica & Semantic Layer",
       "period": "2025 – 2026",
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
-      "problem": "Two companies ran on separate on-prem ERP databases and Excel—CRM, automation, and leadership had no single trusted view of revenue, debt, stock, or customers.",
-      "built": "Outbound-only Python sync to PostgreSQL, dbt marts (67 models, 114 tests), Metabase dashboards, read-only MCP metrics.",
-      "decision": "I chose incremental sync over a streaming platform to keep operations simple. Dashboards and AI read the replica rather than the live ERP, accepting a short delay. Only a human-approved workflow can create a new ERP client.",
-      "quality": "The sync rereads the day’s changes and uses idempotent upserts. This costs extra processing but lets me replay a batch without duplicating rows. The recovery procedure covers missed records and interrupted runs.",
+      "problem": "Two companies tracked sales, debt and stock in separate ERP databases and spreadsheets.",
+      "built": "Python replicates PHC data into PostgreSQL. dbt separates raw, staging, curated and reporting layers for each company (67 models, 114 tests).",
+      "decision": "I chose scheduled incremental replication over streaming to keep operations simple. CRM workflows read source records directly from the replica, while dashboards and read-only AI tools share the same dbt metric definitions.",
+      "quality": "Idempotent upserts let me replay interrupted batches without duplicating rows. I reconcile the replica against PHC and retain daily stock and receivables snapshots.",
       "impact": [
-        "Metabase dashboards the CEOs check daily: distributors, sales by rep, trending products, accounts near target or at risk, and activity",
-        "Single reconciled metrics catalog with daily ERP checks and a 49-question regression suite (validation in progress)",
+        "Both CEOs use Metabase to track sales by rep and distributor, product trends and accounts at risk.",
+        "A 49-question regression suite checks the metrics catalog (validation in progress)",
         "Decoupled ~11.4k CRM customer migrations and executive BI from on-prem SQL Server"
       ],
       "tech": [
@@ -204,9 +204,9 @@
         "/projects/zohosync-login.jpg"
       ],
       "image_alt": "ZohoSync dashboard: Python backend and React frontend for ERP-to-CRM commercial intelligence",
-      "problem": "The sales team had no access to customer data: a 500+ distributor network lived in the ERP and spreadsheets, with no live view of targets or stalled deals.",
-      "built": "FastAPI and Redis incremental bridge from PHC SQL Server to Zoho Bigin EU with rep KPIs and distributor analytics.",
-      "decision": "I used incremental sync and a Redis cache so sales reps can check targets without querying the ERP on every page load. The trade-off is a delay before new sales appear.",
+      "problem": "Sales reps had to piece together customer targets and sales from ERP reports and spreadsheets.",
+      "built": "An n8n workflow syncs sales and annual targets from the PostgreSQL replica to Zoho Bigin. FastAPI and Redis serve the dashboard without querying PHC on every page load.",
+      "decision": "I matched accounts by both PHC customer number and branch code. A customer can have separate targets for its head office and branches, so matching on customer number alone could overwrite the wrong target.",
       "impact": [
         "Surfaces gap-to-target, stalled deals, and at-risk accounts across 500+ distributors",
         "Feeds HABITAI commercial coaching views and executive reporting"
@@ -214,6 +214,7 @@
       "tech": [
         "FastAPI",
         "Redis",
+        "n8n",
         "Zoho Bigin",
         "PHC ERP",
         "Next.js",
@@ -788,7 +789,7 @@
       "GraphQL",
       "Celery"
     ],
-    "Data": [
+    "Data Engineering & Governance": [
       "PostgreSQL",
       "pgvector",
       "dbt",
@@ -796,7 +797,9 @@
       "Redis",
       "Metabase",
       "ELT",
-      "Data warehousing"
+      "Data warehousing",
+      "Semantic Modeling",
+      "Data Reconciliation"
     ],
     "Cloud & Ops": [
       "Docker",
