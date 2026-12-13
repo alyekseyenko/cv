@@ -270,7 +270,7 @@
       "title": "Praxis · Evaluation-First Coding Harness (Alpha)",
       "image": "/projects/praxis-mission-control.png",
       "link": "https://github.com/alyekseyenko/praxis-alygen",
-      "summary": "R&D harness running coding agents inside disposable Docker sandboxes with deterministic pytest/compiler gates, human git-diff approval in Mission Control (React 19), Langfuse/OpenTelemetry traces, and pgvector instinct memory. Transparent alpha lab.",
+      "summary": "Coding agents tend to grade their own work and run with access to the real machine. Praxis runs each task in a disposable Docker sandbox, lets only deterministic gates (pytest and the compiler) decide whether it passes, and asks a human to approve the git diff in Mission Control (React 19) before anything is merged. Approved changes are stored as pgvector \"instincts\" the next task can draw on, and every run is traced in Langfuse and OpenTelemetry. Alpha lab (v0.1, 13/13 tests passing locally), not a product.",
       "tech": [
         "FastAPI",
         "React",
@@ -290,7 +290,7 @@
       "id": "jobfinder-scout",
       "title": "LinkedIn Jobfinder Scout · Agentic Career Intelligence (Open Source)",
       "link": "https://github.com/alyekseyenko/linkedin-jobfinder-scout",
-      "summary": "Dual-memory system (pgvector/Qdrant) with LangGraph/CrewAI agents, structured CV ingestion, transparent skill-overlap matching, and 2-page ATS PDF export.",
+      "summary": "Job hunting meant rewriting the CV for every posting, guessing fit, and keeping the CV, site, PDF and cover letters saying the same thing. Jobfinder keeps one knowledge base of verified facts about me (pgvector and Qdrant); LangGraph and CrewAI agents read each posting, show which required skills match and which are missing, and build a 2-page ATS PDF and cover letter from that base. Playwright fills an application only after I approve it. The same pipeline generates this site and its PDF. Not affiliated with LinkedIn.",
       "tech": [
         "React",
         "TypeScript",
