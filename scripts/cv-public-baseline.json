@@ -659,13 +659,42 @@
       "title": "Praxis · Evaluation-First Coding Harness (Alpha)",
       "image": "/projects/praxis-mission-control.png",
       "link": "https://github.com/alyekseyenko/praxis-alygen",
-      "summary": "R&D harness running coding agents inside disposable Docker sandboxes with deterministic pytest/compiler gates, human git-diff approval in Mission Control (React 19), Langfuse/OpenTelemetry traces, and pgvector instinct memory. Transparent alpha lab."
+      "summary": "R&D harness running coding agents inside disposable Docker sandboxes with deterministic pytest/compiler gates, human git-diff approval in Mission Control (React 19), Langfuse/OpenTelemetry traces, and pgvector instinct memory. Transparent alpha lab.",
+      "tech": [
+        "FastAPI",
+        "React",
+        "Tailwind",
+        "Docker",
+        "PostgreSQL",
+        "pgvector",
+        "Redis",
+        "Langfuse",
+        "OpenTelemetry",
+        "ClickHouse",
+        "MinIO",
+        "MCP"
+      ]
     },
     {
       "id": "jobfinder-scout",
       "title": "LinkedIn Jobfinder Scout · Agentic Career Intelligence (Open Source)",
       "link": "https://github.com/alyekseyenko/linkedin-jobfinder-scout",
-      "summary": "Dual-memory system (pgvector/Qdrant) with LangGraph/CrewAI agents, structured CV ingestion, transparent skill-overlap matching, and 2-page ATS PDF export."
+      "summary": "Dual-memory system (pgvector/Qdrant) with LangGraph/CrewAI agents, structured CV ingestion, transparent skill-overlap matching, and 2-page ATS PDF export.",
+      "tech": [
+        "React",
+        "TypeScript",
+        "Node.js",
+        "FastAPI",
+        "LangGraph",
+        "CrewAI",
+        "PostgreSQL",
+        "pgvector",
+        "Qdrant",
+        "Redis",
+        "Playwright",
+        "Arize Phoenix",
+        "Docker Compose"
+      ]
     },
     {
       "id": "casa-home-os",

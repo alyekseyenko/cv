@@ -1,6 +1,7 @@
 "use client";
 
 import type { OtherWork } from "@/lib/cv-types";
+import { Badge } from "@/components/ui/badge";
 import { ImageLightbox } from "@/components/cv/ImageLightbox";
 import { ExternalLink } from "lucide-react";
 
@@ -34,16 +35,17 @@ export function WorkList({ items }: { items: OtherWork[] }) {
             {item.summary}
           </p>
           {item.tech?.length ? (
-            <ul className="mt-2 flex flex-wrap gap-1.5" aria-label="Technologies">
-              {item.tech.map((name) => (
-                <li
-                  key={name}
-                  className="rounded border border-border px-1.5 py-0.5 font-mono-data text-[11px] text-muted-foreground"
+            <div className="mt-2.5 flex flex-wrap gap-1.5">
+              {item.tech.map((t) => (
+                <Badge
+                  key={t}
+                  variant="secondary"
+                  className="rounded-md px-2 py-0 font-normal text-muted-foreground"
                 >
-                  {name}
-                </li>
+                  {t}
+                </Badge>
               ))}
-            </ul>
+            </div>
           ) : null}
           </div>
         </li>
