@@ -459,6 +459,26 @@
         "SEO"
       ],
       "date": "2022-05-23"
+    },
+    {
+      "id": "impulso",
+      "title": "IMPULSO · Festival App",
+      "note": "Mobile UX/UI · Interactive prototype",
+      "description": "I designed a festival guide in Adobe XD so visitors could browse the lineup by day and stage, save favorite artists and find their way to each venue.",
+      "link": "https://xd.adobe.com/view/4291402b-d109-482d-609d-34a1ae74bda7-34a0/",
+      "image": "/archive/covers/impulso.webp",
+      "images": [
+        "/archive/ohio/impulso-1.webp",
+        "/archive/ohio/impulso-2.webp",
+        "/archive/ohio/impulso-3.webp",
+        "/archive/ohio/impulso-4.webp",
+        "/archive/ohio/impulso-5.webp",
+        "/archive/ohio/impulso-6.webp",
+        "/archive/ohio/impulso-7.webp",
+        "/archive/ohio/impulso-8.webp"
+      ],
+      "tech": ["Adobe XD", "Prototyping"],
+      "date": "2020-06-23"
     }
   ],
   "archive_labs": [
@@ -636,6 +656,19 @@
         "/archive/ohio/ce-p5js-generative-art-nft-3.png"
       ],
       "date": "2022-04-22"
+    },
+    {
+      "id": "pcd-coimbra-2021",
+      "title": "Expedition 25 · PCD Coimbra 2021",
+      "note": "25: Exhibition · Generative posters",
+      "description": "Miguel Gordo and I created two posters for Processing Community Day in Coimbra. In one, I used p5.js to draw lines between the digits 2 and 5 in a NASA expedition report.",
+      "image": "/archive/covers/pcd-coimbra-2021.webp",
+      "images": [
+        "/archive/ohio/pcd-coimbra-2021-1.webp",
+        "/archive/ohio/pcd-coimbra-2021-2.webp"
+      ],
+      "tech": ["p5.js", "Photoshop"],
+      "date": "2021-09-25"
     },
     {
       "id": "phantom",

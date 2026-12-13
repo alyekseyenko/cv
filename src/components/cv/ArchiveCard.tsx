@@ -6,7 +6,7 @@ export function ArchiveCard({ item }: { item: ArchiveItem }) {
   const cover = item.image || item.images?.[0];
   const gallery = item.images?.length ? item.images : cover ? [cover] : [];
   return (
-    <article className="flex h-full flex-col overflow-hidden rounded-xl border-2 border-foreground/25 bg-card shadow-sm">
+    <article id={item.id} className="flex h-full flex-col overflow-hidden rounded-xl border-2 border-foreground/25 bg-card shadow-sm">
       {cover ? (
         <div className="relative aspect-[5/3] w-full overflow-hidden border-b-2 border-foreground/20 bg-muted">
           <ImageLightbox
