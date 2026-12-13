@@ -670,7 +670,7 @@
     {
       "id": "casa-home-os",
       "title": "Casa · Self-Hosted Home OS (Personal Lab)",
-      "summary": "We moved into a house with solar panels and no idea what they produced, what went to the grid, or how hot the water tank was, so the water heater ran blind 2 h a day: about 95 of the 235 kWh on one bill. I measured first (Shelly EM on solar and grid, metered plugs per load, a Sonoff probe on the tank), and we now heat water from the tank reading and solar export instead of a fixed schedule. On top of Home Assistant I built Casa, a React and Fastify PWA that puts energy, calendar, shopping, meals, tasks, documents (read by a local LLM), the cat feeder, robot vacuum, garage auto-close and the door camera in one place, so the household stops juggling apps and keeping everything in their heads. One Linux box, Docker Compose, LAN-only."
+      "summary": "We moved into a house with solar panels and no idea what they produced, what went to the grid, or how hot the water tank was, so the water heater ran blind 2 h a day: about 95 of the 235 kWh on one bill. I measured first (Shelly EM on solar and grid, metered plugs per load, a Sonoff probe on the tank), and the water heater now switches on by itself from the tank temperature and solar export instead of a fixed schedule. On top of Home Assistant I built Casa, a React and Fastify PWA that puts energy, calendar, shopping, meals, tasks, documents (read by a local LLM), the cat feeder, robot vacuum, garage auto-close and the door camera in one place, so the household stops juggling apps and keeping everything in their heads. One Linux box, Docker Compose, LAN-only."
     }
   ],
   "certification_images": {},
