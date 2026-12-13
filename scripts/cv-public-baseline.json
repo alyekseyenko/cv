@@ -56,7 +56,7 @@
       "title": "PHC ERP · Cloud Read Replica & Semantic Layer",
       "problem": "Two companies ran on separate on-prem ERP databases and Excel—CRM, automation, and leadership had no single trusted view of revenue, debt, stock, or customers.",
       "built": "Outbound-only Python sync to PostgreSQL, dbt marts (67 models, 114 tests), Metabase dashboards, read-only MCP metrics.",
-      "decision": "Outbound-only read replica instead of connecting AI and CRM to the on-prem ERP, so no agent or sync can ever write to billing data.",
+      "decision": "Outbound-only read replica instead of connecting AI and CRM to the on-prem ERP: agents and dashboards only read the copy, and the one write back (a new client) goes through a workflow a person approves.",
       "impact": [
         "Metabase dashboards the CEOs check daily: distributors, sales by rep, trending products, accounts near target or at risk, and activity",
         "Single reconciled metrics catalog with daily ERP checks and a 49-question regression suite (validation in progress)",
@@ -76,7 +76,7 @@
       "title": "HABITAI · Unified Operations Cockpit",
       "problem": "Operational data lived across ERP, CRM, logistics, and spreadsheets with no shared cockpit for owners or commercial teams.",
       "built": "Next.js and FastAPI cockpit with governed ERP metrics, read-only MCP Q&A, CRM AI in Twenty and Bigin for ~40 staff, multimodal RAG, and executive dashboards.",
-      "decision": "ERP stays read-only and staff confirm every CRM AI write; the platform is built spec-first (Spec Kit constitution, specs and plans) so coding agents work inside written rules.",
+      "decision": "AI reads the ERP but never writes to it, and staff confirm every CRM AI write; the platform is built spec-first (Spec Kit constitution, specs and plans) so coding agents work inside written rules.",
       "impact": [
         "Read-only MCP orchestration over governed dbt marts so leadership queries live KPIs safely",
         "CRM AI: a photo or free text becomes a confirmed client record in ~30 s instead of ~5 min, plus risk search and NL account Q&A",

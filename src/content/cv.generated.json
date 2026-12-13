@@ -51,7 +51,7 @@
         "Founded the 55-project Innovation Hub (~465h/month saved, ~28-day delivery) and brought Kanban and Scrum to both companies' commercial, marketing and UX/design teams; as acting Scrum Master I cleared the blockers behind stalled projects.",
         "Design and ship the systems myself with coding agents under spec-driven development (specs and plans first, AGENTS.md rules per repo, tests as the gate), review junior developer and design work, and coach the ~40 people who use the tools daily, turning their feedback into process, bug and UX fixes.",
         "Own the group's tech roadmap and spend proposals, open-source on Hetzner first: ~€40k/year in SaaS licences avoided at public list prices (estimate, Dec 2026).",
-        "Moved internal communication from email to a self-hosted Mattermost instead of paid Slack, and made it the team's control room: alerts from every system, human-in-the-loop approvals, customer replies, complaint tickets and quotes in one place."
+        "Across both companies the workflows sync ERP and CRM, assign every new contact to its sales rep, confirm appointments and send reminders and feedback requests, follow up proposals, open complaint tickets, flag debt and stock, and send the CEOs their reports; alerts and human approvals land in a self-hosted Mattermost that replaced internal email (chosen over paid Slack), and a new CRM client reaches the PHC ERP only after a person approves it."
       ]
     },
     {
@@ -118,7 +118,7 @@
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "problem": "Operational data lived across ERP, CRM, logistics, and spreadsheets with no shared cockpit for owners or commercial teams.",
       "built": "Next.js and FastAPI cockpit with governed ERP metrics, read-only MCP Q&A, CRM AI in Twenty and Bigin for ~40 staff, multimodal RAG, and executive dashboards.",
-      "decision": "ERP stays read-only and staff confirm every CRM AI write; the platform is built spec-first (Spec Kit constitution, specs and plans) so coding agents work inside written rules.",
+      "decision": "AI reads the ERP but never writes to it, and staff confirm every CRM AI write; the platform is built spec-first (Spec Kit constitution, specs and plans) so coding agents work inside written rules.",
       "impact": [
         "Read-only MCP orchestration over governed dbt marts so leadership queries live KPIs safely",
         "CRM AI: a photo or free text becomes a confirmed client record in ~30 s instead of ~5 min, plus risk search and NL account Q&A",
@@ -141,7 +141,7 @@
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "problem": "Two companies ran on separate on-prem ERP databases and Excel—CRM, automation, and leadership had no single trusted view of revenue, debt, stock, or customers.",
       "built": "Outbound-only Python sync to PostgreSQL, dbt marts (67 models, 114 tests), Metabase dashboards, read-only MCP metrics.",
-      "decision": "Outbound-only read replica instead of connecting AI and CRM to the on-prem ERP, so no agent or sync can ever write to billing data.",
+      "decision": "Outbound-only read replica instead of connecting AI and CRM to the on-prem ERP: agents and dashboards only read the copy, and the one write back (a new client) goes through a workflow a person approves.",
       "impact": [
         "Metabase dashboards the CEOs check daily: distributors, sales by rep, trending products, accounts near target or at risk, and activity",
         "Single reconciled metrics catalog with daily ERP checks and a 49-question regression suite (validation in progress)",
