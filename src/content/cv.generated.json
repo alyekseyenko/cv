@@ -11,7 +11,7 @@
     "photo": "/profile.jpeg",
     "pdf_url": "/Vadym_Alyekseyenko_CV.pdf"
   },
-  "summary": "Since 2020, I’ve been the sole technology owner at HABITARMOS / ESTORESRAINHA in Portugal. I work directly with both CEOs, write the software, run it in production and train the teams who use it.\n\nAt ESTORESRAINHA, the schedule was on paper and only one person knew it. I moved bookings into a shared CRM and built a field app so technicians could log visits on the road. The team now handles more than twice as many jobs a month.\n\nHABITARMOS revenue has roughly doubled since I joined (about 60% growth after inflation, based on ERP invoices). Across both companies, I introduced Kanban and Scrum to the commercial, marketing and design teams.\n\nIn my freelance practice, ALYGEN, I’ve closed €20k+ in work after automating audits of 6,000+ companies.",
+  "summary": "Since 2020, I’ve been the sole technology owner at HABITARMOS / ESTORESRAINHA in Portugal. I work with both CEOs to identify business problems, then design, build, test and operate the software across four brands. I choose architectures I can maintain myself, balancing reliability, running costs and business impact.\n\nAt ESTORESRAINHA, the schedule was on paper and only one person knew it. I moved bookings into a shared CRM and built a field app so technicians could log visits on the road. The team now handles more than twice as many jobs a month.\n\nHABITARMOS revenue has roughly doubled since I joined (about 60% growth after inflation, based on ERP invoices). Across both companies, I introduced Kanban and Scrum to the commercial, marketing and design teams.\n\nIn my freelance practice, ALYGEN, I’ve closed €20k+ in work after automating audits of 6,000+ companies.",
   "highlights": [
     {
       "label": "Saved each month across 55 internal automations",
@@ -48,8 +48,8 @@
         "Gave both CEOs a daily view of the two companies: Metabase dashboards on a governed PHC ERP read replica (5M+ rows, 15-min sync, 99.1% success) for sales by rep and distributor, trending products, and accounts near target or at risk.",
         "Cut new-client setup in the CRM from ~5 minutes to ~30 seconds (tested on 100+ contacts): AI in Twenty and Zoho Bigin turns a photo or free text into a record staff confirm, and surfaces account risks.",
         "Built the HABITAI cockpit across four brands (read-only MCP agents, multimodal RAG, predictive inventory) and 80+ production workflows (~22.5k n8n runs/week); light AI jobs run on local Ollama/Qwen for cost and privacy.",
-        "Founded the 55-project Innovation Hub (~465h/month saved, ~28-day delivery) and brought Kanban and Scrum to both companies' commercial, marketing and UX/design teams; as acting Scrum Master I cleared the blockers behind stalled projects.",
-        "Design and ship the systems myself with coding agents under spec-driven development (specs and plans first, AGENTS.md rules per repo, tests as the gate), review junior developer and design work, and coach the ~40 people who use the tools daily, turning their feedback into process, bug and UX fixes.",
+        "Founded the 55-project Innovation Hub (~465 hours saved per month, ~28-day delivery). As acting Scrum Master, I turned leadership priorities into a separate Kanban backlog of ~60 marketing and UX/UI items, cleared blockers and reviewed work before release.",
+        "I document trade-offs in Architecture Decision Records (ADRs) and use GitHub Actions CI to test business rules and check database migrations for the field and quoting apps. I review junior developers’ work and coach ~40 daily users, turning their feedback into workflow and UX improvements.",
         "Own the group's tech roadmap and spend proposals, open-source on Hetzner first: ~€40k/year in SaaS licences avoided at public list prices (estimate, Dec 2026).",
         "Across both companies the workflows sync ERP and CRM, assign every new contact to its sales rep, confirm appointments and send reminders and feedback requests, follow up proposals, open complaint tickets, flag debt and stock, and send the CEOs their reports; alerts and human approvals land in a self-hosted Mattermost that replaced internal email (chosen over paid Slack), and a new CRM client reaches the PHC ERP only after a person approves it."
       ]
@@ -95,7 +95,7 @@
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "problem": "Multi-brand websites, containers, hosts, and 80+ workflows were monitored across separate tools, turning incident triage into manual log hunting.",
       "built": "Docker Compose stack with Prometheus, Loki, Grafana Alloy, Python risk engine, and a Next.js SSE dashboard.",
-      "decision": "Explainable weighted score instead of a black-box anomaly model, so whoever is on call sees why a container is flagged.",
+      "decision": "I chose a weighted score over a black-box anomaly model so the person investigating an alert can see which signals triggered it. The trade-off is that weights and thresholds need manual tuning.",
       "impact": [
         "Computes an explainable per-container risk score (0.0-1.0) across containers, hosts, and n8n workflows",
         "Routes live degradation and sync-failure alerts into the team's self-hosted Mattermost (and Telegram)",
@@ -118,7 +118,8 @@
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "problem": "Operational data lived across ERP, CRM, logistics, and spreadsheets with no shared cockpit for owners or commercial teams.",
       "built": "Next.js and FastAPI cockpit with governed ERP metrics, read-only MCP Q&A, CRM AI in Twenty and Bigin for ~40 staff, multimodal RAG, and executive dashboards.",
-      "decision": "AI reads the ERP but never writes to it, and staff confirm every CRM AI write; the platform is built spec-first (Spec Kit constitution, specs and plans) so coding agents work inside written rules.",
+      "decision": "I kept ERP access read-only for AI and required staff to confirm CRM changes. That adds a review step but keeps people responsible for the records the business relies on.",
+      "quality": "I use Spec Kit plans and repository-specific AGENTS.md instructions to guide coding agents. Request IDs and timing logs help me investigate slow or failed requests.",
       "impact": [
         "Read-only MCP orchestration over governed dbt marts so leadership queries live KPIs safely",
         "CRM AI: a photo or free text becomes a confirmed client record in ~30 s instead of ~5 min, plus risk search and NL account Q&A",
@@ -141,7 +142,8 @@
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "problem": "Two companies ran on separate on-prem ERP databases and Excel—CRM, automation, and leadership had no single trusted view of revenue, debt, stock, or customers.",
       "built": "Outbound-only Python sync to PostgreSQL, dbt marts (67 models, 114 tests), Metabase dashboards, read-only MCP metrics.",
-      "decision": "Outbound-only read replica instead of connecting AI and CRM to the on-prem ERP: agents and dashboards only read the copy, and the one write back (a new client) goes through a workflow a person approves.",
+      "decision": "I chose incremental sync over a streaming platform to keep operations simple. Dashboards and AI read the replica rather than the live ERP, accepting a short delay. Only a human-approved workflow can create a new ERP client.",
+      "quality": "The sync rereads the day’s changes and uses idempotent upserts. This costs extra processing but lets me replay a batch without duplicating rows. The recovery procedure covers missed records and interrupted runs.",
       "impact": [
         "Metabase dashboards the CEOs check daily: distributors, sales by rep, trending products, accounts near target or at risk, and activity",
         "Single reconciled metrics catalog with daily ERP checks and a 49-question regression suite (validation in progress)",
@@ -174,10 +176,10 @@
       "image_alt": "Alygen CRM Leads Suite: scored companies, audits and pipeline value",
       "problem": "Manual B2B prospecting took ~2 hours per company for technical site checks, competitor research, and tailored Portuguese proposals.",
       "built": "Open-source polyglot CRM (React, Node.js, FastAPI, PostgreSQL/pgvector) with Chromium audits and ML scoring.",
-      "decision": "Audits run in Chromium before any outreach, so every proposal is based on what the prospect's site actually shows.",
+      "decision": "I run audits in Chromium before drafting proposals. Rendering each site takes longer than reading its HTML, but captures what a visitor actually sees.",
+      "quality": "The project has 65+ automated tests, including pytest checks for scoring rules and Vitest tests for the Node.js backend and React frontend. GitHub Actions runs both suites and builds the frontend.",
       "impact": [
-        "Localized proposals generated in under 3 minutes after automated site audits",
-        "Backed by 65+ automated tests (Vitest, Pytest) and GitHub Actions CI"
+        "Localized proposals generated in under 3 minutes after automated site audits"
       ],
       "tech": [
         "React",
@@ -204,7 +206,7 @@
       "image_alt": "ZohoSync dashboard: Python backend and React frontend for ERP-to-CRM commercial intelligence",
       "problem": "The sales team had no access to customer data: a 500+ distributor network lived in the ERP and spreadsheets, with no live view of targets or stalled deals.",
       "built": "FastAPI and Redis incremental bridge from PHC SQL Server to Zoho Bigin EU with rep KPIs and distributor analytics.",
-      "decision": "Incremental sync with a Redis cache so reps see live targets without loading the production ERP.",
+      "decision": "I used incremental sync and a Redis cache so sales reps can check targets without querying the ERP on every page load. The trade-off is a delay before new sales appear.",
       "impact": [
         "Surfaces gap-to-target, stalled deals, and at-risk accounts across 500+ distributors",
         "Feeds HABITAI commercial coaching views and executive reporting"
@@ -226,7 +228,8 @@
       "link": "https://github.com/alyekseyenko/services-blinds",
       "problem": "Everything ran on paper and only one person knew the schedule: no route planning, no fuel or km per technician, and no live visit state when customers called.",
       "built": "The field-service system technicians and office run the day on: routes, scheduling, interventions, measurements, payments, and customer history, synced to Twenty CRM.",
-      "decision": "Offline-first with a transactional outbox because technicians work in dead zones; voice notes instead of typing because they log visits between drives.",
+      "decision": "Technicians can record work offline, but they cannot close a visit while changes are pending. I moved measurements out of CRM notes into versioned PostgreSQL records and used a transactional outbox to sync the CRM asynchronously.",
+      "quality": "I documented the offline queue and measurement model in Architecture Decision Records (ADRs). GitHub Actions runs Vitest, checks PostgreSQL migrations, builds the Docker image and runs a Playwright login smoke test.",
       "impact": [
         "Service and follow-up jobs handled rose from ~40-50 to ~120 a month after rollout",
         "Automatic routes by zone and priority, with fuel, km and success rate per technician for the CEO",
@@ -249,7 +252,8 @@
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "problem": "Multi-brand quoting relied on manual PDF and spreadsheet lookup across 20+ suppliers—sales and technicians waited days while unit prices had to stay auditable.",
       "built": "Modular monolith with a microkernel: one pricing engine in the core, supplier rules as thin plug-ins, Docling/Celery PDF ingestion, and tool-only LLM assistance.",
-      "decision": "Microkernel inside one deploy instead of a service per supplier: a new supplier that fits an existing pricing method is catalog data, not new code (ADR-001).",
+      "decision": "I chose a modular monolith with supplier plug-ins over a service per supplier (ADR-001). I can operate it on one VPS, and the calculator, API and AI tools all use the same pricing engine. Suppliers that fit an existing pricing method need catalog data, not new code.",
+      "quality": "GitHub Actions runs pytest and checks Alembic migrations against PostgreSQL. Regression tests cover pricing rules and a catalog import bug that mistook page numbers in PDF indexes for prices.",
       "impact": [
         "Collapsed quote turnaround from days to minutes with frozen, auditable unit prices per proposal",
         "Writes proposals directly into Twenty CRM alongside measurements from the field PWA"
@@ -766,7 +770,6 @@
       "CrewAI",
       "Model Context Protocol (MCP)",
       "Agent skills",
-      "Spec-driven development",
       "Spec Kit",
       "Docling",
       "Qdrant",
@@ -783,9 +786,7 @@
       "React",
       "Next.js",
       "GraphQL",
-      "Celery",
-      "Vitest",
-      "Playwright"
+      "Celery"
     ],
     "Data": [
       "PostgreSQL",
@@ -801,7 +802,6 @@
       "Docker",
       "Docker Compose",
       "Linux",
-      "GitHub Actions",
       "Hetzner Cloud",
       "Google Cloud Platform",
       "Prometheus",
@@ -817,6 +817,34 @@
       "Twenty CRM",
       "PHC ERP",
       "Process Automation"
+    ],
+    "Engineering Practices & Quality": [
+      "Software Architecture",
+      "Architecture Decision Records (ADRs)",
+      "Spec-driven development",
+      "Modular Monoliths",
+      "Event-Driven Architecture",
+      "Transactional Outbox",
+      "Idempotency",
+      "Unit & Integration Testing",
+      "End-to-End Testing",
+      "GitHub Actions",
+      "Vitest",
+      "pytest",
+      "Playwright",
+      "Observability",
+      "Incident Recovery"
+    ],
+    "Leadership & Delivery": [
+      "Technical Leadership",
+      "Agile Delivery",
+      "Scrum",
+      "Kanban",
+      "Cross-functional Coordination",
+      "Technical Roadmapping",
+      "Stakeholder Management",
+      "UX/UI Review",
+      "Process Optimization"
     ]
   },
   "languages": [

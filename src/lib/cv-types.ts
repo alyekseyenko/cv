@@ -33,6 +33,7 @@ export type Project = {
   problem: string;
   built: string;
   decision?: string;
+  quality?: string;
   impact: string[];
   tech: string[];
 };

@@ -129,22 +129,31 @@ function curateExperience(experience) {
   }));
 }
 
-function applyExperienceOverlays(experience, overlays) {
-  if (!overlays || typeof overlays !== "object") return experience;
+function applyExperienceOverlays(experience, overlays, edits) {
   return experience.map((role) => {
-    const extra = overlays[role.company];
+    // Scope public copy to a specific role, not to every job at the same company.
+    const replacements = Object.entries(edits?.[role.role] ?? {});
+    if (role.bullets.length && replacements.length) {
+      const bullets = role.bullets.map((bullet) => {
+        const match = replacements.find(([prefix]) => bullet.startsWith(prefix));
+        return match ? normalizeCopy(match[1]) : bullet;
+      });
+      return { ...role, bullets };
+    }
+    const extra = overlays?.[role.company];
     if (!extra?.length) return role;
     if (role.bullets?.length) return role;
     return { ...role, bullets: extra.map((b) => normalizeCopy(b)).slice(0, 3) };
   });
 }
 
-function buildSkillGroups(hardSkills) {
+function buildSkillGroups(hardSkills, practiceGroups = {}) {
   const hardSet = new Set(hardSkills ?? []);
+  const practices = new Set(Object.values(practiceGroups).flat());
   const groups = Object.fromEntries(
     Object.entries(SKILL_GROUPS).map(([name, skills]) => [
       name,
-      skills.filter((s) => hardSet.has(s) || hardSet.has(s.replace(" (GCP)", ""))),
+      skills.filter((s) => !practices.has(s) && (hardSet.has(s) || hardSet.has(s.replace(" (GCP)", "")))),
     ]),
   );
   for (const [name, list] of Object.entries(groups)) {
@@ -152,7 +161,7 @@ function buildSkillGroups(hardSkills) {
       ...new Set(list.map((s) => s.replace("Google Cloud Platform (GCP)", "Google Cloud Platform"))),
     ];
   }
-  return groups;
+  return { ...groups, ...practiceGroups };
 }
 
 const CREDENTIAL_URLS = {
@@ -243,6 +252,7 @@ function mapFeaturedProject(rawProject, overlay) {
       overlay.built ||
       normalizeCopy(rawProject.role || rawProject.context?.split(/(?<=[.!?])\s+/)[1] || ""),
     decision: overlay.decision ? normalizeCopy(overlay.decision) : undefined,
+    quality: overlay.quality ? normalizeCopy(overlay.quality) : undefined,
     impact,
     tech,
   };
@@ -294,6 +304,7 @@ export function buildPublicCv(raw, baselinePath) {
   const experience = applyExperienceOverlays(
     dedupeExperienceBullets(curateExperience(raw.experience)),
     baseline.experience_overlays,
+    baseline.experience_edits,
   );
 
   const info = raw.personal_info ?? {};
@@ -319,7 +330,7 @@ export function buildPublicCv(raw, baselinePath) {
     archive_sites: baseline.archive_sites ?? [],
     archive_generative: baseline.archive_generative ?? [],
     archive_labs: baseline.archive_labs ?? [],
-    skill_groups: buildSkillGroups(raw.hard_skills),
+    skill_groups: buildSkillGroups(raw.hard_skills, baseline.practice_groups),
     languages: raw.languages ?? [],
     education: (raw.education ?? []).map((ed) => ({
       degree: normalizeCopy(ed.degree),

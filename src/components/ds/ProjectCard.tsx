@@ -4,7 +4,7 @@ import { ChevronDown, ExternalLink } from "lucide-react";
 
 export function ProjectCard({ project }: { project: Project }) {
   const [outcome, ...moreResults] = project.impact;
-  const hasContext = project.problem || project.built || moreResults.length > 0;
+  const hasContext = project.problem || project.built || project.quality || moreResults.length > 0;
 
   return (
     <article id={project.id} className="cv-row print-break-inside-avoid">
@@ -61,10 +61,15 @@ export function ProjectCard({ project }: { project: Project }) {
                   <p>{project.built}</p>
                 </div>
               ) : null}
+              {project.quality ? (
+                <div>
+                  <h4 className="text-section-title mb-1">Engineering &amp; Quality</h4>
+                  <p>{project.quality}</p>
+                </div>
+              ) : null}
             </div>
           </details>
         ) : null}
-
       </div>
     </article>
   );
