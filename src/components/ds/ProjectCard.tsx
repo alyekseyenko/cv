@@ -1,87 +1,54 @@
-"use client";
-
 import type { Project } from "@/lib/cv-types";
-import { Badge } from "@/components/ui/badge";
 import { ImageLightbox } from "@/components/cv/ImageLightbox";
-import { ExternalLink } from "lucide-react";
+import { ChevronDown, ExternalLink } from "lucide-react";
 
 export function ProjectCard({ project }: { project: Project }) {
-  const hasContext = Boolean(project.problem || project.built);
+  const [outcome, ...moreResults] = project.impact;
+  const hasContext = project.problem || project.built || moreResults.length > 0;
 
   return (
-    <article className="flex h-full flex-col border border-border/80 bg-card print-break-inside-avoid">
-      {project.image ? (
-        <div className="relative h-24 w-full border-b border-border/70 bg-muted/40 sm:h-28">
-          <ImageLightbox
-            src={project.image}
-            sources={project.images?.length ? project.images : [project.image]}
-            alt={project.image_alt || project.title}
-          />
-        </div>
-      ) : null}
-      <div className="flex flex-1 flex-col gap-4 p-5">
-        <header className="space-y-1">
-          <div className="flex flex-wrap items-start justify-between gap-2">
-            <h3 className="text-base font-medium leading-snug text-foreground">
-              {project.link ? (
-                <a
-                  href={project.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="no-accent-link inline-flex items-center gap-1.5 hover:underline"
-                >
-                  {project.title}
-                  <ExternalLink className="size-3.5 shrink-0 opacity-50" aria-hidden />
-                </a>
-              ) : (
-                project.title
-              )}
-            </h3>
-            {project.period ? (
-              <span className="font-mono-data text-xs text-muted-foreground">
-                {project.period}
-              </span>
-            ) : null}
+    <article id={project.id} className="cv-row print-break-inside-avoid">
+      <header>
+        <p className="font-mono-data text-xs text-muted-foreground">{project.period}</p>
+        <h3 className="mt-3 text-xl font-medium leading-snug tracking-tight">
+          {project.link ? (
+            <a href={project.link} target="_blank" rel="noopener noreferrer" className="underline-offset-4 hover:underline">
+              {project.title} <ExternalLink className="inline size-4" aria-hidden />
+            </a>
+          ) : project.title}
+        </h3>
+        <p className="mt-2 text-sm text-muted-foreground">{project.company}</p>
+        {project.image ? (
+          <div className="no-print mt-4 aspect-video max-w-sm rounded-md border bg-muted">
+            <ImageLightbox src={project.image} sources={project.images} alt={project.image_alt || project.title} />
           </div>
-          {project.company ? (
-            <p className="text-xs text-muted-foreground">{project.company}</p>
-          ) : null}
-        </header>
-
-        {project.impact?.length ? (
-          <ul className="space-y-1.5 text-sm leading-relaxed text-foreground/90">
-            {project.impact.map((item) => (
-              <li
-                key={item.slice(0, 48)}
-                className="border-l-2 border-primary/30 pl-3 font-medium"
-              >
-                {item}
-              </li>
-            ))}
-          </ul>
         ) : null}
-
+      </header>
+      <div className="prose-measure space-y-4 text-[0.9375rem] leading-relaxed">
+        {outcome ? <p className="text-lg font-medium leading-snug text-primary">{outcome}</p> : null}
         {project.decision ? (
           <div>
             <p className="text-section-title mb-1">Key decision</p>
-            <p className="text-sm leading-relaxed text-foreground/85">{project.decision}</p>
+            <p>{project.decision}</p>
           </div>
         ) : null}
-
+        {project.tech?.length ? (
+          <ul className="tech-list" translate="no">
+            {project.tech.map((t) => <li key={t}>{t}</li>)}
+          </ul>
+        ) : null}
         {hasContext ? (
-          <details className="group mt-auto text-sm">
-            <summary className="cursor-pointer list-none text-section-title transition-colors hover:text-foreground [&::-webkit-details-marker]:hidden">
-              <span className="inline-flex items-center gap-1">
-                Context
-                <span className="font-mono-data text-[10px] font-normal text-muted-foreground group-open:hidden">
-                  +
-                </span>
-                <span className="font-mono-data hidden text-[10px] font-normal text-muted-foreground group-open:inline">
-                  −
-                </span>
-              </span>
+          <details className="group text-sm">
+            <summary className="flex min-h-11 w-fit cursor-pointer list-none items-center gap-2 font-medium text-primary underline-offset-4 hover:underline [&::-webkit-details-marker]:hidden">
+              Project Details<span className="sr-only">: {project.title}</span>
+              <ChevronDown className="size-4 group-open:rotate-180" aria-hidden />
             </summary>
-            <div className="mt-3 space-y-3 border-t border-border/60 pt-3 leading-relaxed text-foreground/85">
+            <div className="space-y-4 border-l-2 pl-4 leading-relaxed">
+              {moreResults.length ? (
+                <ul className="list-disc space-y-1 pl-4">
+                  {moreResults.map((result) => <li key={result}>{result}</li>)}
+                </ul>
+              ) : null}
               {project.problem ? (
                 <div>
                   <p className="text-section-title mb-1">Problem</p>
@@ -98,23 +65,6 @@ export function ProjectCard({ project }: { project: Project }) {
           </details>
         ) : null}
 
-        {!hasContext && project.problem ? (
-          <p className="text-sm leading-relaxed text-foreground/85">{project.problem}</p>
-        ) : null}
-
-        {project.tech?.length ? (
-          <div className="mt-auto flex flex-wrap gap-1.5 pt-1">
-            {project.tech.map((t) => (
-              <Badge
-                key={t}
-                variant="secondary"
-                className="rounded-md border-0 bg-muted px-2 py-0 font-normal text-muted-foreground"
-              >
-                {t}
-              </Badge>
-            ))}
-          </div>
-        ) : null}
       </div>
     </article>
   );

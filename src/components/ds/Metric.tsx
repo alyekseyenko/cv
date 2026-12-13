@@ -1,28 +1,10 @@
-import { Card, CardContent } from "@/components/ui/card";
-import { cn } from "@/lib/utils";
+import type { Highlight } from "@/lib/cv-types";
 
-export function Metric({
-  label,
-  value,
-  className,
-}: {
-  label: string;
-  value: string;
-  className?: string;
-}) {
+export function Metric({ label, value }: Highlight) {
   return (
-    <Card
-      className={cn(
-        "border-0 border-l-2 border-primary/25 bg-transparent shadow-none ring-0 print:border print:bg-white print:shadow-none",
-        className,
-      )}
-    >
-      <CardContent className="flex flex-col gap-1 p-3 pl-4 sm:p-4">
-        <span className="font-mono-data metric-value text-lg font-medium tracking-tight">
-          {value}
-        </span>
-        <span className="text-xs leading-snug text-muted-foreground">{label}</span>
-      </CardContent>
-    </Card>
+    <div className="flex flex-col gap-1 py-4">
+      <dt className="text-pretty text-sm text-muted-foreground">{label}</dt>
+      <dd className="order-first text-2xl font-medium tracking-tight text-primary tabular-nums">{value}</dd>
+    </div>
   );
 }

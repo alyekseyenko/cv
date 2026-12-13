@@ -1,5 +1,3 @@
-"use client";
-
 import type { Certification } from "@/lib/cv-types";
 import { ImageLightbox } from "@/components/cv/ImageLightbox";
 import { ExternalLink } from "lucide-react";

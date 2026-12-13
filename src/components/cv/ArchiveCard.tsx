@@ -1,5 +1,3 @@
-"use client";
-
 import type { ArchiveItem } from "@/lib/cv-types";
 import { ImageLightbox } from "@/components/cv/ImageLightbox";
 import { ExternalLink } from "lucide-react";
@@ -15,7 +13,7 @@ export function ArchiveCard({ item }: { item: ArchiveItem }) {
             src={cover}
             sources={gallery}
             alt={item.title}
-            className="absolute inset-0 block cursor-zoom-in border-0 bg-transparent p-0 text-left"
+            className="absolute inset-0 block cursor-zoom-in text-left hover:opacity-90 focus-visible:-outline-offset-4"
             imgClassName="size-full object-cover object-top"
           />
         </div>

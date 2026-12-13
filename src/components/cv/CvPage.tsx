@@ -1,33 +1,14 @@
-import {
-  Container,
-  Metric,
-  ProjectCard,
-  Section,
-  SkillGroup,
-  Timeline,
-  WorkList,
-} from "@/components/ds";
+import { Container } from "@/components/ds/Container";
+import { Metric } from "@/components/ds/Metric";
+import { ProjectCard } from "@/components/ds/ProjectCard";
+import { Section } from "@/components/ds/Section";
+import { SkillGroup } from "@/components/ds/SkillGroup";
+import { Timeline } from "@/components/ds/Timeline";
+import { WorkList } from "@/components/ds/WorkList";
 import { Certifications } from "@/components/cv/Certifications";
 import { HeroSection } from "@/components/cv/HeroSection";
 import { SiteNav } from "@/components/cv/SiteNav";
 import { cv } from "@/lib/cv";
-import type { Project } from "@/lib/cv-types";
-
-function startYear(period: string) {
-  const match = period.match(/20\d{2}/);
-  return match ? match[0] : "Earlier";
-}
-
-function groupProjects(projects: Project[]) {
-  const groups: [string, Project[]][] = [];
-  for (const project of projects) {
-    const year = startYear(project.period);
-    const last = groups.at(-1);
-    if (last && last[0] === year) last[1].push(project);
-    else groups.push([year, [project]]);
-  }
-  return groups;
-}
 
 const HERO_HIGHLIGHT_COUNT = 3;
 
@@ -50,29 +31,24 @@ export function CvPage() {
 
   return (
     <>
-      <SiteNav />
+      <SiteNav pdfHref={cv.personal_info.pdf_url} />
       <main id="main-content">
         <Container>
           <HeroSection info={cv.personal_info} snapshotMetrics={snapshotMetrics} />
 
           <Section id="about" title="About">
-            <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,20rem)] lg:gap-12 xl:grid-cols-[minmax(0,38rem)_1fr]">
-              <div className="prose-measure space-y-4">
+            <div className="grid gap-6 lg:grid-cols-[1.8fr_1fr] lg:gap-16 print:grid-cols-[1fr_14rem]">
+              <div className="prose-measure space-y-4 leading-relaxed">
                 {cv.summary.split(/\n\n+/).map((paragraph) => (
-                  <p
-                    key={paragraph.slice(0, 48)}
-                    className="text-sm leading-[1.65] text-foreground/90 sm:text-[0.9375rem]"
-                  >
-                    {paragraph}
-                  </p>
+                  <p key={paragraph}>{paragraph}</p>
                 ))}
               </div>
               {aboutMetrics.length > 0 ? (
-                <div className="grid grid-cols-1 gap-3 sm:grid-cols-3 lg:grid-cols-1 lg:gap-2.5">
+                <dl className="grid content-start divide-y border-t sm:grid-cols-3 sm:gap-6 sm:divide-y-0 lg:grid-cols-1 lg:gap-0 lg:divide-y">
                   {aboutMetrics.map((h) => (
                     <Metric key={h.label} label={h.label} value={h.value} />
                   ))}
-                </div>
+                </dl>
               ) : null}
             </div>
           </Section>
@@ -83,19 +59,12 @@ export function CvPage() {
 
           <Section
             id="projects"
-            title="Selected systems"
-            subtitle="Newest first. Production platforms, data pipelines, and open-source tools I architected and operate."
+            title="Selected Systems"
+            subtitle="Production systems I built and operate, with the decisions behind them."
           >
-            <div className="space-y-10">
-              {groupProjects(cv.projects).map(([year, items]) => (
-                <div key={year}>
-                  <h3 className="mb-3 font-mono-data text-xs text-muted-foreground">{year}</h3>
-                  <div className="grid grid-cols-1 gap-4 md:grid-cols-2 md:items-start">
-                    {items.map((project) => (
-                      <ProjectCard key={project.id} project={project} />
-                    ))}
-                  </div>
-                </div>
+            <div className="divide-y">
+              {cv.projects.map((project) => (
+                <ProjectCard key={project.id} project={project} />
               ))}
             </div>
           </Section>
@@ -103,23 +72,23 @@ export function CvPage() {
           {cv.other_work.length > 0 ? (
             <Section
               id="labs"
-              title="Open-source labs & personal systems"
-              subtitle="Internal automation portfolio, R&D harnesses, and self-hosted personal lab—kept separate from employer production."
+              title="Labs & Personal Systems"
+              subtitle="Open-source projects and personal experiments outside employer production."
             >
               <WorkList items={cv.other_work} />
             </Section>
           ) : null}
 
-          <Section id="skills" title="Technical stack">
-            <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+          <Section id="skills" title="Technical Stack">
+            <div className="divide-y">
               {skillEntries.map(([name, skills]) => (
                 <SkillGroup key={name} name={name} skills={skills} />
               ))}
             </div>
           </Section>
 
-          <Section id="education" title="Education & credentials">
-            <div className="grid gap-10 lg:grid-cols-2 lg:gap-12">
+          <Section id="education" title="Education & Credentials">
+            <div className="grid gap-10 lg:grid-cols-2 lg:gap-12 print:grid-cols-2">
               <div>
                 <p className="text-section-title mb-4">Education</p>
                 <ul className="space-y-4">
@@ -155,24 +124,15 @@ export function CvPage() {
               </ul>
             </div>
           </Section>
-          <div className="pb-16 pt-4">
-            <a
-              href="/archive"
-              className="no-accent-link group flex flex-col gap-1 border-t border-border/80 pt-6 sm:flex-row sm:items-baseline sm:justify-between"
-            >
-              <h3 className="text-sm font-medium text-foreground group-hover:text-primary">
-                Archive — sites & generative work
-              </h3>
-              <span className="text-sm text-muted-foreground group-hover:text-primary">
-                Open →
-              </span>
-            </a>
-          </div>
         </Container>
       </main>
-      <footer className="border-t border-border/60 py-8 text-center text-xs text-muted-foreground">
-        <Container>
-          © {new Date().getFullYear()} {cv.personal_info.name}
+      <footer className="no-print border-t py-8 text-sm">
+        <Container className="flex flex-wrap items-center justify-between gap-x-6">
+          <a className="contact-link font-medium" href={`mailto:${cv.personal_info.email}`}>
+            {cv.personal_info.email}
+          </a>
+          <a className="contact-link" href="/archive">Archive: Sites, Art & Labs</a>
+          <a className="contact-link" href="#top">Back to Top ↑</a>
         </Container>
       </footer>
     </>

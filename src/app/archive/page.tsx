@@ -1,6 +1,6 @@
 import { ArchiveCard } from "@/components/cv/ArchiveCard";
 import { SiteNav } from "@/components/cv/SiteNav";
-import { Container } from "@/components/ds";
+import { Container } from "@/components/ds/Container";
 import { cv } from "@/lib/cv";
 import type { ArchiveItem } from "@/lib/cv-types";
 import type { Metadata } from "next";
@@ -41,8 +41,8 @@ export default function ArchivePage() {
 
   return (
     <>
-      <SiteNav variant="archive" />
-      <main>
+      <SiteNav variant="archive" pdfHref={cv.personal_info.pdf_url} />
+      <main id="main-content">
         <Container>
           <header className="pt-16 pb-8 sm:pt-20">
             <p className="text-section-title">Archive</p>

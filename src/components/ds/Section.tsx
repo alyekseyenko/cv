@@ -16,18 +16,18 @@ export function Section({
   return (
     <section
       id={id}
-      className={cn("scroll-mt-24 py-10 sm:py-12 print-break-inside-avoid", className)}
+      className={cn("border-b py-10 last:border-0 sm:py-12 print:py-5", className)}
       aria-labelledby={`${id}-heading`}
     >
-      <div className="mb-6 border-b border-border/70 pb-3">
+      <div className="mb-6">
         <h2
           id={`${id}-heading`}
-          className="font-heading text-xl font-normal tracking-tight text-foreground sm:text-[1.35rem]"
+          className="font-heading text-4xl tracking-tight sm:text-[2.75rem] sm:leading-tight"
         >
           {title}
         </h2>
         {subtitle ? (
-          <p className="mt-1.5 text-sm text-muted-foreground">{subtitle}</p>
+          <p className="mt-2 text-pretty text-sm text-muted-foreground sm:text-base">{subtitle}</p>
         ) : null}
       </div>
       {children}

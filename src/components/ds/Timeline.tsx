@@ -1,58 +1,30 @@
 import type { Experience } from "@/lib/cv-types";
-import { cn } from "@/lib/utils";
 
 export function Timeline({ items }: { items: Experience[] }) {
   return (
-    <ol className="space-y-12 lg:space-y-14">
-      {items.map((item, idx) => {
-        const current = idx === 0;
-        return (
-          <li
-            key={`${item.company}-${item.period}`}
-            className="print-break-inside-avoid border-t border-border/80 pt-8 first:border-t-0 first:pt-0"
-          >
-            <div className="lg:grid lg:grid-cols-[10.5rem_minmax(0,1fr)] lg:gap-x-10 xl:grid-cols-[11.5rem_minmax(0,1fr)]">
-              <div className="mb-3 lg:mb-0 lg:pt-0.5">
-                <time
-                  className="font-mono-data block text-xs text-muted-foreground"
-                  dateTime={item.period}
-                >
-                  {item.period}
-                </time>
-                {current ? (
-                  <span className="mt-2 inline-block text-[10px] font-semibold uppercase tracking-wider text-primary">
-                    Current
-                  </span>
-                ) : null}
-              </div>
-              <div>
-                <h3
-                  className={cn(
-                    "font-heading text-lg leading-snug text-foreground",
-                    current && "text-[1.2rem]",
-                  )}
-                >
-                  {item.role}
-                </h3>
-                <p className="mt-1 text-sm text-muted-foreground">
-                  {item.company}
-                  {item.location ? ` · ${item.location}` : ""}
-                </p>
-                <ul className="mt-4 max-w-[42rem] list-none space-y-2.5 text-sm leading-relaxed text-foreground/88">
-                  {item.bullets.map((bullet) => (
-                    <li
-                      key={bullet.slice(0, 48)}
-                      className="relative pl-4 before:absolute before:left-0 before:top-[0.65em] before:h-px before:w-2.5 before:bg-border"
-                    >
-                      {bullet}
-                    </li>
-                  ))}
-                </ul>
-              </div>
+    <ol className="divide-y">
+      {items.map((item, index) => (
+        <li key={`${item.company}-${item.period}`} className="cv-row">
+          <header>
+            <div className="flex flex-wrap items-center gap-3">
+              <span className="font-mono-data text-xs text-muted-foreground">{item.period}</span>
+              {index === 0 && item.period.endsWith("Present") ? (
+                <span className="rounded bg-accent px-2 py-1 text-xs font-medium text-primary">Current</span>
+              ) : null}
             </div>
-          </li>
-        );
-      })}
+            <h3 className="mt-3 text-xl font-medium leading-snug tracking-tight">{item.role}</h3>
+            <p className="mt-2 text-sm text-muted-foreground">
+              {item.company}
+              {item.location ? ` · ${item.location}` : ""}
+            </p>
+          </header>
+          <ul className="prose-measure list-disc space-y-3 pl-5 text-[0.9375rem] leading-relaxed marker:text-primary">
+            {item.bullets.map((bullet) => (
+              <li key={bullet} className="break-inside-avoid pl-1">{bullet}</li>
+            ))}
+          </ul>
+        </li>
+      ))}
     </ol>
   );
 }

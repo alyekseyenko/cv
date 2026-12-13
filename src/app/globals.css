@@ -4,27 +4,27 @@
 
 @layer base {
   :root {
-    --background: oklch(0.988 0.004 90);
+    --background: #faf9f5;
     --foreground: oklch(0.19 0.01 286);
     --card: oklch(1 0 0);
     --card-foreground: oklch(0.19 0.01 286);
     --popover: oklch(1 0 0);
     --popover-foreground: oklch(0.19 0.01 286);
-    --primary: oklch(0.32 0.09 255);
+    --primary: #173f88;
     --primary-foreground: oklch(0.99 0 0);
     --secondary: oklch(0.965 0.006 90);
     --secondary-foreground: oklch(0.19 0.01 286);
     --muted: oklch(0.96 0.005 90);
-    --muted-foreground: oklch(0.48 0.02 286);
+    --muted-foreground: #505963;
     --accent: oklch(0.94 0.02 255);
     --accent-foreground: oklch(0.28 0.08 255);
     --destructive: oklch(0.577 0.245 27.325);
     --destructive-foreground: oklch(0.985 0 0);
-    --border: oklch(0.9 0.008 90);
+    --border: #d8d9d6;
     --input: oklch(0.9 0.008 90);
     --ring: oklch(0.42 0.1 255);
     --radius: 0.5rem;
-    --link: oklch(0.36 0.11 255);
+    --link: var(--primary);
   }
 
   * {
@@ -36,17 +36,61 @@
   }
 
   html {
-    @apply scroll-smooth;
+    @apply scroll-smooth scroll-pt-20;
+    overflow-wrap: anywhere;
   }
 
-  a:not([class*="bg-"]):not(.no-accent-link) {
+  a {
     color: var(--link);
+  }
+
+  :is(a, button, summary) {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: rgb(23 63 136 / 12%);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--ring);
+    outline-offset: 3px;
+  }
+
+  :is(h1, h2, h3, h4) {
+    text-wrap: balance;
+    break-after: avoid;
+  }
+
+  html:has(dialog[open]) {
+    overflow: hidden;
+  }
+
+  @media (pointer: fine) {
+    html {
+      overscroll-behavior: none;
+    }
   }
 
   @media (prefers-reduced-motion: reduce) {
     html {
       scroll-behavior: auto;
     }
+  }
+}
+
+@layer components {
+  .nav-link {
+    @apply flex min-h-11 items-center text-sm font-medium text-foreground underline-offset-8 hover:text-primary hover:underline;
+  }
+  .contact-link {
+    @apply inline-flex min-h-11 min-w-0 items-center gap-1.5 underline-offset-4 hover:underline;
+  }
+  .cv-row {
+    @apply grid items-start gap-5 py-8 first:pt-0 last:pb-0 lg:grid-cols-[1fr_1.85fr] lg:gap-16;
+  }
+  .tech-list {
+    @apply flex flex-wrap gap-1.5 text-xs text-muted-foreground;
+  }
+  .tech-list li {
+    @apply rounded-md bg-muted px-2.5 py-1;
   }
 }
 
@@ -60,9 +104,14 @@
     font-variant-numeric: tabular-nums;
   }
   .text-display {
-    font-size: clamp(2rem, 1.75rem + 1.5vw, 3rem);
-    line-height: 1.08;
-    letter-spacing: -0.02em;
+    font-size: clamp(2rem, 10.6vw, 5rem);
+    line-height: 1;
+    letter-spacing: -0.035em;
+  }
+  @media (min-width: 40rem) {
+    .text-display {
+      font-size: clamp(3rem, 6.8vw, 5rem);
+    }
   }
   .text-section-title {
     font-size: 0.75rem;
@@ -72,10 +121,8 @@
     color: var(--muted-foreground);
   }
   .prose-measure {
-    max-width: 38rem;
-  }
-  .metric-value {
-    color: var(--link);
+    max-width: 70ch;
+    text-wrap: pretty;
   }
 }
 
@@ -83,9 +130,54 @@
   @page {
     margin: 1.2cm;
   }
+  html {
+    font-size: 13px;
+  }
   body {
     background: white !important;
     print-color-adjust: exact;
+  }
+  main > div {
+    padding-inline: 0;
+  }
+  #top {
+    padding-top: 0;
+  }
+  #top img {
+    width: 6rem;
+  }
+  #top dl {
+    margin-top: 0.5rem;
+    padding-block: 1rem;
+  }
+  #about dl {
+    display: block;
+    border: 0;
+  }
+  #about dl div {
+    padding: 0 0 1rem;
+  }
+  .cv-row {
+    grid-template-columns: 1fr 2.6fr;
+    gap: 1.4rem;
+    padding-block: 1rem;
+  }
+  .cv-row h3 {
+    margin-top: 0.25rem;
+    font-size: 1.15rem;
+  }
+  .prose-measure {
+    max-width: none;
+  }
+  .cv-row :is(li, p) {
+    line-height: 1.45;
+  }
+  .tech-list li {
+    padding: 0.15rem;
+  }
+  #projects .prose-measure > * + *,
+  details > div > * + * {
+    margin-top: 0.5rem;
   }
   .no-print {
     display: none !important;
@@ -95,6 +187,9 @@
   }
   details > summary {
     display: none !important;
+  }
+  details::details-content {
+    content-visibility: visible;
   }
   details > div {
     display: block !important;

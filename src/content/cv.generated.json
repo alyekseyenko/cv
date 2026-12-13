@@ -2,7 +2,7 @@
   "personal_info": {
     "name": "Vadym Alyekseyenko",
     "title": "AI & Automation Engineer · Digital Transformation Lead",
-    "tagline": "Sole technology owner for a four-brand industrial group. I turn ERP data into trusted numbers, AI tools and automations people actually use, and I build, ship and run them in production.",
+    "tagline": "I build and run the software behind four industrial brands, from ERP data pipelines to AI tools for sales and field teams.",
     "email": "vadymalyekseyenko@gmail.com",
     "phone": "+351910799500",
     "location": "Portugal · Remote",
@@ -11,19 +11,19 @@
     "photo": "/profile.jpeg",
     "pdf_url": "/Vadym_Alyekseyenko_CV.pdf"
   },
-  "summary": "I build AI and automation that runs a real business, not demos. For six years I have been the sole technology owner at HABITARMOS / ESTORESRAINHA, a four-brand industrial group in Portugal, connecting ERP, CRM, field operations, quoting and leadership dashboards into one governed stack.\n\nHABITARMOS revenue has roughly doubled since I joined in 2020 (about +60% after inflation, from ERP invoicing), and the CEO asked me to bring the same approach to ESTORESRAINHA. It ran on paper, and only one person knew the schedule. Today the whole team works from one CRM, the field team handles more than twice the jobs, and AI captures a new client in seconds. I also brought Kanban and Scrum to the commercial, marketing and design teams, so everyone can see what ships and what is stuck.\n\nI work directly with both CEOs, from the business question to the system in production, and coach the people who use what I build. One person who can sit with the business, write the code, run it in production and get it adopted, on a lean, mostly open-source stack. My freelance practice, ALYGEN, has closed €20k+ after automated audits of 6,000+ companies.",
+  "summary": "Since 2020, I’ve been the sole technology owner at HABITARMOS / ESTORESRAINHA in Portugal. I work directly with both CEOs, write the software, run it in production and train the teams who use it.\n\nAt ESTORESRAINHA, the schedule was on paper and only one person knew it. I moved bookings into a shared CRM and built a field app so technicians could log visits on the road. The team now handles more than twice as many jobs a month.\n\nHABITARMOS revenue has roughly doubled since I joined (about 60% growth after inflation, based on ERP invoices). Across both companies, I introduced Kanban and Scrum to the commercial, marketing and design teams.\n\nIn my freelance practice, ALYGEN, I’ve closed €20k+ in work after automating audits of 6,000+ companies.",
   "highlights": [
     {
-      "label": "Hours saved by 55 internal automations",
-      "value": "~465h/mo"
+      "label": "Saved each month across 55 internal automations",
+      "value": "~465 h"
     },
     {
-      "label": "New client in the CRM with AI capture (was ~5 min)",
-      "value": "~30 s"
+      "label": "Time to add a new CRM client with AI capture",
+      "value": "~5 min → ~30 s"
     },
     {
-      "label": "Field service jobs a month after the app rollout (~40-50 to ~120)",
-      "value": "~2.5x"
+      "label": "Field jobs per month before and after app rollout",
+      "value": "~40–50 → ~120"
     },
     {
       "label": "Production workflows (~22.5k n8n/week)",
@@ -34,7 +34,7 @@
       "value": "5M+ rows"
     },
     {
-      "label": "Use the internal tools daily (field app, quoting, CRM AI)",
+      "label": "Daily users of the field app, quoting tools and CRM AI",
       "value": "~40 people"
     }
   ],

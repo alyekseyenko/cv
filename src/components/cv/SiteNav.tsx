@@ -1,16 +1,7 @@
 "use client";
 
-import { Button } from "@/components/ui/button";
-import {
-  Sheet,
-  SheetContent,
-  SheetHeader,
-  SheetTitle,
-  SheetTrigger,
-} from "@/components/ui/sheet";
-import { cn } from "@/lib/utils";
-import { Download, Menu } from "lucide-react";
-import { useState } from "react";
+import { Download, Menu, X } from "lucide-react";
+import { Container } from "@/components/ds/Container";
 
 const HOME_LINKS = [
   { href: "#about", label: "About" },
@@ -21,111 +12,70 @@ const HOME_LINKS = [
   { href: "#education", label: "Credentials" },
 ];
 
-const PDF_HREF = "/Vadym_Alyekseyenko_CV.pdf";
-
-function NavLinks({
-  className,
-  onNavigate,
-  home,
+export function SiteNav({
+  variant = "home",
+  pdfHref = "/Vadym_Alyekseyenko_CV.pdf",
 }: {
-  className?: string;
-  onNavigate?: () => void;
-  home: boolean;
+  variant?: "home" | "archive";
+  pdfHref?: string;
 }) {
-  const links = home
-    ? HOME_LINKS
-    : HOME_LINKS.map((l) => ({ ...l, href: `/${l.href}` }));
-  return (
-    <ul className={cn("flex gap-1", className)}>
-      {links.map((link) => (
-        <li key={link.href}>
-          <a
-            href={link.href}
-            onClick={onNavigate}
-            className="rounded-md px-3 py-1.5 text-sm text-muted-foreground transition-colors hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-          >
-            {link.label}
-          </a>
-        </li>
-      ))}
-    </ul>
-  );
-}
-
-export function SiteNav({ variant = "home" }: { variant?: "home" | "archive" }) {
-  const [open, setOpen] = useState(false);
   const home = variant === "home";
+  const links = (
+    <>
+      {HOME_LINKS.map(({ href, label }) => (
+        <a key={href} href={home ? href : `/${href}`} className="nav-link">
+          {label}
+        </a>
+      ))}
+      <a href="/archive" aria-current={home ? undefined : "page"} className="nav-link text-muted-foreground">
+        Archive
+      </a>
+    </>
+  );
 
   return (
-    <header className="no-print sticky top-0 z-50 border-b border-border/60 bg-background/80 backdrop-blur-md">
-      <div className="mx-auto flex h-14 w-full max-w-[72.5rem] items-center justify-between gap-2 px-5 sm:px-8 lg:px-10">
+    <header className="no-print sticky top-0 z-50 border-b bg-background">
+      <Container className="flex h-16 items-center justify-between gap-3">
         <a
           href={home ? "#top" : "/"}
-          className="font-heading text-sm text-foreground hover:opacity-80"
+          aria-label={home ? "Back to top" : "Back to CV"}
+          className="font-heading text-3xl tracking-tighter text-primary hover:underline"
         >
           VA
         </a>
-        <nav className="hidden items-center gap-2 md:flex" aria-label="Primary">
-          <NavLinks className="flex-row" home={home} />
-          <a
-            href="/archive"
-            className="rounded-md px-3 py-1.5 text-sm text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
-          >
-            Archive
-          </a>
+        <nav className="hidden gap-6 lg:flex" aria-label="Primary">
+          {links}
         </nav>
-        <div className="flex items-center gap-1.5 sm:gap-2">
+        <div className="flex items-center gap-2">
           <a
-            href={PDF_HREF}
+            href={pdfHref}
             download="Vadym_Alyekseyenko_CV.pdf"
-            className="inline-flex h-8 shrink-0 items-center gap-1 rounded-md bg-primary px-2.5 text-xs font-medium text-primary-foreground transition-opacity hover:opacity-90 sm:gap-1.5 sm:px-3 print:hidden"
+            className="inline-flex min-h-10 items-center gap-2 rounded-md bg-primary px-4 text-sm font-medium text-primary-foreground hover:bg-foreground"
           >
-            <Download className="size-3.5 opacity-80" aria-hidden />
-            <span className="sm:hidden">PDF</span>
-            <span className="hidden sm:inline">2-Page PDF</span>
+            <Download className="size-4" aria-hidden />
+            <span>Download PDF<span className="sr-only"> — 2-page ATS CV</span></span>
           </a>
-          <Sheet open={open} onOpenChange={setOpen}>
-            <SheetTrigger
-              className="md:hidden"
-              render={
-                <Button
-                  variant="ghost"
-                  size="icon-sm"
-                  aria-label="Open menu"
-                />
-              }
-            >
-              <Menu className="size-5" />
-            </SheetTrigger>
-            <SheetContent side="right" className="w-64">
-              <SheetHeader>
-                <SheetTitle className="font-heading text-left">Menu</SheetTitle>
-              </SheetHeader>
-              <NavLinks
-                className="mt-6 flex-col items-stretch"
-                onNavigate={() => setOpen(false)}
-                home={home}
-              />
-              <a
-                href="/archive"
-                onClick={() => setOpen(false)}
-                className="mt-3 inline-flex h-9 w-full items-center justify-center rounded-md bg-foreground px-4 text-sm font-medium text-background"
-              >
-                Archive
-              </a>
-              <a
-                href={PDF_HREF}
-                download="Vadym_Alyekseyenko_CV.pdf"
-                onClick={() => setOpen(false)}
-                className="mt-6 inline-flex h-9 w-full items-center justify-center gap-2 rounded-md bg-secondary px-4 text-sm font-medium text-secondary-foreground transition-colors hover:bg-secondary/80"
-              >
-                <Download className="size-4 opacity-70" aria-hidden />
-                Download 2-Page PDF
-              </a>
-            </SheetContent>
-          </Sheet>
+          <button type="button" popoverTarget="cv-menu" aria-label="Navigation menu"
+            className="grid size-11 place-items-center rounded-md hover:bg-muted lg:hidden">
+            <Menu className="size-5" aria-hidden />
+          </button>
+          <nav
+            id="cv-menu"
+            popover="auto"
+            aria-label="Mobile navigation"
+            className="fixed bottom-auto left-auto right-3 top-2 m-0 max-h-[calc(100dvh-1rem)] w-64 overflow-auto overscroll-contain rounded-lg border bg-background px-5 pb-3 text-foreground shadow-lg lg:hidden"
+            onClick={(event) => {
+              if (event.target instanceof HTMLAnchorElement) event.currentTarget.hidePopover();
+            }}
+          >
+            <button type="button" popoverTarget="cv-menu" popoverTargetAction="hide" aria-label="Close menu"
+              className="ml-auto grid size-11 place-items-center rounded-md hover:bg-muted">
+              <X className="size-5" aria-hidden />
+            </button>
+            {links}
+          </nav>
         </div>
-      </div>
+      </Container>
     </header>
   );
 }

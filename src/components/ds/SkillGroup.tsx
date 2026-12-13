@@ -1,5 +1,3 @@
-import { Badge } from "@/components/ui/badge";
-
 export function SkillGroup({
   name,
   skills,
@@ -9,19 +7,15 @@ export function SkillGroup({
 }) {
   if (skills.length === 0) return null;
   return (
-    <div className="space-y-2">
-      <h3 className="text-xs font-medium text-foreground">{name}</h3>
-      <div className="flex flex-wrap gap-1.5">
+    <div className="grid gap-3 py-5 first:pt-0 last:pb-0 sm:grid-cols-[11rem_minmax(0,1fr)]">
+      <h3 className="font-medium">{name}</h3>
+      <ul translate="no" className="flex flex-wrap gap-2 text-sm">
         {skills.map((skill) => (
-          <Badge
-            key={skill}
-            variant="outline"
-            className="rounded-md border-border/80 bg-background px-2 py-0.5 font-normal"
-          >
+          <li key={skill} className="rounded-md border bg-card px-2.5 py-1">
             {skill}
-          </Badge>
+          </li>
         ))}
-      </div>
+      </ul>
     </div>
   );
 }
