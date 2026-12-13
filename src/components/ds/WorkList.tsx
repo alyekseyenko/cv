@@ -33,6 +33,18 @@ export function WorkList({ items }: { items: OtherWork[] }) {
           <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">
             {item.summary}
           </p>
+          {item.tech?.length ? (
+            <ul className="mt-2 flex flex-wrap gap-1.5" aria-label="Technologies">
+              {item.tech.map((name) => (
+                <li
+                  key={name}
+                  className="rounded border border-border px-1.5 py-0.5 font-mono-data text-[11px] text-muted-foreground"
+                >
+                  {name}
+                </li>
+              ))}
+            </ul>
+          ) : null}
           </div>
         </li>
       ))}

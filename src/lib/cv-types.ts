@@ -41,6 +41,7 @@ export type OtherWork = {
   id: string;
   title: string;
   summary: string;
+  tech?: string[];
   link?: string;
   image?: string;
   images?: string[];
