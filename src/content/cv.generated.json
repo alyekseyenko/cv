@@ -281,7 +281,7 @@
     {
       "id": "casa-home-os",
       "title": "Casa · Self-Hosted Home OS (Personal Lab)",
-      "summary": "Single 24/7 Linux server (Docker Compose, LAN-only—separate from employer infrastructure): Home Assistant control plane, dual-channel panel metering for previously unmetered PV, surplus→DHW loop with tank probe and hysteresis, and household-adopted apps (Mealie, Paperless-ngx, Immich, Jellyfin, AdGuard)."
+      "summary": "We moved into a house with solar panels and no idea what they produced, what went to the grid, or how hot the water tank was, so the water heater ran blind 2 h a day: about 95 of the 235 kWh on one bill. I measured first (Shelly EM on solar and grid, metered plugs per load, a Sonoff probe on the tank), and we now heat water from the tank reading and solar export instead of a fixed schedule. On top of Home Assistant I built Casa, a React and Fastify PWA that puts energy, calendar, shopping, meals, tasks, documents (read by a local LLM), the cat feeder, robot vacuum, garage auto-close and the door camera in one place, so the household stops juggling apps and keeping everything in their heads. One Linux box, Docker Compose, LAN-only."
     }
   ],
   "archive_sites": [
