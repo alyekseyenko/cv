@@ -13,12 +13,12 @@ export function Metric({
   return (
     <Card
       className={cn(
-        "border border-border bg-card shadow-none ring-0 print:border print:shadow-none",
+        "border-0 border-l-2 border-primary/25 bg-transparent shadow-none ring-0 print:border print:bg-white print:shadow-none",
         className,
       )}
     >
-      <CardContent className="flex flex-col gap-1 p-4">
-        <span className="font-mono-data text-lg font-medium tracking-tight text-foreground">
+      <CardContent className="flex flex-col gap-1 p-3 pl-4 sm:p-4">
+        <span className="font-mono-data metric-value text-lg font-medium tracking-tight">
           {value}
         </span>
         <span className="text-xs leading-snug text-muted-foreground">{label}</span>

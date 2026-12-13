@@ -42,7 +42,7 @@ function NavLinks({
           <a
             href={link.href}
             onClick={onNavigate}
-            className="rounded-md px-3 py-1.5 text-sm text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+            className="rounded-md px-3 py-1.5 text-sm text-muted-foreground transition-colors hover:bg-muted hover:text-foreground focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
           >
             {link.label}
           </a>
@@ -58,7 +58,7 @@ export function SiteNav({ variant = "home" }: { variant?: "home" | "archive" }) 
 
   return (
     <header className="no-print sticky top-0 z-50 border-b border-border/60 bg-background/80 backdrop-blur-md">
-      <div className="mx-auto flex h-14 w-full max-w-none items-center justify-between px-5 sm:px-8 lg:px-12 xl:px-16 2xl:px-20">
+      <div className="mx-auto flex h-14 w-full max-w-[72.5rem] items-center justify-between gap-2 px-5 sm:px-8 lg:px-10">
         <a
           href={home ? "#top" : "/"}
           className="font-heading text-sm text-foreground hover:opacity-80"
@@ -69,24 +69,20 @@ export function SiteNav({ variant = "home" }: { variant?: "home" | "archive" }) 
           <NavLinks className="flex-row" home={home} />
           <a
             href="/archive"
-            className={cn(
-              "rounded-md px-3 py-1.5 text-sm font-medium transition-colors",
-              home
-                ? "bg-foreground text-background hover:opacity-90"
-                : "bg-muted text-foreground"
-            )}
+            className="rounded-md px-3 py-1.5 text-sm text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
           >
             Archive
           </a>
         </nav>
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-1.5 sm:gap-2">
           <a
             href={PDF_HREF}
             download="Vadym_Alyekseyenko_CV.pdf"
-            className="hidden h-8 items-center gap-1.5 rounded-md border border-border bg-background px-3 text-xs font-medium text-foreground transition-colors hover:bg-muted sm:inline-flex print:hidden"
+            className="inline-flex h-8 shrink-0 items-center gap-1 rounded-md bg-primary px-2.5 text-xs font-medium text-primary-foreground transition-opacity hover:opacity-90 sm:gap-1.5 sm:px-3 print:hidden"
           >
-            <Download className="size-3.5 opacity-70" aria-hidden />
-            2-Page PDF
+            <Download className="size-3.5 opacity-80" aria-hidden />
+            <span className="sm:hidden">PDF</span>
+            <span className="hidden sm:inline">2-Page PDF</span>
           </a>
           <Sheet open={open} onOpenChange={setOpen}>
             <SheetTrigger

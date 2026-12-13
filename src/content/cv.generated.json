@@ -18,6 +18,14 @@
       "value": "~465h/mo"
     },
     {
+      "label": "New client in the CRM with AI capture (was ~5 min)",
+      "value": "~30 s"
+    },
+    {
+      "label": "Field service jobs a month after the app rollout (~40-50 to ~120)",
+      "value": "~2.5x"
+    },
+    {
       "label": "Production workflows (~22.5k n8n/week)",
       "value": "80+"
     },
@@ -26,16 +34,8 @@
       "value": "5M+ rows"
     },
     {
-      "label": "Field service jobs a month after the app rollout (~40-50 to ~120)",
-      "value": "~2.5x"
-    },
-    {
       "label": "Use the internal tools daily (field app, quoting, CRM AI)",
       "value": "~40 people"
-    },
-    {
-      "label": "New client in the CRM with AI capture (was ~5 min)",
-      "value": "~30 s"
     }
   ],
   "experience": [
@@ -763,7 +763,11 @@
   "skill_groups": {
     "AI": [
       "LangGraph",
+      "CrewAI",
       "Model Context Protocol (MCP)",
+      "Agent skills",
+      "Spec-driven development",
+      "Spec Kit",
       "Docling",
       "Qdrant",
       "ColPali",

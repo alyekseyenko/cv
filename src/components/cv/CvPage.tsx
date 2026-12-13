@@ -29,6 +29,8 @@ function groupProjects(projects: Project[]) {
   return groups;
 }
 
+const HERO_HIGHLIGHT_COUNT = 3;
+
 const FEATURED_CERTS = new Set([
   "Professional Scrum Master I (PSM I)",
   "Microsoft Generative AI Engineering",
@@ -43,31 +45,35 @@ export function CvPage() {
   const skillEntries = Object.entries(cv.skill_groups).filter(
     ([, skills]) => skills.length > 0,
   );
+  const snapshotMetrics = cv.highlights.slice(0, HERO_HIGHLIGHT_COUNT);
+  const aboutMetrics = cv.highlights.slice(HERO_HIGHLIGHT_COUNT);
 
   return (
     <>
       <SiteNav />
-      <main>
+      <main id="main-content">
         <Container>
-          <HeroSection info={cv.personal_info} />
+          <HeroSection info={cv.personal_info} snapshotMetrics={snapshotMetrics} />
 
           <Section id="about" title="About">
-            <div className="grid gap-8 xl:grid-cols-2 xl:gap-12">
-              <div className="space-y-4">
+            <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,20rem)] lg:gap-12 xl:grid-cols-[minmax(0,38rem)_1fr]">
+              <div className="prose-measure space-y-4">
                 {cv.summary.split(/\n\n+/).map((paragraph) => (
                   <p
                     key={paragraph.slice(0, 48)}
-                    className="text-sm leading-relaxed text-foreground/90 sm:text-base"
+                    className="text-sm leading-[1.65] text-foreground/90 sm:text-[0.9375rem]"
                   >
                     {paragraph}
                   </p>
                 ))}
               </div>
-              <div className="grid grid-cols-2 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-                {cv.highlights.map((h) => (
-                  <Metric key={h.label} label={h.label} value={h.value} />
-                ))}
-              </div>
+              {aboutMetrics.length > 0 ? (
+                <div className="grid grid-cols-1 gap-3 sm:grid-cols-3 lg:grid-cols-1 lg:gap-2.5">
+                  {aboutMetrics.map((h) => (
+                    <Metric key={h.label} label={h.label} value={h.value} />
+                  ))}
+                </div>
+              ) : null}
             </div>
           </Section>
 
@@ -152,17 +158,13 @@ export function CvPage() {
           <div className="pb-16 pt-4">
             <a
               href="/archive"
-              className="flex flex-col items-start gap-2 rounded-xl border border-border bg-card px-5 py-6 transition-colors hover:bg-muted/50 sm:flex-row sm:items-center sm:justify-between"
+              className="no-accent-link group flex flex-col gap-1 border-t border-border/80 pt-6 sm:flex-row sm:items-baseline sm:justify-between"
             >
-              <div>
-                <p className="text-sm font-medium text-foreground">Archive</p>
-                <p className="mt-1 max-w-xl text-sm text-muted-foreground">
-                  Client sites and catalogs, newest first, plus generative work (p5.js, Processing).
-                  Separate from the production systems above.
-                </p>
-              </div>
-              <span className="shrink-0 rounded-md bg-foreground px-4 py-2 text-sm font-medium text-background">
-                Open archive
+              <h3 className="text-sm font-medium text-foreground group-hover:text-primary">
+                Archive — sites & generative work
+              </h3>
+              <span className="text-sm text-muted-foreground group-hover:text-primary">
+                Open →
               </span>
             </a>
           </div>

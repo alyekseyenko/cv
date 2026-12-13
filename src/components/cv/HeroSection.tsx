@@ -1,5 +1,4 @@
 import { MetaRow } from "@/components/ds";
-import { Separator } from "@/components/ui/separator";
 import type { Highlight, PersonalInfo } from "@/lib/cv-types";
 import { Download, Mail } from "lucide-react";
 import Image from "next/image";
@@ -15,45 +14,57 @@ export function HeroSection({
   const pdfHref = info.pdf_url ?? "/Vadym_Alyekseyenko_CV.pdf";
 
   return (
-    <header id="top" className="pt-14 pb-8 sm:pt-20 sm:pb-10">
-      <div className="grid gap-8 lg:grid-cols-[minmax(0,180px)_1fr] xl:grid-cols-[minmax(0,200px)_1fr_minmax(0,280px)] xl:items-start xl:gap-10">
+    <header id="top" className="pt-10 pb-6 sm:pt-16 sm:pb-8">
+      <div className="flex flex-col gap-6 lg:grid lg:grid-cols-[minmax(0,7rem)_1fr] lg:items-start lg:gap-8 xl:grid-cols-[minmax(0,7.5rem)_1fr_minmax(0,15rem)] xl:gap-10">
         {photoSrc ? (
-          <div className="mx-auto w-full max-w-[180px] lg:mx-0 lg:max-w-none">
-            <div className="overflow-hidden rounded-2xl border border-border bg-muted/40">
+          <div className="order-2 mx-auto w-full max-w-[5.5rem] sm:max-w-[7rem] lg:order-1 lg:mx-0">
+            <div className="overflow-hidden rounded-lg border border-border/80 bg-muted/30">
               <Image
                 src={photoSrc}
                 alt={info.name}
                 width={480}
                 height={600}
                 priority
-                sizes="200px"
-                className="aspect-[4/5] max-h-56 w-full object-cover object-[center_18%] sm:max-h-64"
+                sizes="120px"
+                className="aspect-[4/5] max-h-28 w-full object-cover object-[center_18%] sm:max-h-36 lg:max-h-40"
               />
             </div>
           </div>
         ) : null}
-        <div className="min-w-0 text-center lg:text-left">
-          <h1 className="font-heading text-display text-foreground">{info.name}</h1>
-          <p className="mt-3 text-lg font-medium text-foreground/80 sm:text-xl">
-            {info.title}
-          </p>
+        <div className="order-1 min-w-0 text-center lg:order-2 lg:col-span-1 lg:text-left xl:col-start-2">
+          <p className="text-section-title">{info.location}</p>
+          <h1 className="font-heading text-display mt-2 text-foreground">{info.name}</h1>
+          <p className="mt-2 text-base font-medium text-foreground/90 sm:text-lg">{info.title}</p>
           {info.tagline ? (
-            <p className="mt-4 max-w-2xl text-sm leading-relaxed text-foreground/80 sm:text-base">
+            <p className="prose-measure mx-auto mt-4 text-sm leading-relaxed text-muted-foreground sm:text-[0.9375rem] lg:mx-0">
               {info.tagline}
             </p>
           ) : null}
-          <p className="mt-3 text-sm text-muted-foreground">{info.location}</p>
+          <div className="no-print mt-4 flex flex-wrap items-center justify-center gap-3 lg:hidden">
+            <a
+              href={`mailto:${info.email}`}
+              className="no-accent-link inline-flex items-center gap-1.5 text-sm font-medium underline-offset-4 hover:underline"
+            >
+              <Mail className="size-3.5 opacity-70" aria-hidden />
+              Email
+            </a>
+            <a
+              href={pdfHref}
+              download="Vadym_Alyekseyenko_CV.pdf"
+              className="inline-flex h-9 items-center gap-1.5 rounded-md bg-primary px-3.5 text-xs font-medium text-primary-foreground transition-opacity hover:opacity-90"
+            >
+              <Download className="size-3.5" aria-hidden />
+              PDF
+            </a>
+          </div>
           {snapshotMetrics.length > 0 ? (
-            <dl className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-3 sm:gap-4">
+            <dl className="mt-6 grid grid-cols-1 gap-2 border-t border-border/70 pt-6 sm:grid-cols-3 sm:gap-3">
               {snapshotMetrics.map((m) => (
-                <div
-                  key={m.label}
-                  className="rounded-2xl border border-border/80 bg-muted/30 px-4 py-3 text-left"
-                >
-                  <dt className="text-[11px] font-medium uppercase tracking-wide text-muted-foreground">
+                <div key={m.label} className="border-l-2 border-primary/35 py-1 pl-3 text-left">
+                  <dt className="text-[11px] font-medium leading-snug text-muted-foreground">
                     {m.label}
                   </dt>
-                  <dd className="mt-1 font-heading text-lg text-foreground sm:text-xl">
+                  <dd className="font-mono-data metric-value mt-0.5 text-lg font-medium sm:text-xl">
                     {m.value}
                   </dd>
                 </div>
@@ -61,13 +72,13 @@ export function HeroSection({
             </dl>
           ) : null}
         </div>
-        <div className="flex flex-col gap-3 lg:col-span-2 xl:col-span-1 xl:col-start-3 xl:pt-2">
+        <div className="order-3 hidden flex-col gap-2.5 lg:flex xl:col-start-3">
           <MetaRow
             label="Email"
             value={
               <a
                 href={`mailto:${info.email}`}
-                className="inline-flex items-center gap-1.5 hover:underline"
+                className="no-accent-link inline-flex items-center gap-1.5 underline-offset-4 hover:underline"
               >
                 <Mail className="size-3.5 opacity-60" aria-hidden />
                 {info.email}
@@ -81,7 +92,7 @@ export function HeroSection({
                 href={info.website}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 hover:underline"
+                className="no-accent-link inline-flex items-center gap-1.5 underline-offset-4 hover:underline"
               >
                 Profile ↗
               </a>
@@ -95,7 +106,7 @@ export function HeroSection({
                   href={info.github}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 hover:underline"
+                  className="no-accent-link inline-flex items-center gap-1.5 underline-offset-4 hover:underline"
                 >
                   alyekseyenko ↗
                 </a>
@@ -105,14 +116,14 @@ export function HeroSection({
           <a
             href={pdfHref}
             download="Vadym_Alyekseyenko_CV.pdf"
-            className="no-print mt-2 inline-flex h-9 items-center justify-center gap-2 rounded-lg bg-foreground px-4 text-xs font-medium text-background transition-opacity hover:opacity-90"
+            className="no-print no-accent-link mt-1 inline-flex h-9 items-center justify-center gap-2 rounded-md bg-primary px-4 text-xs font-medium text-primary-foreground transition-opacity hover:opacity-90"
           >
             <Download className="size-3.5" aria-hidden />
             Download 2-Page ATS CV (PDF)
           </a>
         </div>
       </div>
-      <Separator className="my-8 bg-border/70" />
+      <hr className="mt-8 border-border/80" />
     </header>
   );
 }
