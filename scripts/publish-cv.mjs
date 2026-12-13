@@ -1,5 +1,4 @@
 import { execSync } from "node:child_process";
-import { readFileSync, existsSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { curateToFile } from "./curate-public-cv.mjs";
@@ -28,6 +27,12 @@ async function triggerVercelHook() {
 async function main() {
   const { dest } = await curateToFile();
 
+  execSync(`"${process.execPath}" "${join(__dirname, "render-public-pdf.mjs")}"`, {
+    cwd: root,
+    stdio: "inherit",
+    env: process.env,
+  });
+
   const autoPush = process.env.CV_AUTO_PUSH !== "0";
   const autoCommit = process.env.CV_AUTO_COMMIT !== "0";
 
@@ -36,7 +41,7 @@ async function main() {
     return;
   }
 
-  run("git add src/content/cv.generated.json");
+  run("git add src/content/cv.generated.json public/Vadym_Alyekseyenko_CV.pdf");
 
   try {
     git('diff --cached --quiet');

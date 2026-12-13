@@ -53,7 +53,7 @@ export function SiteNav({
             className="inline-flex min-h-10 items-center gap-2 rounded-md bg-primary px-4 text-sm font-medium text-primary-foreground hover:bg-foreground"
           >
             <Download className="size-4" aria-hidden />
-            <span>Download PDF<span className="sr-only"> — 2-page ATS CV</span></span>
+            <span>Download PDF<span className="sr-only"> — 2-page product CV with photo</span></span>
           </a>
           <button type="button" popoverTarget="cv-menu" aria-label="Navigation menu"
             className="grid size-11 place-items-center rounded-md hover:bg-muted lg:hidden">
