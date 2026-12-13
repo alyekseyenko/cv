@@ -1,5 +1,5 @@
 import { execSync } from "node:child_process";
-import { existsSync } from "node:fs";
+import { existsSync, renameSync, rmSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -24,18 +24,21 @@ if (!existsSync(frontend)) {
 }
 
 const pdfOut = join(treRoot, "public", "Vadym_Alyekseyenko_CV.pdf");
-const portrait = join(treRoot, "public", "profile.jpeg");
-
-execSync("npx vitest run src/__tests__/export-public-site-pdf.test.ts", {
-  cwd: frontend,
-  stdio: "inherit",
-  env: {
-    ...process.env,
-    CV_SITE_ROOT: resolve(treRoot),
-    CV_PUBLIC_PDF_PATH: resolve(pdfOut),
-    CV_PORTRAIT_PATH: resolve(portrait),
-  },
-  shell: true,
-});
+// Only replace the public download after the complete validation suite passes.
+const pending = `${pdfOut}.${process.pid}.tmp`;
+try {
+  execSync("npx vitest run src/__tests__/export-public-site-pdf.test.ts", {
+    cwd: frontend,
+    stdio: "inherit",
+    env: {
+      ...process.env,
+      CV_SITE_ROOT: resolve(treRoot),
+      CV_PUBLIC_PDF_PATH: pending,
+    },
+  });
+  renameSync(pending, pdfOut);
+} finally {
+  rmSync(pending, { force: true });
+}
 
 console.log("[render-public-pdf] Wrote", pdfOut);
