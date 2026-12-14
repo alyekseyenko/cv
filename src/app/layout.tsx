@@ -19,11 +19,11 @@ const instrumentSerif = Instrument_Serif({
 });
 
 export const metadata: Metadata = {
-  title: "Vadym Alyekseyenko · AI & Automation Engineer · Digital Transformation Lead",
+  title: "Vadym Alyekseyenko · Senior Product Engineer | Applied AI & Automation",
   description:
-    "AI & Automation Engineer and Digital Transformation Lead. Governed ERP read replicas, CRM AI, read-only MCP tools, n8n workflows, and production field and quoting apps. Based in Portugal.",
+    "Senior Product Engineer for applied AI and automation. Governed ERP read replicas, CRM AI, read-only MCP tools, n8n workflows, and production field and quoting apps on Hetzner and Google Cloud. Based in Portugal.",
   openGraph: {
-    title: "Vadym Alyekseyenko · AI & Automation Engineer · Digital Transformation Lead",
+    title: "Vadym Alyekseyenko · Senior Product Engineer | Applied AI & Automation",
     description:
       "Production ERP data platforms, AI workflows, CRM systems, and field apps. 5M+ governed rows, 80+ production workflows, open-source builds.",
     type: "profile",

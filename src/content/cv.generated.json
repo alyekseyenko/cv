@@ -1,7 +1,7 @@
 {
   "personal_info": {
     "name": "Vadym Alyekseyenko",
-    "title": "AI & Automation Engineer · Digital Transformation Lead",
+    "title": "Senior Product Engineer | Applied AI & Automation",
     "tagline": "I build and run the software behind four industrial brands, from ERP data pipelines to AI tools for sales and field teams.",
     "email": "vadymalyekseyenko@gmail.com",
     "phone": "+351910799500",
@@ -11,7 +11,7 @@
     "photo": "/profile.jpeg",
     "pdf_url": "/Vadym_Alyekseyenko_CV.pdf"
   },
-  "summary": "Since 2020, I’ve been the sole technology owner at HABITARMOS / ESTORESRAINHA in Portugal. I work with both CEOs to identify business problems, then design, build, test and operate the software across four brands. I choose architectures I can maintain myself, balancing reliability, running costs and business impact.\n\nAt ESTORESRAINHA, the schedule was on paper and only one person knew it. I moved bookings into a shared CRM and built a field app so technicians could log visits on the road. The team now handles more than twice as many jobs a month.\n\nHABITARMOS revenue has roughly doubled since I joined (about 60% growth after inflation, based on ERP invoices). Across both companies, I introduced Kanban and Scrum to the commercial, marketing and design teams, with priority-visible backlogs on Trello and Notion for marketing work and engineering change.\n\nIn my freelance practice, ALYGEN, I’ve closed €20k+ in work after automating audits of 6,000+ companies.",
+  "summary": "Since 2020, I’ve owned technology end to end at HABITARMOS / ESTORESRAINHA in Portugal, working with both CEOs as my internal clients. I find the business problem, then design, build, test and run the software across four brands. I choose architectures I can maintain myself, balancing reliability, running costs and business impact.\n\nAt ESTORESRAINHA, the schedule was on paper and only one person knew it. I moved bookings into a shared CRM and built a field app so technicians could log visits on the road. The team now handles more than twice as many jobs a month.\n\nHABITARMOS revenue has roughly doubled since I joined (about 60% growth after inflation, based on ERP invoices). Across both companies, I introduced Kanban and Scrum to the commercial, marketing and design teams.\n\nIn my freelance practice, ALYGEN, I’ve closed €20k+ in work after automating audits of 6,000+ companies.",
   "highlights": [
     {
       "label": "Saved each month across 55 internal automations",
@@ -49,8 +49,8 @@
         "Cut new-client setup in the CRM from ~5 minutes to ~30 seconds (tested on 100+ contacts): AI in Twenty and Zoho Bigin turns a photo or free text into a record staff confirm, and surfaces account risks.",
         "Built the HABITAI cockpit across four brands (read-only MCP agents, multimodal RAG, predictive inventory) and 80+ production workflows (~22.5k n8n runs/week); light AI jobs run on local Ollama/Qwen for cost and privacy.",
         "Founded the 55-project Innovation Hub (~465 hours saved per month, ~28-day delivery). As acting Scrum Master, I turned leadership priorities into a separate Kanban backlog of ~60 marketing and UX/UI items on Trello/Notion, cleared blockers and reviewed marketing/UX deliverables before release.",
-        "I build and operate production systems myself. I keep two prioritized boards: the Innovation Hub (55+ tech/automation ideas scored by ROI) and a ~60-item marketing and UX/UI Kanban on Trello/Notion. I work closely with web/UX and marketing execution, clear blockers, and coach ~40 staff on the CRM, field app, and BI · so experienced and newer colleagues use the same workflows. ADRs and GitHub Actions CI guard pricing rules, DB migrations, and field-app behaviour.",
-        "Own the group's tech roadmap and spend proposals, open-source on Hetzner first: ~€40k/year in SaaS licences avoided at public list prices (estimate, Dec 2026).",
+        "Led adoption across ~40 staff with no formal authority over them. Long-tenured office staff and new technicians now run on the same CRM, field app and BI, and their feedback drives my backlog. ADRs and GitHub Actions CI guard pricing rules, database migrations and field-app behaviour.",
+        "Own the group's tech roadmap and spend proposals, cost first: open source on Hetzner Cloud with S3-compatible object storage for backups, and Google Cloud managed AI where it pays off (Gemini API for CRM data analysis in Twenty, Vertex AI, Speech-to-Text for voice logging in the field app). ~€40k/year in SaaS licences avoided at public list prices (estimate, Dec 2026).",
         "Across both companies the workflows sync ERP and CRM, assign every new contact to its sales rep, confirm appointments and send reminders and feedback requests, follow up proposals, open complaint tickets, flag debt and stock, and send the CEOs their reports; alerts and human approvals land in a self-hosted Mattermost that replaced internal email (chosen over paid Slack), and a new CRM client reaches the PHC ERP only after a person approves it."
       ]
     },
@@ -89,51 +89,50 @@
   ],
   "projects": [
     {
-      "id": "container_risk_radar_habitarmos",
-      "title": "Container Risk Radar · Fleet Observability",
-      "period": "Jan 2026 – Present",
+      "id": "orcamentos_ia_platform",
+      "title": "orcamentos-ia · Multi-Supplier Quoting Core",
+      "period": "2024 – Present",
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
-      "problem": "Multi-brand websites, containers, hosts, and 80+ workflows were monitored across separate tools, turning incident triage into manual log hunting.",
-      "built": "Docker Compose stack with Prometheus, Loki, Grafana Alloy, Python risk engine, and a Next.js SSE dashboard.",
-      "decision": "I chose a weighted score over a black-box anomaly model so the person investigating an alert can see which signals fired. The trade-off is manual tuning of weights and thresholds.",
-      "quality": "Alerts route to self-hosted Mattermost (and Telegram); no customer PII in the score path. One dashboard replaces manual hopping across host, container, and workflow tools.",
+      "problem": "Multi-brand quoting relied on manual PDF and spreadsheet lookup across 20+ suppliers—sales and technicians waited days while unit prices had to stay auditable.",
+      "built": "Modular monolith with a microkernel: one pricing engine in the core, supplier rules as thin plug-ins, Docling/Celery PDF ingestion, and tool-only LLM assistance.",
+      "decision": "I chose one pricing engine with supplier plug-ins over a microservice per supplier (ADR-001). The LLM only calls tools; it never invents a unit price, and each proposal freezes the prices used for audit.",
+      "quality": "GitHub Actions runs pytest and Alembic checks on PostgreSQL. Regression tests caught a catalog import bug that mistook PDF page numbers for prices.",
       "impact": [
-        "Computes an explainable per-container risk score (0.0-1.0) across containers, hosts, and n8n workflows",
-        "Routes live degradation and sync-failure alerts into the team's self-hosted Mattermost (and Telegram)",
-        "Covers live brand catalog sites (arkitek.pt, skuba.com.pt) together with CRM, ERP sync, and workflow containers",
-        "Replaced manual multi-tool checks with one operational view for early failure detection"
+        "Collapsed quote turnaround from days to minutes with frozen, auditable unit prices per proposal",
+        "Writes proposals directly into Twenty CRM alongside measurements from the field PWA"
       ],
       "tech": [
-        "Prometheus",
-        "Grafana",
-        "Loki",
+        "FastAPI",
+        "React",
         "Python",
-        "Next.js",
-        "Docker Compose"
+        "PostgreSQL",
+        "Celery",
+        "Docling"
       ]
     },
     {
-      "id": "habitai_unified_platform",
-      "title": "HABITAI · Unified Operations Cockpit",
-      "period": "Jan 2026 – Present",
+      "id": "blinds_field_ops_pwa",
+      "title": "app-tecnicos · Field Operations PWA",
+      "period": "2024 – Present",
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
-      "problem": "Operational data lived across ERP, CRM, logistics, and spreadsheets with no shared cockpit for owners or commercial teams.",
-      "built": "Next.js and FastAPI cockpit with governed ERP metrics, read-only MCP Q&A, CRM AI in Twenty and Bigin for ~40 staff, multimodal RAG, and executive dashboards.",
-      "decision": "I gave AI read-only access to ERP metrics and required staff to confirm CRM writes. A photo or free text becomes a draft client in ~30 s instead of ~5 min of typing, but no record reaches the ERP until a person approves it.",
-      "quality": "MCP tools run allowlisted SQL on governed marts only. Request IDs and timing logs support incident review; light jobs use local Ollama/Qwen for cost and privacy on internal tasks.",
+      "link": "https://github.com/alyekseyenko/services-blinds",
+      "problem": "Everything ran on paper and only one person knew the schedule: no route planning, no fuel or km per technician, and no live visit state when customers called.",
+      "built": "The field-service system technicians and office run the day on: routes, scheduling, interventions, measurements, payments, and customer history, synced to Twenty CRM.",
+      "decision": "I let technicians record work offline, but blocked visit closure until pending changes had synced. That meant waiting for a connection to finish a visit, while keeping the office from seeing incomplete work marked as done.",
+      "quality": "Role-based routes (technician, warehouse, ops, CEO) via NextAuth JWT; customers rate or cancel through signed HMAC links without an account. ADRs document the outbox; CI runs 640+ Vitest tests, migration checks, and a Playwright smoke login.",
       "impact": [
-        "Read-only MCP orchestration over governed dbt marts so leadership queries live KPIs safely",
-        "CRM AI: a photo or free text becomes a confirmed client record in ~30 s instead of ~5 min, plus risk search and NL account Q&A",
-        "Multimodal RAG for technical product consultation (Docling, ColPali, Qdrant)",
-        "Distribution 360, debt investigator, and predictive inventory over ~7.1k active SKUs by unit of measure"
+        "Service and follow-up jobs handled rose from ~40-50 to ~120 a month after rollout",
+        "Automatic routes by zone and priority, with fuel, km and success rate per technician for the CEO",
+        "AI repair recommendations from a summary of every customer note; photos at each visit to settle complaints",
+        "Technicians open clients and services by voice on the road (Google Cloud Speech-to-Text); stalled services surface for follow-up"
       ],
       "tech": [
         "Next.js",
-        "FastAPI",
-        "Python",
-        "MCP",
-        "Docling",
-        "Qdrant"
+        "TypeScript",
+        "Dexie",
+        "Twenty CRM",
+        "GraphQL",
+        "Vitest"
       ]
     },
     {
@@ -161,34 +160,27 @@
       ]
     },
     {
-      "id": "alygen_crm_b2b",
-      "title": "Alygen CRM · B2B Audit & Outreach Engine",
-      "period": "Jan 2025 – Present",
-      "company": "ALYGEN (freelance B2B practice)",
-      "link": "https://github.com/alyekseyenko/alygen",
-      "image": "/projects/alygen-crm.png",
-      "images": [
-        "/projects/alygen-crm.png",
-        "/projects/alygen-funnel.png",
-        "/projects/alygen-audit.png",
-        "/projects/alygen-drawer.png",
-        "/projects/alygen-automations.png"
-      ],
-      "image_alt": "Alygen CRM Leads Suite: scored companies, audits and pipeline value",
-      "problem": "Manual B2B prospecting took ~2 hours per company for technical site checks, competitor research, and tailored Portuguese proposals.",
-      "built": "Open-source polyglot CRM (React, Node.js, FastAPI, PostgreSQL/pgvector) with Chromium audits and ML scoring.",
-      "decision": "I run audits in Chromium before drafting proposals. Rendering is slower than scraping HTML, but it reflects what a visitor actually sees before I send a tailored offer.",
-      "quality": "65+ automated tests (pytest scoring rules, Vitest API/UI). GitHub Actions runs both suites. Proposal generation is under three minutes after the audit; full manual research was ~2 hours per company.",
+      "id": "habitai_unified_platform",
+      "title": "HABITAI · Unified Operations Cockpit",
+      "period": "Jan 2026 – Present",
+      "company": "HABITARMOS / ESTORESRAINHA GROUP",
+      "problem": "Operational data lived across ERP, CRM, logistics, and spreadsheets with no shared cockpit for owners or commercial teams.",
+      "built": "Next.js and FastAPI cockpit with governed ERP metrics, read-only MCP Q&A, CRM AI in Twenty and Bigin (Gemini API) for ~40 staff, multimodal RAG, and executive dashboards.",
+      "decision": "I gave AI read-only access to ERP metrics and required staff to confirm CRM writes. A photo or free text becomes a draft client in ~30 s instead of ~5 min of typing, but no record reaches the ERP until a person approves it.",
+      "quality": "MCP tools run allowlisted SQL on governed marts only. Request IDs and timing logs support incident review; light jobs use local Ollama/Qwen for cost and privacy on internal tasks.",
       "impact": [
-        "Localized proposals generated in under 3 minutes after automated site audits (not the full ~2 h research pass)"
+        "Read-only MCP orchestration over governed dbt marts so leadership queries live KPIs safely",
+        "CRM AI: a photo or free text becomes a confirmed client record in ~30 s instead of ~5 min, plus risk search and NL account Q&A",
+        "Multimodal RAG for technical product consultation (Docling, ColPali, Qdrant)",
+        "Distribution 360, debt investigator, and predictive inventory over ~7.1k active SKUs by unit of measure"
       ],
       "tech": [
-        "React",
-        "Node.js",
+        "Next.js",
         "FastAPI",
-        "PostgreSQL",
-        "pgvector",
-        "n8n"
+        "Python",
+        "MCP",
+        "Docling",
+        "Qdrant"
       ]
     },
     {
@@ -224,50 +216,58 @@
       ]
     },
     {
-      "id": "blinds_field_ops_pwa",
-      "title": "app-tecnicos · Field Operations PWA",
-      "period": "2024 – Present",
+      "id": "container_risk_radar_habitarmos",
+      "title": "Container Risk Radar · Fleet Observability",
+      "period": "Jan 2026 – Present",
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
-      "link": "https://github.com/alyekseyenko/services-blinds",
-      "problem": "Everything ran on paper and only one person knew the schedule: no route planning, no fuel or km per technician, and no live visit state when customers called.",
-      "built": "The field-service system technicians and office run the day on: routes, scheduling, interventions, measurements, payments, and customer history, synced to Twenty CRM.",
-      "decision": "I let technicians record work offline, but blocked visit closure until pending changes had synced. That meant waiting for a connection to finish a visit, while keeping the office from seeing incomplete work marked as done.",
-      "quality": "Role-based routes (technician, warehouse, ops, CEO) via NextAuth JWT; customers rate or cancel through signed HMAC links without an account. ADRs document the outbox; CI runs 640+ Vitest tests, migration checks, and a Playwright smoke login.",
+      "problem": "Multi-brand websites, containers, hosts, and 80+ workflows were monitored across separate tools, turning incident triage into manual log hunting.",
+      "built": "Docker Compose stack with Prometheus, Loki, Grafana Alloy, Python risk engine, and a Next.js SSE dashboard.",
+      "decision": "I chose a weighted score over a black-box anomaly model so the person investigating an alert can see which signals fired. The trade-off is manual tuning of weights and thresholds.",
+      "quality": "Alerts route to self-hosted Mattermost (and Telegram); no customer PII in the score path. One dashboard replaces manual hopping across host, container, and workflow tools.",
       "impact": [
-        "Service and follow-up jobs handled rose from ~40-50 to ~120 a month after rollout",
-        "Automatic routes by zone and priority, with fuel, km and success rate per technician for the CEO",
-        "AI repair recommendations from a summary of every customer note; photos at each visit to settle complaints",
-        "Technicians open clients and services by voice on the road; stalled services surface for follow-up"
+        "Computes an explainable per-container risk score (0.0-1.0) across containers, hosts, and n8n workflows",
+        "Routes live degradation and sync-failure alerts into the team's self-hosted Mattermost (and Telegram)",
+        "Covers live brand catalog sites (arkitek.pt, skuba.com.pt) together with CRM, ERP sync, and workflow containers",
+        "Replaced manual multi-tool checks with one operational view for early failure detection"
       ],
       "tech": [
+        "Prometheus",
+        "Grafana",
+        "Loki",
+        "Python",
         "Next.js",
-        "TypeScript",
-        "Dexie",
-        "Twenty CRM",
-        "GraphQL",
-        "Vitest"
+        "Docker Compose"
       ]
     },
     {
-      "id": "orcamentos_ia_platform",
-      "title": "orcamentos-ia · Multi-Supplier Quoting Core",
-      "period": "2024 – Present",
-      "company": "HABITARMOS / ESTORESRAINHA GROUP",
-      "problem": "Multi-brand quoting relied on manual PDF and spreadsheet lookup across 20+ suppliers—sales and technicians waited days while unit prices had to stay auditable.",
-      "built": "Modular monolith with a microkernel: one pricing engine in the core, supplier rules as thin plug-ins, Docling/Celery PDF ingestion, and tool-only LLM assistance.",
-      "decision": "I chose one pricing engine with supplier plug-ins over a microservice per supplier (ADR-001). The LLM only calls tools; it never invents a unit price, and each proposal freezes the prices used for audit.",
-      "quality": "GitHub Actions runs pytest and Alembic checks on PostgreSQL. Regression tests caught a catalog import bug that mistook PDF page numbers for prices.",
+      "id": "alygen_crm_b2b",
+      "title": "Alygen CRM · B2B Audit & Outreach Engine",
+      "period": "Jan 2025 – Present",
+      "company": "ALYGEN (freelance B2B practice)",
+      "link": "https://github.com/alyekseyenko/alygen",
+      "image": "/projects/alygen-crm.png",
+      "images": [
+        "/projects/alygen-crm.png",
+        "/projects/alygen-funnel.png",
+        "/projects/alygen-audit.png",
+        "/projects/alygen-drawer.png",
+        "/projects/alygen-automations.png"
+      ],
+      "image_alt": "Alygen CRM Leads Suite: scored companies, audits and pipeline value",
+      "problem": "Manual B2B prospecting took ~2 hours per company for technical site checks, competitor research, and tailored Portuguese proposals.",
+      "built": "Open-source polyglot CRM (React, Node.js, FastAPI, PostgreSQL/pgvector) with Chromium audits and ML scoring.",
+      "decision": "I run audits in Chromium before drafting proposals. Rendering is slower than scraping HTML, but it reflects what a visitor actually sees before I send a tailored offer.",
+      "quality": "65+ automated tests (pytest scoring rules, Vitest API/UI). GitHub Actions runs both suites. Proposal generation is under three minutes after the audit; full manual research was ~2 hours per company.",
       "impact": [
-        "Collapsed quote turnaround from days to minutes with frozen, auditable unit prices per proposal",
-        "Writes proposals directly into Twenty CRM alongside measurements from the field PWA"
+        "Localized proposals generated in under 3 minutes after automated site audits (not the full ~2 h research pass)"
       ],
       "tech": [
-        "FastAPI",
         "React",
-        "Python",
+        "Node.js",
+        "FastAPI",
         "PostgreSQL",
-        "Celery",
-        "Docling"
+        "pgvector",
+        "n8n"
       ]
     }
   ],
@@ -818,8 +818,7 @@
       "ColPali",
       "Ollama",
       "Langfuse",
-      "Claude",
-      "Vertex AI"
+      "Claude"
     ],
     "Engineering": [
       "Python",
@@ -846,12 +845,17 @@
       "Docker",
       "Docker Compose",
       "Linux",
-      "Hetzner Cloud",
-      "Google Cloud Platform",
       "Prometheus",
       "Grafana",
       "Loki",
-      "Alertmanager"
+      "Alertmanager",
+      "Hetzner Cloud",
+      "Hetzner Object Storage (S3)",
+      "Google Cloud Platform",
+      "Gemini API",
+      "Vertex AI",
+      "Cloud Speech-to-Text",
+      "Looker Studio"
     ],
     "Automation & CRM": [
       "n8n",

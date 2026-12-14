@@ -153,7 +153,10 @@ function buildSkillGroups(hardSkills, practiceGroups = {}) {
   const groups = Object.fromEntries(
     Object.entries(SKILL_GROUPS).map(([name, skills]) => [
       name,
-      skills.filter((s) => !practices.has(s) && (hardSet.has(s) || hardSet.has(s.replace(" (GCP)", "")))),
+      skills.filter((s) => {
+        const plain = s.replace(" (GCP)", "");
+        return !practices.has(plain) && (hardSet.has(s) || hardSet.has(plain));
+      }),
     ]),
   );
   for (const [name, list] of Object.entries(groups)) {

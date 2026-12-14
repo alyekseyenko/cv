@@ -1,13 +1,13 @@
 {
   "personal_info": {
-    "title": "AI & Automation Engineer · Digital Transformation Lead",
+    "title": "Senior Product Engineer | Applied AI & Automation",
     "tagline": "I build and run the software behind four industrial brands, from ERP data pipelines to AI tools for sales and field teams.",
     "location": "Portugal · Remote",
     "github": "https://github.com/alyekseyenko",
     "photo": "/profile.jpeg",
     "pdf_url": "/Vadym_Alyekseyenko_CV.pdf"
   },
-  "summary": "Since 2020, I’ve been the sole technology owner at HABITARMOS / ESTORESRAINHA in Portugal. I work with both CEOs to identify business problems, then design, build, test and operate the software across four brands. I choose architectures I can maintain myself, balancing reliability, running costs and business impact.\n\nAt ESTORESRAINHA, the schedule was on paper and only one person knew it. I moved bookings into a shared CRM and built a field app so technicians could log visits on the road. The team now handles more than twice as many jobs a month.\n\nHABITARMOS revenue has roughly doubled since I joined (about 60% growth after inflation, based on ERP invoices). Across both companies, I introduced Kanban and Scrum to the commercial, marketing and design teams, with priority-visible backlogs on Trello and Notion for marketing work and engineering change.\n\nIn my freelance practice, ALYGEN, I’ve closed €20k+ in work after automating audits of 6,000+ companies.",
+  "summary": "Since 2020, I’ve owned technology end to end at HABITARMOS / ESTORESRAINHA in Portugal, working with both CEOs as my internal clients. I find the business problem, then design, build, test and run the software across four brands. I choose architectures I can maintain myself, balancing reliability, running costs and business impact.\n\nAt ESTORESRAINHA, the schedule was on paper and only one person knew it. I moved bookings into a shared CRM and built a field app so technicians could log visits on the road. The team now handles more than twice as many jobs a month.\n\nHABITARMOS revenue has roughly doubled since I joined (about 60% growth after inflation, based on ERP invoices). Across both companies, I introduced Kanban and Scrum to the commercial, marketing and design teams.\n\nIn my freelance practice, ALYGEN, I’ve closed €20k+ in work after automating audits of 6,000+ companies.",
   "highlights": [
     {
       "label": "Saved each month across 55 internal automations",
@@ -43,13 +43,13 @@
     "habitarmos_automation_portfolio"
   ],
   "featured_project_ids": [
-    "container_risk_radar_habitarmos",
-    "habitai_unified_platform",
-    "phc_cloud_data_platform_elt",
-    "alygen_crm_b2b",
-    "zohosync_habitarmos",
+    "orcamentos_ia_platform",
     "blinds_field_ops_pwa",
-    "orcamentos_ia_platform"
+    "phc_cloud_data_platform_elt",
+    "habitai_unified_platform",
+    "zohosync_habitarmos",
+    "container_risk_radar_habitarmos",
+    "alygen_crm_b2b"
   ],
   "project_overlays": {
     "phc_cloud_data_platform_elt": {
@@ -76,7 +76,7 @@
     "habitai_unified_platform": {
       "title": "HABITAI · Unified Operations Cockpit",
       "problem": "Operational data lived across ERP, CRM, logistics, and spreadsheets with no shared cockpit for owners or commercial teams.",
-      "built": "Next.js and FastAPI cockpit with governed ERP metrics, read-only MCP Q&A, CRM AI in Twenty and Bigin for ~40 staff, multimodal RAG, and executive dashboards.",
+      "built": "Next.js and FastAPI cockpit with governed ERP metrics, read-only MCP Q&A, CRM AI in Twenty and Bigin (Gemini API) for ~40 staff, multimodal RAG, and executive dashboards.",
       "decision": "I gave AI read-only access to ERP metrics and required staff to confirm CRM writes. A photo or free text becomes a draft client in ~30 s instead of ~5 min of typing, but no record reaches the ERP until a person approves it.",
       "quality": "MCP tools run allowlisted SQL on governed marts only. Request IDs and timing logs support incident review; light jobs use local Ollama/Qwen for cost and privacy on internal tasks.",
       "impact": [
@@ -104,7 +104,7 @@
         "Service and follow-up jobs handled rose from ~40-50 to ~120 a month after rollout",
         "Automatic routes by zone and priority, with fuel, km and success rate per technician for the CEO",
         "AI repair recommendations from a summary of every customer note; photos at each visit to settle complaints",
-        "Technicians open clients and services by voice on the road; stalled services surface for follow-up"
+        "Technicians open clients and services by voice on the road (Google Cloud Speech-to-Text); stalled services surface for follow-up"
       ],
       "tech": [
         "Next.js",
@@ -697,13 +697,23 @@
     "AI & Automation Engineer · Digital Transformation Lead": {
       "Gave both CEOs a daily view": "Designed and operated a PostgreSQL data platform for two companies, replicating 5M+ PHC ERP rows. I standardized sales metrics in dbt so both CEOs and AI tools use the same definitions.",
       "Founded the 55-project Innovation Hub": "Founded the 55-project Innovation Hub (~465 hours saved per month, ~28-day delivery). As acting Scrum Master, I turned leadership priorities into a separate Kanban backlog of ~60 marketing and UX/UI items on Trello/Notion, cleared blockers and reviewed marketing/UX deliverables before release.",
-      "Design and ship the systems myself": "I build and operate production systems myself. I keep two prioritized boards: the Innovation Hub (55+ tech/automation ideas scored by ROI) and a ~60-item marketing and UX/UI Kanban on Trello/Notion. I work closely with web/UX and marketing execution, clear blockers, and coach ~40 staff on the CRM, field app, and BI—so experienced and newer colleagues use the same workflows. ADRs and GitHub Actions CI guard pricing rules, DB migrations, and field-app behaviour."
+      "Design and ship the systems myself": "Led adoption across ~40 staff with no formal authority over them. Long-tenured office staff and new technicians now run on the same CRM, field app and BI, and their feedback drives my backlog. ADRs and GitHub Actions CI guard pricing rules, database migrations and field-app behaviour.",
+      "Own the group's tech roadmap": "Own the group's tech roadmap and spend proposals, cost first: open source on Hetzner Cloud with S3-compatible object storage for backups, and Google Cloud managed AI where it pays off (Gemini API for CRM data analysis in Twenty, Vertex AI, Speech-to-Text for voice logging in the field app). ~€40k/year in SaaS licences avoided at public list prices (estimate, Dec 2026)."
     },
     "Senior AI Systems and Automation Engineer": {
       "Gave the sales team its first access": "Built ZohoSync so sales reps could track progress against targets and spot stalled deals across 500+ distributors in Zoho Bigin."
     }
   },
   "practice_groups": {
+    "Cloud & Ops": [
+      "Hetzner Cloud",
+      "Hetzner Object Storage (S3)",
+      "Google Cloud Platform",
+      "Gemini API",
+      "Vertex AI",
+      "Cloud Speech-to-Text",
+      "Looker Studio"
+    ],
     "Data Engineering & Governance": [
       "Semantic Modeling",
       "Data Reconciliation"
