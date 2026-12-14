@@ -46,7 +46,7 @@
       "period": "Jan 2026 – Present",
       "bullets": [
         "Designed and operated a PostgreSQL data platform for two companies, replicating 5M+ PHC ERP rows. I standardized sales metrics in dbt so both CEOs and AI tools use the same definitions.",
-        "At ESTORESRAINHA, each colleague files 10 to 20 Twenty intakes a day. Gemini Flash Lite on Vertex AI (EU, audit logs), metered in LiteLLM, cuts each from 5 to 8 minutes, about €0.50 to €0.75 of that person's time on a €1,000 net month, to about a minute at about €0.02.",
+        "At ESTORESRAINHA, each colleague files 10 to 20 Twenty intakes a day. Gemini Flash Lite on Vertex AI (EU, audit logs), metered in LiteLLM, cuts each from 5 to 8 minutes, about €0.60 to €1 of that person's time, to about a minute at about €0.02.",
         "Built the HABITAI cockpit across four brands (read-only MCP agents, multimodal RAG, predictive inventory) and 80+ production workflows (~22.5k n8n runs/week); light AI jobs run on local Ollama/Qwen for cost and privacy.",
         "Founded the 55-project Innovation Hub (~465 hours saved per month, ~28-day delivery). As acting Scrum Master, I turned leadership priorities into a separate Kanban backlog of ~60 marketing and UX/UI items on Trello/Notion, cleared blockers and reviewed marketing/UX deliverables before release.",
         "Led adoption across ~40 staff with no formal authority over them. Long-tenured office staff and new technicians now run on the same CRM, field app and BI, and their feedback drives my backlog. ADRs and GitHub Actions CI guard pricing rules, database migrations and field-app behaviour.",
