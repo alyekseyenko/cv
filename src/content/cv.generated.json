@@ -46,7 +46,7 @@
       "period": "Jan 2026 – Present",
       "bullets": [
         "Designed and operated a PostgreSQL data platform for two companies, replicating 5M+ PHC ERP rows. I standardized sales metrics in dbt so both CEOs and AI tools use the same definitions.",
-        "Cut new-client setup in the CRM from ~5 minutes to ~30 seconds (tested on 100+ contacts): AI in Twenty and Zoho Bigin turns a photo or free text into a record staff confirm, and surfaces account risks.",
+        "At ESTORESRAINHA, each colleague files 10 to 20 Twenty intakes a day. Gemini Flash Lite on Vertex AI (EU, audit logs), metered in LiteLLM, cuts that from 5 to 8 minutes to about a minute, at about €0.02 a draft.",
         "Built the HABITAI cockpit across four brands (read-only MCP agents, multimodal RAG, predictive inventory) and 80+ production workflows (~22.5k n8n runs/week); light AI jobs run on local Ollama/Qwen for cost and privacy.",
         "Founded the 55-project Innovation Hub (~465 hours saved per month, ~28-day delivery). As acting Scrum Master, I turned leadership priorities into a separate Kanban backlog of ~60 marketing and UX/UI items on Trello/Notion, cleared blockers and reviewed marketing/UX deliverables before release.",
         "Led adoption across ~40 staff with no formal authority over them. Long-tenured office staff and new technicians now run on the same CRM, field app and BI, and their feedback drives my backlog. ADRs and GitHub Actions CI guard pricing rules, database migrations and field-app behaviour.",
@@ -169,7 +169,6 @@
       "decision": "I gave AI read-only access to ERP metrics and required staff to confirm CRM writes. A photo or free text becomes a draft client in ~30 s instead of ~5 min of typing, but no record reaches the ERP until a person approves it.",
       "quality": "MCP tools run allowlisted SQL on governed marts only. Request IDs and timing logs support incident review; light jobs use local Ollama/Qwen for cost and privacy on internal tasks.",
       "impact": [
-        "At ESTORESRAINHA, each colleague files 10 to 20 Twenty intakes a day. Gemini Flash Lite on Vertex AI (EU, audit logs), metered in LiteLLM, cuts that from 5 to 8 minutes to about a minute, at about €0.02 a draft.",
         "Read-only MCP orchestration over governed dbt marts so leadership queries live KPIs safely",
         "CRM AI: a photo or free text becomes a confirmed client record in ~30 s instead of ~5 min, plus risk search and NL account Q&A",
         "Multimodal RAG for technical product consultation (Docling, ColPali, Qdrant)",
