@@ -135,10 +135,12 @@ function applyExperienceOverlays(experience, overlays, edits) {
     const replacements = Object.entries(edits?.[role.role] ?? {});
     if (role.bullets.length && replacements.length) {
       const bullets = role.bullets.map((bullet) => {
-        const match = replacements.find(([prefix]) => bullet.startsWith(prefix));
+        const match = replacements.find(([prefix]) => prefix !== "__append" && bullet.startsWith(prefix));
         return match ? normalizeCopy(match[1]) : bullet;
       });
-      return { ...role, bullets };
+      const appends = edits?.[role.role]?.__append;
+      const extra = Array.isArray(appends) ? appends.map((b) => normalizeCopy(b)) : [];
+      return { ...role, bullets: [...bullets, ...extra] };
     }
     const extra = overlays?.[role.company];
     if (!extra?.length) return role;
