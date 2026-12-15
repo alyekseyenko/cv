@@ -52,7 +52,7 @@
         "Led adoption across ~40 staff with no formal authority over them. Long-tenured office staff and new technicians now run on the same CRM, field app and BI, and their feedback drives my backlog. ADRs and GitHub Actions CI guard pricing rules, database migrations and field-app behaviour.",
         "Own the group's tech roadmap and spend proposals, cost first: open source on Hetzner Cloud with S3-compatible object storage for backups, and Google Cloud managed AI where it pays off (Gemini API for CRM data analysis in Twenty, Vertex AI, Speech-to-Text for voice logging in the field app). ~€40k/year in SaaS licences avoided at public list prices (estimate, Dec 2026).",
         "Across both companies the workflows sync ERP and CRM, assign every new contact to its sales rep, confirm appointments and send reminders and feedback requests, follow up proposals, open complaint tickets, flag debt and stock, and send the CEOs their reports; alerts and human approvals land in a self-hosted Mattermost that replaced internal email (chosen over paid Slack), and a new CRM client reaches the PHC ERP only after a person approves it.",
-        "Dense ESTORESRAINHA services: one Gemini Flash Lite call on Vertex in the EU (audit logs, prompt not stored) cuts reading notes from 75 seconds to 20. Stored once for every admin, so later reads do not call the model. About 12 services are reviewed a day."
+        "Dense ESTORESRAINHA services: one Google Cloud Vertex AI call in the EU (audit logs, prompt not stored) cuts reading notes from 75 seconds to 20. Stored once for every admin, so later reads do not call the model. About 12 services are reviewed a day."
       ]
     },
     {
