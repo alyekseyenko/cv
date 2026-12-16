@@ -1,6 +1,6 @@
 "use client";
 
-import { Download, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { Container } from "@/components/ds/Container";
 
 const HOME_LINKS = [
@@ -14,7 +14,6 @@ const HOME_LINKS = [
 
 export function SiteNav({
   variant = "home",
-  pdfHref = "/Vadym_Alyekseyenko_CV.pdf",
 }: {
   variant?: "home" | "archive";
   pdfHref?: string;
@@ -48,12 +47,10 @@ export function SiteNav({
         </nav>
         <div className="flex items-center gap-2">
           <a
-            href={pdfHref}
-            download="Vadym_Alyekseyenko_CV.pdf"
+            href="/portfolio"
             className="inline-flex min-h-10 items-center gap-2 rounded-md bg-primary px-4 text-sm font-medium text-primary-foreground hover:bg-foreground"
           >
-            <Download className="size-4" aria-hidden />
-            <span>Download PDF<span className="sr-only"> — 2-page product CV with photo</span></span>
+            <span>Full portfolio<span className="sr-only"> — public CV, two-page PDF, and where role-specific CVs are generated</span></span>
           </a>
           <button type="button" popoverTarget="cv-menu" aria-label="Navigation menu"
             className="grid size-11 place-items-center rounded-md hover:bg-muted lg:hidden">
