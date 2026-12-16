@@ -147,7 +147,7 @@
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
       "problem": "Two companies tracked sales, debt and stock in separate ERP databases and spreadsheets.",
       "built": "Python replicates PHC data into PostgreSQL. dbt separates raw, staging, curated and reporting layers for each company (67 models, 114 tests).",
-      "decision": "I chose scheduled incremental replication over streaming so one operator (me) could run it reliably. The trade-off is a short lag, but CRM workflows, dashboards, and read-only AI all read the same governed dbt metrics instead of diverging spreadsheets.",
+      "decision": "I chose scheduled incremental replication over streaming so one operator (me) could run it reliably. The trade-off is a short lag, but dashboards and read-only AI share the same dbt metrics. Gemini 3.5 Flash on Vertex in the EU matched the marts on 5 of 5 business questions. Questions that repeat are saved as Metabase cards, so later opens do not call the model.",
       "quality": "Outbound-only sync from the company PC keeps the ERP off the public internet. Idempotent upserts and daily reconciliation catch drift; PII columns are granted, not exposed on open paths.",
       "impact": [
         "Both CEOs use Metabase to track sales by rep and distributor, product trends and accounts at risk.",
@@ -160,6 +160,7 @@
         "dbt",
         "SQL Server",
         "Metabase",
+        "Vertex AI",
         "MCP",
         "Docker"
       ]
