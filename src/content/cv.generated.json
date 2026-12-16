@@ -162,18 +162,18 @@
     },
     {
       "id": "habitai_unified_platform",
-      "title": "HABITAI · Unified Operations Cockpit",
+      "title": "HABITAI · Sales, stock and deliveries",
       "period": "Jan 2026 – Present",
       "company": "HABITARMOS / ESTORESRAINHA GROUP",
-      "problem": "Operational data lived across ERP, CRM, logistics, and spreadsheets with no shared cockpit for owners or commercial teams.",
-      "built": "Next.js and FastAPI cockpit with governed ERP metrics, read-only MCP Q&A, CRM AI in Twenty and Bigin (Gemini API) for ~40 staff, multimodal RAG, and executive dashboards.",
-      "decision": "I gave AI read-only access to ERP metrics and required staff to confirm CRM writes. A photo or free text becomes a draft client in ~30 s instead of ~5 min of typing, but no record reaches the ERP until a person approves it.",
-      "quality": "MCP tools run allowlisted SQL on governed marts only. Request IDs and timing logs support incident review; light jobs use local Ollama/Qwen for cost and privacy on internal tasks.",
+      "problem": "A sales question meant opening the ERP, the CRM, the web shop and the carrier site.",
+      "built": "One screen over the ERP, the CRM, the web shop and the carrier, plus a search over technical sheets.",
+      "decision": "I gave that screen read-only access to ERP numbers. It can draft an answer, but a person confirms anything that would change the ERP.",
+      "quality": "Questions run as allowlisted reads on governed dbt marts. Stock is cached in Redis. Technical sheets are retrieved from Qdrant, and the model does not get a write path into PHC.",
       "impact": [
-        "Read-only MCP orchestration over governed dbt marts so leadership queries live KPIs safely",
-        "CRM AI: a photo or free text becomes a confirmed client record in ~30 s instead of ~5 min, plus risk search and NL account Q&A",
-        "Multimodal RAG for technical product consultation (Docling, ColPali, Qdrant)",
-        "Distribution 360, debt investigator, and predictive inventory over ~7.1k active SKUs by unit of measure"
+        "Sales answer without opening the ERP: who bought a product near a postcode, that account's credit and open orders, and which of ~7.1k SKUs are about to run out",
+        "Shipment tracking comes from the carrier, with volumes, weight and delivered or in-transit state",
+        "Technical sheets and certificates are searched in Qdrant instead of hunting PDFs",
+        "CRM AI can draft a client from a photo or free text in ~30 s instead of ~5 min, and a person confirms it before it reaches the ERP"
       ],
       "tech": [
         "Next.js",
