@@ -12,15 +12,9 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 
 const SKILL_GROUPS = {
   AI: [
-    "LangGraph",
-    "CrewAI",
     "Model Context Protocol (MCP)",
-    "Agent skills",
-    "Spec-driven development",
-    "Spec Kit",
     "Docling",
     "Qdrant",
-    "ColPali",
     "Ollama",
     "Langfuse",
     "Claude",

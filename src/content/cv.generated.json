@@ -11,10 +11,10 @@
     "photo": "/profile.jpeg",
     "pdf_url": "/Vadym_Alyekseyenko_CV.pdf"
   },
-  "summary": "Since 2020, I’ve owned technology end to end at HABITARMOS / ESTORESRAINHA in Portugal, working with both CEOs as my internal clients. I find the business problem, then design, build, test and run the software across four brands. I choose architectures I can maintain myself, balancing reliability, running costs and business impact.\n\nAt ESTORESRAINHA, the schedule was on paper and only one person knew it. I moved bookings into a shared CRM and built a field app so technicians could log visits on the road. The team now handles more than twice as many jobs a month.\n\nHABITARMOS revenue has roughly doubled since I joined (about 60% growth after inflation, based on ERP invoices). Across both companies, I introduced Kanban and Scrum to the commercial, marketing and design teams.\n\nIn my freelance practice, ALYGEN, I’ve closed €20k+ in work after automating audits of 6,000+ companies.",
+  "summary": "Since 2020, I’ve owned technology end to end at HABITARMOS / ESTORESRAINHA in Portugal, working with both CEOs as my internal clients. I find the business problem, then design, build, test and run the software across four brands. I choose architectures I can maintain myself, balancing reliability, running costs and business impact.\n\nAt ESTORESRAINHA, the schedule was on paper and only one person knew it. I moved bookings into a shared CRM and built a field app so technicians could log visits on the road. The team now handles more than twice as many jobs a month.\n\nAcross both companies, I introduced Kanban and Scrum to the commercial, marketing and design teams.\n\nIn my freelance practice, ALYGEN, I’ve closed €20k+ in work after automating audits of 6,000+ companies.",
   "highlights": [
     {
-      "label": "Hours saved each month by workflows, not by the model",
+      "label": "Hours saved each month through automated workflows",
       "value": "~465 h"
     },
     {
@@ -48,9 +48,9 @@
         "Designed and operated a PostgreSQL data platform for two companies, replicating 5M+ PHC ERP rows. I standardized sales metrics in dbt so both CEOs and AI tools use the same definitions.",
         "At ESTORESRAINHA, the Twenty desk files about 5 to 6 intakes a day, in line with ~120 field jobs a month. Gemini Flash Lite on Vertex AI in the EU (GDPR: audit logs, prompts not stored), metered in LiteLLM, cuts each from 5 to 8 minutes, about €1.20 to €1.85 of what the company pays for that time, to about a minute at about €0.02. That chat can update the record and cannot delete it.",
         "Built the HABITAI cockpit across four brands (read-only MCP agents, multimodal RAG, predictive inventory) and 80+ production workflows (~22.5k n8n runs/week); light AI jobs run on local Ollama/Qwen for cost and privacy.",
-        "Founded the 55-project Innovation Hub (~28-day delivery). The ~465 hours a month are the workflows. The model is the intake and the note summary. As acting Scrum Master, I turned leadership priorities into a separate Kanban backlog of ~60 marketing and UX/UI items on Trello/Notion, cleared blockers and reviewed marketing/UX deliverables before release.",
+        "Founded the 55-project Innovation Hub (~28-day delivery). About 465 hours a month are saved through automated workflows, 80+ of them in n8n. Measured model work is the CRM intake and the stored note summary. As acting Scrum Master, I turned leadership priorities into a separate Kanban backlog of ~60 marketing and UX/UI items on Trello/Notion, cleared blockers and reviewed marketing/UX deliverables before release.",
         "Led adoption of the tools with the people who use them. Before I build, I brainstorm with them to settle the facts, and I interview UX and marketing candidates, brief them, review their Trello flow, and the CEO and I choose who joins.",
-        "Own the group's tech roadmap and spend proposals, cost first: open source on Hetzner Cloud with S3-compatible object storage for backups, and Google Cloud managed AI where it pays off (Gemini API for CRM data analysis in Twenty, Vertex AI, Speech-to-Text for voice logging in the field app). ~€40k/year in SaaS licences avoided at public list prices (estimate, Dec 2026).",
+        "Own the group's tech roadmap and spend proposals, cost first: open source on Hetzner Cloud with S3-compatible object storage for backups, and Google Cloud managed AI where it pays off (Gemini API for CRM data analysis in Twenty, Vertex AI, Speech-to-Text for voice logging in the field app).",
         "Across both companies the workflows sync ERP and CRM, assign every new contact to its sales rep, confirm appointments and send reminders and feedback requests, follow up proposals, open complaint tickets, flag debt and stock, and send the CEOs their reports; alerts and human approvals land in a self-hosted Mattermost that replaced internal email (chosen over paid Slack), and a new CRM client reaches the PHC ERP only after a person approves it.",
         "Dense ESTORESRAINHA services: one Google Cloud Vertex AI call in the EU (audit logs, prompt not stored) cuts reading notes from 75 seconds to 20. Stored once for every admin, so later reads do not call the model."
       ]
@@ -809,14 +809,9 @@
   ],
   "skill_groups": {
     "AI": [
-      "LangGraph",
-      "CrewAI",
       "Model Context Protocol (MCP)",
-      "Agent skills",
-      "Spec Kit",
       "Docling",
       "Qdrant",
-      "ColPali",
       "Ollama",
       "Langfuse",
       "Claude"
@@ -885,7 +880,7 @@
       "Incident Recovery"
     ],
     "Leadership & Delivery": [
-      "Technical Leadership",
+      "Cross-functional Leadership",
       "Agile Delivery",
       "Scrum",
       "Kanban",
