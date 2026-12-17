@@ -2,6 +2,7 @@ import { SiteNav } from "@/components/cv/SiteNav";
 import { Container } from "@/components/ds/Container";
 import { cv } from "@/lib/cv";
 import type { Metadata } from "next";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Full portfolio · Vadym Alyekseyenko",
@@ -36,9 +37,9 @@ export default function PortfolioPage() {
                   The page at cv-p7m1.vercel.app, with projects and decisions.
                 </p>
               </div>
-              <a href="/" className="text-primary hover:underline">
+              <Link href="/" className="text-primary hover:underline">
                 Open this site
-              </a>
+              </Link>
             </li>
             <li className="flex flex-col gap-2 py-6 sm:flex-row sm:items-baseline sm:justify-between">
               <div>
