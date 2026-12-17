@@ -10,28 +10,24 @@
   "summary": "Since 2020, I’ve owned technology end to end at HABITARMOS / ESTORESRAINHA in Portugal, working with both CEOs as my internal clients. I find the business problem, then design, build, test and run the software across four brands. I choose architectures I can maintain myself, balancing reliability, running costs and business impact.\n\nAt ESTORESRAINHA, the schedule was on paper and only one person knew it. I moved bookings into a shared CRM and built a field app so technicians could log visits on the road. The team now handles more than twice as many jobs a month.\n\nAcross both companies, I introduced Kanban and Scrum to the commercial, marketing and design teams.\n\nIn my freelance practice, ALYGEN, I’ve closed €20k+ in work after automating audits of 6,000+ companies.",
   "highlights": [
     {
-      "label": "Field jobs a month, before and after the field app",
-      "value": "~40–50 → ~120"
+      "label": "Hours saved a month by the workflows",
+      "value": "~465 h"
     },
     {
       "label": "Time to file a new CRM client with AI",
       "value": "5–8 min → ~1 min"
     },
     {
-      "label": "List-price licences avoided a year",
-      "value": "~€30k"
+      "label": "Governed ERP read replica across two companies",
+      "value": "5M+ rows"
     },
     {
-      "label": "Hours saved each month by workflows, not by the model",
-      "value": "~465 h"
+      "label": "Field jobs a month, before and after the field app",
+      "value": "~40–50 → ~120"
     },
     {
       "label": "Production workflows (~22.5k runs/week)",
       "value": "80+"
-    },
-    {
-      "label": "Governed ERP read replica across two companies",
-      "value": "5M+ rows"
     },
     {
       "label": "Daily users of the field app, quoting tools and CRM AI",
@@ -60,7 +56,7 @@
       "title": "PHC ERP · Cloud Read Replica & Semantic Layer",
       "problem": "Two companies tracked sales, debt and stock in separate ERP databases and spreadsheets.",
       "built": "Python replicates PHC data into PostgreSQL. dbt separates raw, staging, curated and reporting layers for each company (67 models, 114 tests).",
-      "decision": "I chose scheduled incremental replication over streaming so one operator (me) could run it reliably. The trade-off is a short lag, but dashboards and read-only AI share the same dbt metrics. Gemini 3.5 Flash on Vertex in the EU matched the marts on 5 of 5 business questions. Questions that repeat are saved as Metabase cards, so later opens do not call the model.",
+      "decision": "I chose scheduled incremental replication over streaming so one operator (me) could run it reliably. The trade-off is a short lag, but dashboards and read-only AI share the same dbt metrics. Questions that repeat are saved as Metabase cards, so later opens do not call the model.",
       "quality": "Outbound-only sync from the company PC keeps the ERP off the public internet. Idempotent upserts and daily reconciliation catch drift; PII columns are granted, not exposed on open paths.",
       "impact": [
         "Both CEOs use Metabase to track sales by rep and distributor, product trends and accounts at risk.",
@@ -81,11 +77,12 @@
     "habitai_unified_platform": {
       "title": "HABITAI · Sales, stock and deliveries",
       "problem": "A sales question meant opening the ERP, the CRM, the web shop and the carrier site.",
-      "built": "One screen over the ERP, the CRM, the web shop and the carrier, plus a search over technical sheets.",
+      "built": "Built one screen over ERP, CRM, web shop and carrier data, so sales can check credit, open orders and low stock without opening the ERP.",
       "decision": "I gave that screen read-only access to ERP numbers. It can draft an answer, but a person confirms anything that would change the ERP.",
       "quality": "Questions run as allowlisted reads on governed dbt marts. Stock is cached in Redis. Technical sheets are retrieved from Qdrant, and the model does not get a write path into PHC.",
       "impact": [
-        "Sales answer without opening the ERP: who bought a product near a postcode, that account's credit and open orders, and which of ~7.1k SKUs are about to run out",
+        "Built one screen over ERP, CRM, web shop and carrier data, so sales can check credit, open orders and low stock without opening the ERP.",
+        "Who bought a product near a postcode, that account's credit and open orders, and which of ~7.1k SKUs are about to run out",
         "Shipment tracking comes from the carrier, with volumes, weight and delivered or in-transit state",
         "Technical sheets and certificates are searched in Qdrant instead of hunting PDFs",
         "CRM AI can draft a client from a photo or free text in about a minute instead of 5 to 8, and a person confirms it before it reaches the ERP"
@@ -123,7 +120,7 @@
     "orcamentos_ia_platform": {
       "title": "orcamentos-ia · Multi-Supplier Quoting Core",
       "problem": "Multi-brand quoting relied on manual PDF and spreadsheet lookup across 20+ suppliers—sales and technicians waited days while unit prices had to stay auditable.",
-      "built": "Modular monolith with a microkernel: one pricing engine in the core, supplier rules as thin plug-ins, Docling/Celery PDF ingestion, and tool-only LLM assistance.",
+      "built": "Built a single pricing engine with supplier plug-ins (124k+ price tiers, 20+ suppliers), cutting quotes from days to minutes.",
       "decision": "I chose one pricing engine with supplier plug-ins over a microservice per supplier (ADR-001). The LLM only calls tools; it never invents a unit price, and each proposal freezes the prices used for audit.",
       "quality": "GitHub Actions runs pytest and Alembic checks on PostgreSQL. Regression tests caught a catalog import bug that mistook PDF page numbers for prices.",
       "impact": [
@@ -707,7 +704,7 @@
     },
     "Senior AI Systems and Automation Engineer": {
       "__public": [
-        "Built the field-service app: monthly jobs went from ~40-50 to ~120",
+        "Built the field-service app the technicians and the office run every day",
         "Cut quote turnaround from days to minutes across 20+ suppliers"
       ]
     },
