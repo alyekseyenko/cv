@@ -1,4 +1,5 @@
 import type { Highlight, PersonalInfo } from "@/lib/cv-types";
+import { MetricValue } from "@/components/ds/Metric";
 import { ArrowUpRight, Mail, MapPin } from "lucide-react";
 import Image from "next/image";
 
@@ -67,7 +68,9 @@ export function HeroSection({
           {snapshotMetrics.map(({ label, value }) => (
             <div key={label} className="grid grid-cols-2 items-center gap-3 py-4 sm:flex sm:flex-col sm:items-start sm:gap-2 sm:px-5 sm:py-0 sm:first:pl-0 sm:last:pr-0 lg:px-9">
               <dt className="max-w-[31ch] text-pretty text-[0.8125rem] leading-snug text-muted-foreground lg:text-sm">{label}</dt>
-              <dd className="order-first text-[clamp(1.125rem,5.4vw,1.5rem)] font-medium leading-tight tracking-tight text-primary tabular-nums sm:text-[clamp(1.25rem,3.1vw,2.375rem)]">{value}</dd>
+              <dd className="order-first text-[clamp(1.125rem,5.4vw,1.5rem)] font-medium leading-tight tracking-tight text-primary tabular-nums sm:text-[clamp(1.25rem,3.1vw,2.375rem)]">
+                <MetricValue value={value} />
+              </dd>
             </div>
           ))}
         </dl>
