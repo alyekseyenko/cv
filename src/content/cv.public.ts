@@ -61,7 +61,7 @@ export const cvPublic: CvData = {
       company: "ALYGEN (freelance B2B practice)",
       location: "Portugal / Remote",
       role: "Freelance B2B Automation & Digital Services Consultant",
-      period: "2021 – Present",
+      period: "2017 – Present",
       bullets: [
         "Run ALYGEN: web, automation, and digital operations for SMB clients with a focus on measurable leads and revenue.",
         "Built Alygen CRM, an open-source sales stack with automated audits, lead scoring, and multi-channel outreach.",
