@@ -132,6 +132,10 @@ function curateExperience(experience) {
 function applyExperienceOverlays(experience, overlays, edits) {
   return experience.map((role) => {
     // Scope public copy to a specific role, not to every job at the same company.
+    const pinned = edits?.[role.role]?.__public;
+    if (Array.isArray(pinned) && pinned.length) {
+      return { ...role, bullets: pinned.map((b) => normalizeCopy(b)).filter(Boolean) };
+    }
     const replacements = Object.entries(edits?.[role.role] ?? {});
     if (role.bullets.length && replacements.length) {
       const bullets = role.bullets.map((bullet) => {

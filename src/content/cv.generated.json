@@ -11,7 +11,7 @@
     "photo": "/profile.jpeg",
     "pdf_url": "/Vadym_Alyekseyenko_CV.pdf"
   },
-  "summary": "Since 2020, I’ve owned technology end to end at HABITARMOS / ESTORESRAINHA in Portugal, working with both CEOs as my internal clients. I find the business problem, then design, build, test and run the software across four brands. I choose architectures I can maintain myself, balancing reliability, running costs and business impact.\n\nAt ESTORESRAINHA, the schedule was on paper and only one person knew it. I moved bookings into a shared CRM and built a field app so technicians could log visits on the road. The team now handles more than twice as many jobs a month.\n\nHABITARMOS revenue has roughly doubled since I joined (about 60% growth after inflation, based on ERP invoices). Across both companies, I introduced Kanban and Scrum to the commercial, marketing and design teams.\n\nIn my freelance practice, ALYGEN, I’ve closed €20k+ in work after automating audits of 6,000+ companies.",
+  "summary": "Since 2020, I’ve owned technology end to end at HABITARMOS / ESTORESRAINHA in Portugal, working with both CEOs as my internal clients. I find the business problem, then design, build, test and run the software across four brands. I choose architectures I can maintain myself, balancing reliability, running costs and business impact.\n\nAt ESTORESRAINHA, the schedule was on paper and only one person knew it. I moved bookings into a shared CRM and built a field app so technicians could log visits on the road. The team now handles more than twice as many jobs a month.\n\nAcross both companies, I introduced Kanban and Scrum to the commercial, marketing and design teams.\n\nIn my freelance practice, ALYGEN, I’ve closed €20k+ in work after automating audits of 6,000+ companies.",
   "highlights": [
     {
       "label": "Field jobs a month, before and after the field app",
@@ -49,14 +49,8 @@
       "role": "AI & Automation Engineer · Digital Transformation Lead",
       "period": "Jan 2026 – Present",
       "bullets": [
-        "Designed and operated a PostgreSQL data platform for two companies, replicating 5M+ PHC ERP rows. I standardized sales metrics in dbt so both CEOs and AI tools use the same definitions.",
-        "At ESTORESRAINHA, the Twenty desk files about 5 to 6 intakes a day, in line with ~120 field jobs a month. Gemini Flash Lite on Vertex AI in the EU (GDPR: audit logs, prompts not stored), metered in LiteLLM, cuts each from 5 to 8 minutes, about €1.20 to €1.85 of what the company pays for that time, to about a minute at about €0.02. That chat can update the record and cannot delete it.",
-        "Built the HABITAI cockpit across four brands (read-only MCP agents, multimodal RAG, predictive inventory) and 80+ production workflows (~22.5k n8n runs/week); light AI jobs run on local Ollama/Qwen for cost and privacy.",
-        "Founded the 55-project Innovation Hub (~28-day delivery). The ~465 hours a month are the workflows. The model is the intake and the note summary. As acting Scrum Master, I turned leadership priorities into a separate Kanban backlog of ~60 marketing and UX/UI items on Trello/Notion, cleared blockers and reviewed marketing/UX deliverables before release.",
-        "Led adoption of the tools with the people who use them. Before I build, I brainstorm with them to settle the facts, and I interview UX and marketing candidates, brief them, review their Trello flow, and the CEO and I choose who joins.",
-        "Own the group's tech roadmap on one €50/month Hetzner server, with S3-compatible storage for backups, and Google Cloud only where it pays off. Self-hosting the CRM, field app, workflows and BI avoids about €30k a year in list-price licences for 27 office users and 13 technicians.",
-        "Across both companies the workflows sync ERP and CRM, assign every new contact to its sales rep, confirm appointments and send reminders and feedback requests, follow up proposals, open complaint tickets, flag debt and stock, and send the CEOs their reports; alerts and human approvals land in a self-hosted Mattermost that replaced internal email (chosen over paid Slack), and a new CRM client reaches the PHC ERP only after a person approves it.",
-        "Dense ESTORESRAINHA services: one Google Cloud Vertex AI call in the EU (audit logs, prompt not stored) cuts reading notes from 75 seconds to 20. Stored once for every admin, so later reads do not call the model."
+        "Built a shared data platform for two companies (5M+ ERP rows)",
+        "Run 80+ production workflows saving ~465 hours a month"
       ]
     },
     {
@@ -65,10 +59,8 @@
       "role": "Senior AI Systems and Automation Engineer",
       "period": "Jan 2024 – Dec 2025",
       "bullets": [
-        "Built ZohoSync so sales reps could track progress against targets and spot stalled deals across 500+ distributors in Zoho Bigin.",
-        "Moved ESTORESRAINHA from paper and a schedule only one person knew to Twenty CRM as the single source of truth (~11.4k customers migrated): anyone can book and log work, and fewer 15-25 minute complaint calls tie up the phones.",
-        "Built app-tecnicos, the field-service system ESTORESRAINHA runs on: service and follow-up jobs rose from ~40-50 to ~120 a month after rollout, with zone-based routes, voice notes on the road, photo evidence and AI repair suggestions.",
-        "Launched the orcamentos-ia quoting platform: 124k+ deterministic price tiers across 20+ suppliers cut quote turnaround from days to minutes, and the LLM only calls tools, so no quote carries an invented price."
+        "Built the field-service app: monthly jobs went from ~40-50 to ~120",
+        "Cut quote turnaround from days to minutes across 20+ suppliers"
       ]
     },
     {
@@ -77,8 +69,7 @@
       "role": "Software and Automation Developer",
       "period": "Jul 2020 – Dec 2023",
       "bullets": [
-        "Built the group's web footprint from zero across 4 brands: habitarmos.com and estoresrainha.com (custom HTML/CSS) and the arkitek.pt and skuba.com.pt WordPress catalogs, grown to 15k+ monthly visits through technical SEO; I still run both catalogs, with leads into Zoho Bigin, through my own MCP agent workflow with preview and approval.",
-        "Automated product visual generation with custom Stable Diffusion SDXL LoRAs via ComfyUI and built multimodal computer-vision pipelines for SKU matching and catalog synchronization."
+        "Built the web presence for 4 brands, grown to 15k+ monthly visits"
       ]
     },
     {
@@ -916,7 +907,7 @@
       "supplementary": "Invited 2020 to guest-teach Arduino and programming after graduation"
     },
     {
-      "degree": "BSc studies in Computer Engineering",
+      "degree": "BSc in Computer Engineering",
       "institution": "ESTG Leiria",
       "details": "2014-2017"
     },

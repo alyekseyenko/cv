@@ -7,7 +7,7 @@
     "photo": "/profile.jpeg",
     "pdf_url": "/Vadym_Alyekseyenko_CV.pdf"
   },
-  "summary": "Since 2020, I’ve owned technology end to end at HABITARMOS / ESTORESRAINHA in Portugal, working with both CEOs as my internal clients. I find the business problem, then design, build, test and run the software across four brands. I choose architectures I can maintain myself, balancing reliability, running costs and business impact.\n\nAt ESTORESRAINHA, the schedule was on paper and only one person knew it. I moved bookings into a shared CRM and built a field app so technicians could log visits on the road. The team now handles more than twice as many jobs a month.\n\nHABITARMOS revenue has roughly doubled since I joined (about 60% growth after inflation, based on ERP invoices). Across both companies, I introduced Kanban and Scrum to the commercial, marketing and design teams.\n\nIn my freelance practice, ALYGEN, I’ve closed €20k+ in work after automating audits of 6,000+ companies.",
+  "summary": "Since 2020, I’ve owned technology end to end at HABITARMOS / ESTORESRAINHA in Portugal, working with both CEOs as my internal clients. I find the business problem, then design, build, test and run the software across four brands. I choose architectures I can maintain myself, balancing reliability, running costs and business impact.\n\nAt ESTORESRAINHA, the schedule was on paper and only one person knew it. I moved bookings into a shared CRM and built a field app so technicians could log visits on the road. The team now handles more than twice as many jobs a month.\n\nAcross both companies, I introduced Kanban and Scrum to the commercial, marketing and design teams.\n\nIn my freelance practice, ALYGEN, I’ve closed €20k+ in work after automating audits of 6,000+ companies.",
   "highlights": [
     {
       "label": "Field jobs a month, before and after the field app",
@@ -700,17 +700,21 @@
   "experience_overlays": {},
   "experience_edits": {
     "AI & Automation Engineer · Digital Transformation Lead": {
-      "Gave both CEOs a daily view": "Designed and operated a PostgreSQL data platform for two companies, replicating 5M+ PHC ERP rows. I standardized sales metrics in dbt so both CEOs and AI tools use the same definitions.",
-      "Cut new-client setup": "At ESTORESRAINHA, the Twenty desk files about 5 to 6 intakes a day, in line with ~120 field jobs a month. Gemini Flash Lite on Vertex AI in the EU (GDPR: audit logs, prompts not stored), metered in LiteLLM, cuts each from 5 to 8 minutes, about €1.20 to €1.85 of what the company pays for that time, to about a minute at about €0.02. That chat can update the record and cannot delete it.",
-      "Founded the 55-project Innovation Hub": "Founded the 55-project Innovation Hub (~28-day delivery). The ~465 hours a month are the workflows. The model is the intake and the note summary. As acting Scrum Master, I turned leadership priorities into a separate Kanban backlog of ~60 marketing and UX/UI items on Trello/Notion, cleared blockers and reviewed marketing/UX deliverables before release.",
-      "Design and ship the systems myself": "Led adoption of the tools with the people who use them. Before I build, I brainstorm with them to settle the facts, and I interview UX and marketing candidates, brief them, review their Trello flow, and the CEO and I choose who joins.",
-      "Own the group's tech roadmap": "Own the group's tech roadmap on one €50/month Hetzner server, with S3-compatible storage for backups, and Google Cloud only where it pays off. Self-hosting the CRM, field app, workflows and BI avoids about €30k a year in list-price licences for 27 office users and 13 technicians.",
-      "__append": [
-        "Dense ESTORESRAINHA services: one Google Cloud Vertex AI call in the EU (audit logs, prompt not stored) cuts reading notes from 75 seconds to 20. Stored once for every admin, so later reads do not call the model."
+      "__public": [
+        "Built a shared data platform for two companies (5M+ ERP rows)",
+        "Run 80+ production workflows saving ~465 hours a month"
       ]
     },
     "Senior AI Systems and Automation Engineer": {
-      "Gave the sales team its first access": "Built ZohoSync so sales reps could track progress against targets and spot stalled deals across 500+ distributors in Zoho Bigin."
+      "__public": [
+        "Built the field-service app: monthly jobs went from ~40-50 to ~120",
+        "Cut quote turnaround from days to minutes across 20+ suppliers"
+      ]
+    },
+    "Software and Automation Developer": {
+      "__public": [
+        "Built the web presence for 4 brands, grown to 15k+ monthly visits"
+      ]
     }
   },
   "practice_groups": {
