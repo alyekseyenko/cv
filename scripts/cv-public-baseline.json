@@ -47,6 +47,7 @@
     "blinds_field_ops_pwa",
     "phc_cloud_data_platform_elt",
     "habitai_unified_platform",
+    "vecna_deliveries",
     "zohosync_habitarmos",
     "container_risk_radar_habitarmos",
     "alygen_crm_b2b"
@@ -72,6 +73,24 @@
         "Vertex AI",
         "MCP",
         "Docker"
+      ]
+    },
+    "vecna_deliveries": {
+      "title": "VECNA · Deliveries and carrier cost",
+      "problem": "GTS Santos e Vale picks up HABITARMOS orders every day for 500+ distributors. Their portal needs many clicks and cannot filter by client, so a delivery question took 5-10 minutes.",
+      "built": "One map filters by shipment, client and date, and shows live status, address errors and automatic client updates. It is tied to invoicing: what shipped, what is left before free delivery, and a reminder after the payment term.",
+      "decision": "I split VECNA out of HABITAI once delivery, invoicing and carrier cost were one product.",
+      "quality": "Since Dec 2023 the archive holds 9,748 shipments, about 9,400 tonnes, 92.1% delivered clean and 1.7 days to delivery. Checks against pallet weight caught price errors on about 12% of carrier invoices. That review took 5-8 hours by hand and saves thousands of euros a month.",
+      "impact": [
+        "Delivery answers fell from 5-10 minutes to seconds, and invoice checks caught price errors on about 12%.",
+        "9,748 shipments and about 9,400 tonnes since Dec 2023, 92.1% delivered clean, 1.7 days to delivery.",
+        "The screen shows what shipped, what is left before free delivery, and payment reminders after the agreed term."
+      ],
+      "tech": [
+        "Python",
+        "Docker",
+        "PostgreSQL",
+        "Leaflet"
       ]
     },
     "habitai_unified_platform": {
@@ -697,12 +716,20 @@
   "experience_overlays": {},
   "experience_edits": {
     "AI & Automation Engineer · Digital Transformation Lead": {
+      "Gave both CEOs a daily view": "Gave both CEOs a daily Metabase view of both companies on a 5M+ row replica.",
+      "Cut new-client setup": "Cut new-client setup from ~5 minutes to ~30 seconds. A person confirms the record.",
+      "Built the HABITAI cockpit": "Built the HABITAI cockpit and 80+ workflows, about 22,500 runs a week.",
+      "Founded the 55-project Innovation Hub": "Founded a 55-project Innovation Hub that saves ~465 hours a month.",
+      "Design and ship the systems myself": "I ship the systems and coach the ~40 people who use them every day.",
+      "Own the group's tech roadmap": "One €50/month server replaces about €30k a year in list-price licences.",
+      "Across both companies the workflows": "A new CRM client reaches the ERP only after a person approves it.",
       "__pdf": [
         "Built a shared data platform for two companies (5M+ ERP rows)",
         "Run 80+ production workflows saving ~465 hours a month"
       ]
     },
     "Senior AI Systems and Automation Engineer": {
+      "Built VECNA for HABITARMOS": "Built VECNA for HABITARMOS: delivery answers fell from 5-10 minutes to seconds, and invoice checks caught price errors on about 12%.",
       "__pdf": [
         "Built the field-service app the technicians and the office run every day",
         "Cut quote turnaround from days to minutes across 20+ suppliers"
@@ -713,6 +740,40 @@
         "Built the web presence for 4 brands, grown to 15k+ monthly visits"
       ]
     }
+  },
+  "public_skill_groups": {
+    "Engineering": [
+      "Python",
+      "TypeScript",
+      "FastAPI",
+      "React",
+      "Next.js",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "AI & automation": [
+      "Model Context Protocol (MCP)",
+      "LangGraph",
+      "n8n",
+      "Vertex AI",
+      "Qdrant"
+    ],
+    "Data": [
+      "dbt",
+      "SQL Server",
+      "Redis",
+      "Metabase"
+    ],
+    "Systems": [
+      "Twenty CRM",
+      "Zoho Bigin",
+      "PHC ERP"
+    ],
+    "Delivery": [
+      "GitHub Actions",
+      "pytest",
+      "Grafana"
+    ]
   },
   "practice_groups": {
     "Cloud & Ops": [
@@ -803,24 +864,11 @@
     {
       "id": "casa-home-os",
       "title": "Casa · Self-Hosted Home OS (Personal Lab)",
-      "summary": "We moved into a house with solar panels and no idea what they produced, what went to the grid, or how hot the water tank was, so the water heater ran blind 2 h a day: about 95 of the 235 kWh on one bill. I measured first (Shelly EM on solar and grid, metered plugs per load, a Sonoff probe on the tank), and the water heater now switches on by itself from the tank temperature and solar export instead of a fixed schedule. The monthly electricity bill fell from €62 to €45 (about 27% less). On top of Home Assistant I built Casa, a React and Fastify PWA that puts energy, calendar, shopping, meals, tasks, documents (read by a local LLM), the cat feeder, robot vacuum, garage auto-close and the door camera in one place, so the household stops juggling apps and keeping everything in their heads. One Linux box, Docker Compose, LAN-only.",
+      "summary": "The water heater ran blind for 2 hours a day, about 95 of 235 kWh on one bill. Metering the tank and the solar export cut that bill from €62 to €45. Personal lab.",
       "tech": [
         "Home Assistant",
         "Docker Compose",
-        "Linux",
-        "React",
-        "TypeScript",
-        "Fastify",
-        "Shelly EM",
-        "Sonoff",
-        "Xiaomi Home",
-        "Ollama",
-        "Paperless-ngx",
-        "Mealie",
-        "Immich",
-        "Jellyfin",
-        "AdGuard Home",
-        "Tailscale"
+        "Linux"
       ]
     }
   ],

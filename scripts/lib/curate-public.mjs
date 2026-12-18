@@ -342,7 +342,7 @@ export function buildPublicCv(raw, baselinePath) {
     archive_sites: baseline.archive_sites ?? [],
     archive_generative: baseline.archive_generative ?? [],
     archive_labs: baseline.archive_labs ?? [],
-    skill_groups: buildSkillGroups(raw.hard_skills, baseline.practice_groups),
+    skill_groups: baseline.public_skill_groups ?? buildSkillGroups(raw.hard_skills, baseline.practice_groups),
     languages: raw.languages ?? [],
     education: (raw.education ?? []).map((ed) => ({
       degree: normalizeCopy(ed.degree),

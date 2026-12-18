@@ -45,13 +45,13 @@
       "role": "AI & Automation Engineer · Digital Transformation Lead",
       "period": "Jan 2026 – Present",
       "bullets": [
-        "Gave both CEOs a daily view of the two companies: Metabase dashboards on a governed PHC ERP read replica (5M+ rows, 15-min sync, 99.1% success) for sales by rep and distributor, trending products, and accounts near target or at risk. Questions the team asks again are saved as Metabase cards, so the next open does not call the model.",
-        "Cut new-client setup in the CRM from ~5 minutes to ~30 seconds (tested on 100+ contacts): AI in Twenty and Zoho Bigin turns a photo or free text into a record staff confirm, and surfaces account risks.",
-        "Built the HABITAI cockpit across four brands (read-only MCP agents, multimodal RAG, predictive inventory) and 80+ production workflows (~22.5k n8n runs/week); light AI jobs run on local Ollama/Qwen for cost and privacy.",
-        "Founded the 55-project Innovation Hub (~465h/month saved, ~28-day delivery) and brought Kanban and Scrum to both companies' commercial, marketing and UX/design teams; as acting Scrum Master I cleared the blockers behind stalled projects.",
-        "Design and ship the systems myself with coding agents under spec-driven development (specs and plans first, AGENTS.md rules per repo, tests as the gate), review junior developer and design work, and coach the ~40 people who use the tools daily, turning their feedback into process, bug and UX fixes.",
-        "Own the group's tech roadmap on one €50/month Hetzner server, with S3-compatible storage for backups, and Google Cloud only where it pays off. Self-hosting the CRM, field app, workflows and BI avoids about €30k a year in list-price licences for 27 office users and 13 technicians (Bigin, Slack, Power BI, n8n Business and a field-service app; Dec 2026 list prices, before VAT).",
-        "Across both companies the workflows sync ERP and CRM, assign every new contact to its sales rep, confirm appointments and send reminders and feedback requests, follow up proposals, open complaint tickets, flag debt and stock, and send the CEOs their reports; alerts and human approvals land in a self-hosted Mattermost that replaced internal email (chosen over paid Slack), and a new CRM client reaches the PHC ERP only after a person approves it."
+        "Gave both CEOs a daily Metabase view of both companies on a 5M+ row replica.",
+        "Cut new-client setup from ~5 minutes to ~30 seconds. A person confirms the record.",
+        "Built the HABITAI cockpit and 80+ workflows, about 22,500 runs a week.",
+        "Founded a 55-project Innovation Hub that saves ~465 hours a month.",
+        "I ship the systems and coach the ~40 people who use them every day.",
+        "One €50/month server replaces about €30k a year in list-price licences.",
+        "A new CRM client reaches the ERP only after a person approves it."
       ],
       "pdf_bullets": [
         "Built a shared data platform for two companies (5M+ ERP rows)",
@@ -68,7 +68,7 @@
         "Moved ESTORESRAINHA from paper and a schedule only one person knew to Twenty CRM as the single source of truth (~11.4k customers migrated): anyone can book and log work, and fewer 15-25 minute complaint calls tie up the phones.",
         "Built app-tecnicos, the field-service system ESTORESRAINHA runs on: service and follow-up jobs rose from ~40-50 to ~120 a month after rollout, with zone-based routes, voice notes on the road, photo evidence and AI repair suggestions.",
         "Launched the orcamentos-ia quoting platform: 124k+ deterministic price tiers across 20+ suppliers cut quote turnaround from days to minutes, and the LLM only calls tools, so no quote carries an invented price.",
-        "Built VECNA for HABITARMOS, split out of HABITAI into its own system: one map of GTS Santos e Vale deliveries to 500+ distributors, filtered by shipment, client and date, with live status, address errors and automatic updates. Since Dec 2023 the archive holds 9,748 shipments, about 9,400 tonnes, 92.1% delivered clean and 1.7 days to delivery on average. A customer answer that took 5-10 minutes now takes seconds, and the same screen shows what shipped, what is left before free delivery, and payment reminders after the agreed term. It also checks carrier invoices against pallet weight and caught price errors on about 12% of them, a review that took 5-8 hours by hand and saves thousands of euros a month."
+        "Built VECNA for HABITARMOS: delivery answers fell from 5-10 minutes to seconds, and invoice checks caught price errors on about 12%."
       ],
       "pdf_bullets": [
         "Built the field-service app the technicians and the office run every day",
@@ -195,6 +195,27 @@
         "MCP",
         "Docling",
         "Qdrant"
+      ]
+    },
+    {
+      "id": "vecna_deliveries",
+      "title": "VECNA · Deliveries and carrier cost",
+      "period": "2024 – Present",
+      "company": "HABITARMOS / ESTORESRAINHA GROUP",
+      "problem": "GTS Santos e Vale picks up HABITARMOS orders every day for 500+ distributors. Their portal needs many clicks and cannot filter by client, so a delivery question took 5-10 minutes.",
+      "built": "One map filters by shipment, client and date, and shows live status, address errors and automatic client updates. It is tied to invoicing: what shipped, what is left before free delivery, and a reminder after the payment term.",
+      "decision": "I split VECNA out of HABITAI once delivery, invoicing and carrier cost were one product.",
+      "quality": "Since Dec 2023 the archive holds 9,748 shipments, about 9,400 tonnes, 92.1% delivered clean and 1.7 days to delivery. Checks against pallet weight caught price errors on about 12% of carrier invoices. That review took 5-8 hours by hand and saves thousands of euros a month.",
+      "impact": [
+        "Delivery answers fell from 5-10 minutes to seconds, and invoice checks caught price errors on about 12%.",
+        "9,748 shipments and about 9,400 tonnes since Dec 2023, 92.1% delivered clean, 1.7 days to delivery.",
+        "The screen shows what shipped, what is left before free delivery, and payment reminders after the agreed term."
+      ],
+      "tech": [
+        "Python",
+        "Docker",
+        "PostgreSQL",
+        "Leaflet"
       ]
     },
     {
@@ -331,24 +352,11 @@
     {
       "id": "casa-home-os",
       "title": "Casa · Self-Hosted Home OS (Personal Lab)",
-      "summary": "We moved into a house with solar panels and no idea what they produced, what went to the grid, or how hot the water tank was, so the water heater ran blind 2 h a day: about 95 of the 235 kWh on one bill. I measured first (Shelly EM on solar and grid, metered plugs per load, a Sonoff probe on the tank), and the water heater now switches on by itself from the tank temperature and solar export instead of a fixed schedule. The monthly electricity bill fell from €62 to €45 (about 27% less). On top of Home Assistant I built Casa, a React and Fastify PWA that puts energy, calendar, shopping, meals, tasks, documents (read by a local LLM), the cat feeder, robot vacuum, garage auto-close and the door camera in one place, so the household stops juggling apps and keeping everything in their heads. One Linux box, Docker Compose, LAN-only.",
+      "summary": "The water heater ran blind for 2 hours a day, about 95 of 235 kWh on one bill. Metering the tank and the solar export cut that bill from €62 to €45. Personal lab.",
       "tech": [
         "Home Assistant",
         "Docker Compose",
-        "Linux",
-        "React",
-        "TypeScript",
-        "Fastify",
-        "Shelly EM",
-        "Sonoff",
-        "Xiaomi Home",
-        "Ollama",
-        "Paperless-ngx",
-        "Mealie",
-        "Immich",
-        "Jellyfin",
-        "AdGuard Home",
-        "Tailscale"
+        "Linux"
       ]
     }
   ],
@@ -821,92 +829,37 @@
     }
   ],
   "skill_groups": {
-    "AI": [
-      "LangGraph",
-      "CrewAI",
-      "Model Context Protocol (MCP)",
-      "Agent skills",
-      "Spec Kit",
-      "Docling",
-      "Qdrant",
-      "ColPali",
-      "Ollama",
-      "Langfuse",
-      "Claude"
-    ],
     "Engineering": [
       "Python",
       "TypeScript",
       "FastAPI",
       "React",
       "Next.js",
-      "GraphQL",
-      "Celery"
-    ],
-    "Data Engineering & Governance": [
       "PostgreSQL",
-      "pgvector",
+      "Docker"
+    ],
+    "AI & automation": [
+      "Model Context Protocol (MCP)",
+      "LangGraph",
+      "n8n",
+      "Vertex AI",
+      "Qdrant"
+    ],
+    "Data": [
       "dbt",
       "SQL Server",
       "Redis",
-      "Metabase",
-      "ELT",
-      "Data warehousing",
-      "Semantic Modeling",
-      "Data Reconciliation"
+      "Metabase"
     ],
-    "Cloud & Ops": [
-      "Docker",
-      "Docker Compose",
-      "Linux",
-      "Prometheus",
-      "Grafana",
-      "Loki",
-      "Alertmanager",
-      "Hetzner Cloud",
-      "Hetzner Object Storage (S3)",
-      "Google Cloud Platform",
-      "Gemini API",
-      "Vertex AI",
-      "Cloud Speech-to-Text",
-      "Looker Studio"
-    ],
-    "Automation & CRM": [
-      "n8n",
-      "Make.com",
-      "Zoho Bigin",
-      "Zoho Flow",
+    "Systems": [
       "Twenty CRM",
-      "PHC ERP",
-      "Process Automation"
+      "Zoho Bigin",
+      "PHC ERP"
     ],
-    "Engineering Practices & Quality": [
-      "Software Architecture",
-      "Architecture Decision Records (ADRs)",
-      "Spec-driven development",
-      "Modular Monoliths",
-      "Event-Driven Architecture",
-      "Transactional Outbox",
-      "Idempotency",
-      "Unit & Integration Testing",
-      "End-to-End Testing",
+    "Delivery": [
       "GitHub Actions",
-      "Vitest",
       "pytest",
-      "Playwright",
-      "Observability",
-      "Incident Recovery"
-    ],
-    "Leadership & Delivery": [
-      "Technical Leadership",
-      "Agile Delivery",
-      "Scrum",
-      "Kanban",
-      "Cross-functional Coordination",
-      "Technical Roadmapping",
-      "Stakeholder Management",
-      "UX/UI Review",
-      "Process Optimization"
+      "Grafana"
     ]
   },
   "languages": [
