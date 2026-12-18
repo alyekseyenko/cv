@@ -81,7 +81,7 @@
       "role": "Software and Automation Developer",
       "period": "Jul 2020 – Dec 2023",
       "bullets": [
-        "Built the group's web footprint from zero across 4 brands: habitarmos.com and estoresrainha.com (custom HTML/CSS) and the arkitek.pt and skuba.com.pt WordPress catalogs, grown to 15k+ monthly visits through technical SEO; I still run both catalogs, with leads into Zoho Bigin, through my own MCP agent workflow with preview and approval.",
+        "Built the group's web footprint from zero across 4 brands: habitarmos.com and estoresrainha.com are legacy HTML/CSS sites I still edit with an MCP agent over SFTP, previewing every change before it goes live, and the arkitek.pt and skuba.com.pt WordPress catalogs have grown to 15k+ monthly visits through technical SEO, with leads into Zoho Bigin through the same MCP workflow and approval.",
         "Automated product visual generation with custom Stable Diffusion SDXL LoRAs via ComfyUI and built multimodal computer-vision pipelines for SKU matching and catalog synchronization."
       ],
       "pdf_bullets": [
