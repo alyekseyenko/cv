@@ -45,6 +45,15 @@
       "role": "AI & Automation Engineer · Digital Transformation Lead",
       "period": "Jan 2026 – Present",
       "bullets": [
+        "Gave both CEOs a daily view of the two companies: Metabase dashboards on a governed PHC ERP read replica (5M+ rows, 15-min sync, 99.1% success) for sales by rep and distributor, trending products, and accounts near target or at risk. Questions the team asks again are saved as Metabase cards, so the next open does not call the model.",
+        "Cut new-client setup in the CRM from ~5 minutes to ~30 seconds (tested on 100+ contacts): AI in Twenty and Zoho Bigin turns a photo or free text into a record staff confirm, and surfaces account risks.",
+        "Built the HABITAI cockpit across four brands (read-only MCP agents, multimodal RAG, predictive inventory) and 80+ production workflows (~22.5k n8n runs/week); light AI jobs run on local Ollama/Qwen for cost and privacy.",
+        "Founded the 55-project Innovation Hub (~465h/month saved, ~28-day delivery) and brought Kanban and Scrum to both companies' commercial, marketing and UX/design teams; as acting Scrum Master I cleared the blockers behind stalled projects.",
+        "Design and ship the systems myself with coding agents under spec-driven development (specs and plans first, AGENTS.md rules per repo, tests as the gate), review junior developer and design work, and coach the ~40 people who use the tools daily, turning their feedback into process, bug and UX fixes.",
+        "Own the group's tech roadmap on one €50/month Hetzner server, with S3-compatible storage for backups, and Google Cloud only where it pays off. Self-hosting the CRM, field app, workflows and BI avoids about €30k a year in list-price licences for 27 office users and 13 technicians (Bigin, Slack, Power BI, n8n Business and a field-service app; Dec 2026 list prices, before VAT).",
+        "Across both companies the workflows sync ERP and CRM, assign every new contact to its sales rep, confirm appointments and send reminders and feedback requests, follow up proposals, open complaint tickets, flag debt and stock, and send the CEOs their reports; alerts and human approvals land in a self-hosted Mattermost that replaced internal email (chosen over paid Slack), and a new CRM client reaches the PHC ERP only after a person approves it."
+      ],
+      "pdf_bullets": [
         "Built a shared data platform for two companies (5M+ ERP rows)",
         "Run 80+ production workflows saving ~465 hours a month"
       ]
@@ -55,6 +64,12 @@
       "role": "Senior AI Systems and Automation Engineer",
       "period": "Jan 2024 – Dec 2025",
       "bullets": [
+        "Gave the sales team its first access to customer data: ZohoSync brings PHC ERP sales into Zoho Bigin for 500+ distributors, so reps see targets, gap-to-goal and stalled deals live.",
+        "Moved ESTORESRAINHA from paper and a schedule only one person knew to Twenty CRM as the single source of truth (~11.4k customers migrated): anyone can book and log work, and fewer 15-25 minute complaint calls tie up the phones.",
+        "Built app-tecnicos, the field-service system ESTORESRAINHA runs on: service and follow-up jobs rose from ~40-50 to ~120 a month after rollout, with zone-based routes, voice notes on the road, photo evidence and AI repair suggestions.",
+        "Launched the orcamentos-ia quoting platform: 124k+ deterministic price tiers across 20+ suppliers cut quote turnaround from days to minutes, and the LLM only calls tools, so no quote carries an invented price."
+      ],
+      "pdf_bullets": [
         "Built the field-service app the technicians and the office run every day",
         "Cut quote turnaround from days to minutes across 20+ suppliers"
       ]
@@ -65,6 +80,10 @@
       "role": "Software and Automation Developer",
       "period": "Jul 2020 – Dec 2023",
       "bullets": [
+        "Built the group's web footprint from zero across 4 brands: habitarmos.com and estoresrainha.com (custom HTML/CSS) and the arkitek.pt and skuba.com.pt WordPress catalogs, grown to 15k+ monthly visits through technical SEO; I still run both catalogs, with leads into Zoho Bigin, through my own MCP agent workflow with preview and approval.",
+        "Automated product visual generation with custom Stable Diffusion SDXL LoRAs via ComfyUI and built multimodal computer-vision pipelines for SKU matching and catalog synchronization."
+      ],
+      "pdf_bullets": [
         "Built the web presence for 4 brands, grown to 15k+ monthly visits"
       ]
     },

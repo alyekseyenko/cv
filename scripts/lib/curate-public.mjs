@@ -132,11 +132,11 @@ function curateExperience(experience) {
 function applyExperienceOverlays(experience, overlays, edits) {
   return experience.map((role) => {
     // Scope public copy to a specific role, not to every job at the same company.
-    const pinned = edits?.[role.role]?.__public;
-    if (Array.isArray(pinned) && pinned.length) {
-      return { ...role, bullets: pinned.map((b) => normalizeCopy(b)).filter(Boolean) };
-    }
-    const replacements = Object.entries(edits?.[role.role] ?? {});
+    const pdfLines = edits?.[role.role]?.__pdf;
+    const pdf_bullets = Array.isArray(pdfLines)
+      ? pdfLines.map((b) => normalizeCopy(b)).filter(Boolean)
+      : undefined;
+    const replacements = Object.entries(edits?.[role.role] ?? {}).filter(([prefix]) => !prefix.startsWith("__"));
     if (role.bullets.length && replacements.length) {
       const bullets = role.bullets.map((bullet) => {
         const match = replacements.find(([prefix]) => prefix !== "__append" && bullet.startsWith(prefix));
@@ -144,12 +144,12 @@ function applyExperienceOverlays(experience, overlays, edits) {
       });
       const appends = edits?.[role.role]?.__append;
       const extra = Array.isArray(appends) ? appends.map((b) => normalizeCopy(b)) : [];
-      return { ...role, bullets: [...bullets, ...extra] };
+      return { ...role, ...(pdf_bullets ? { pdf_bullets } : {}), bullets: [...bullets, ...extra] };
     }
     const extra = overlays?.[role.company];
-    if (!extra?.length) return role;
-    if (role.bullets?.length) return role;
-    return { ...role, bullets: extra.map((b) => normalizeCopy(b)).slice(0, 3) };
+    if (!extra?.length) return pdf_bullets ? { ...role, pdf_bullets } : role;
+    if (role.bullets?.length) return pdf_bullets ? { ...role, pdf_bullets } : role;
+    return { ...role, ...(pdf_bullets ? { pdf_bullets } : {}), bullets: extra.map((b) => normalizeCopy(b)).slice(0, 3) };
   });
 }
 

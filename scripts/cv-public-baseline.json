@@ -697,19 +697,19 @@
   "experience_overlays": {},
   "experience_edits": {
     "AI & Automation Engineer · Digital Transformation Lead": {
-      "__public": [
+      "__pdf": [
         "Built a shared data platform for two companies (5M+ ERP rows)",
         "Run 80+ production workflows saving ~465 hours a month"
       ]
     },
     "Senior AI Systems and Automation Engineer": {
-      "__public": [
+      "__pdf": [
         "Built the field-service app the technicians and the office run every day",
         "Cut quote turnaround from days to minutes across 20+ suppliers"
       ]
     },
     "Software and Automation Developer": {
-      "__public": [
+      "__pdf": [
         "Built the web presence for 4 brands, grown to 15k+ monthly visits"
       ]
     }
