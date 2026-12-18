@@ -716,13 +716,6 @@
   "experience_overlays": {},
   "experience_edits": {
     "AI & Automation Engineer · Digital Transformation Lead": {
-      "Gave both CEOs a daily view": "Gave both CEOs a daily Metabase view of both companies on a 5M+ row replica.",
-      "Cut new-client setup": "Cut new-client setup from ~5 minutes to ~30 seconds. A person confirms the record.",
-      "Built the HABITAI cockpit": "Built the HABITAI cockpit and 80+ workflows, about 22,500 runs a week.",
-      "Founded the 55-project Innovation Hub": "Founded a 55-project Innovation Hub that saves ~465 hours a month.",
-      "Design and ship the systems myself": "I ship the systems and coach the ~40 people who use them every day.",
-      "Own the group's tech roadmap": "One €50/month server replaces about €30k a year in list-price licences.",
-      "Across both companies the workflows": "A new CRM client reaches the ERP only after a person approves it.",
       "__pdf": [
         "Built a shared data platform for two companies (5M+ ERP rows)",
         "Run 80+ production workflows saving ~465 hours a month"
