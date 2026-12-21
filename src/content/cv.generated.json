@@ -829,37 +829,92 @@
     }
   ],
   "skill_groups": {
+    "AI": [
+      "LangGraph",
+      "CrewAI",
+      "Model Context Protocol (MCP)",
+      "Agent skills",
+      "Spec Kit",
+      "Docling",
+      "Qdrant",
+      "ColPali",
+      "Ollama",
+      "Langfuse",
+      "Claude"
+    ],
     "Engineering": [
       "Python",
       "TypeScript",
       "FastAPI",
       "React",
       "Next.js",
+      "GraphQL",
+      "Celery"
+    ],
+    "Data Engineering & Governance": [
       "PostgreSQL",
-      "Docker"
-    ],
-    "AI & automation": [
-      "Model Context Protocol (MCP)",
-      "LangGraph",
-      "n8n",
-      "Vertex AI",
-      "Qdrant"
-    ],
-    "Data": [
+      "pgvector",
       "dbt",
       "SQL Server",
       "Redis",
-      "Metabase"
+      "Metabase",
+      "ELT",
+      "Data warehousing",
+      "Semantic Modeling",
+      "Data Reconciliation"
     ],
-    "Systems": [
-      "Twenty CRM",
+    "Cloud & Ops": [
+      "Docker",
+      "Docker Compose",
+      "Linux",
+      "Prometheus",
+      "Grafana",
+      "Loki",
+      "Alertmanager",
+      "Hetzner Cloud",
+      "Hetzner Object Storage (S3)",
+      "Google Cloud Platform",
+      "Gemini API",
+      "Vertex AI",
+      "Cloud Speech-to-Text",
+      "Looker Studio"
+    ],
+    "Automation & CRM": [
+      "n8n",
+      "Make.com",
       "Zoho Bigin",
-      "PHC ERP"
+      "Zoho Flow",
+      "Twenty CRM",
+      "PHC ERP",
+      "Process Automation"
     ],
-    "Delivery": [
+    "Engineering Practices & Quality": [
+      "Software Architecture",
+      "Architecture Decision Records (ADRs)",
+      "Spec-driven development",
+      "Modular Monoliths",
+      "Event-Driven Architecture",
+      "Transactional Outbox",
+      "Idempotency",
+      "Unit & Integration Testing",
+      "End-to-End Testing",
       "GitHub Actions",
+      "Vitest",
       "pytest",
-      "Grafana"
+      "Playwright",
+      "Observability",
+      "Incident Recovery"
+    ],
+    "Leadership & Delivery": [
+      "Technical Leadership",
+      "Agile Delivery",
+      "Scrum",
+      "Kanban",
+      "Cross-functional Coordination",
+      "Technical Roadmapping",
+      "Stakeholder Management",
+      "UX/UI Review",
+      "Process Optimization"
     ]
   },
   "languages": [
