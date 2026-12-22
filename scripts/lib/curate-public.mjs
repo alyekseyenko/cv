@@ -24,6 +24,7 @@ const SKILL_GROUPS = {
     "Ollama",
     "Langfuse",
     "Claude",
+    "Antigravity",
     "Vertex AI",
   ],
   Engineering: [

@@ -840,7 +840,8 @@
       "ColPali",
       "Ollama",
       "Langfuse",
-      "Claude"
+      "Claude",
+      "Antigravity"
     ],
     "Engineering": [
       "Python",
