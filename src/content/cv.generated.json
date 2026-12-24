@@ -847,6 +847,7 @@
       "Python",
       "TypeScript",
       "FastAPI",
+      "Pydantic",
       "React",
       "Next.js",
       "GraphQL",

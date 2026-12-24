@@ -31,6 +31,7 @@ const SKILL_GROUPS = {
     "Python",
     "TypeScript",
     "FastAPI",
+    "Pydantic",
     "React",
     "Next.js",
     "GraphQL",
